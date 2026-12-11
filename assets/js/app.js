@@ -50,9 +50,12 @@ function srsRecord(key, correct) {
   d[key] = srsGrade(d[key], correct);
   srsSave(d);
 }
+function srsState(key) {
+  return srsLoad()[key] || null;
+}
 function srsDue(key) {
-  const st = srsLoad()[key];
-  return !st || st.due <= Date.now();
+  const st = srsState(key);
+  return !!st && st.due <= Date.now();
 }
 
 /* ---------------- shared loaders ---------------- */
@@ -99,10 +102,13 @@ function buildReview(container, stories) {
   if (!pool.length) { container.innerHTML = ''; return; }
 
   const due = pool.filter(w => srsDue(w.key));
-  const queue = (due.length ? due.slice().sort(() => Math.random() - 0.5) : pool.slice().sort(() => Math.random() - 0.5).slice(0, 8)).slice(0, 12);
+  const unseen = pool.filter(w => !srsState(w.key));
+  const fresh = pool.filter(w => { const st = srsState(w.key); return st && st.due > Date.now(); });
+  const pool0 = due.length ? due : (unseen.length ? unseen : fresh);
+  const queue = pool0.slice().sort(() => Math.random() - 0.5).slice(0, 12);
   const label = due.length
-    ? `${due.length} word${due.length === 1 ? '' : 's'} due today`
-    : 'Nothing is due yet, so here are eight at random';
+    ? `${due.length} word${due.length === 1 ? '' : 's'} due for review`
+    : (unseen.length ? `No review history yet, so here are ${queue.length} words to start with` : 'Everything is scheduled for later, so this is a free extra round');
 
   container.innerHTML = `
     <h2 class="section">Review</h2>
