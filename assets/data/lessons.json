@@ -1,9 +1,45 @@
 {
   "levels": [
     {
+      "id": "roka-a1",
+      "film": "roka",
+      "title": "Level 1: A szállást kérő róka",
+      "subtitle": "One tale, eight words a scene, then the whole seven minutes",
+      "video": "Tk16L8ZWQBQ",
+      "videoCredit": "Magyar népmesék: A szállást kérő róka, Kecskemétfilm. The full tale, 7 minutes, on the KEDD channel.",
+      "lessonCount": 1,
+      "lessons": [
+        {
+          "id": "roka-l1",
+          "n": 1,
+          "title": "The guest at the gate",
+          "built": true,
+          "scene": { "start": 35, "end": 180 },
+          "sceneNote": "A hungry fox knocks on a farmhouse door with an empty sack and a story. The scene runs from 0:35 to 3:00 of the tale.",
+          "pattern": {
+            "hu": "Szállást kér",
+            "en": "he asks for lodging",
+            "body": "The thing you ask for, take, or lose takes -t: szállás becomes szállást kér, a rooster becomes kakast ad. You will hear both in this scene, and it is the same -t every time."
+          },
+          "words": [
+            { "hu": "zsák", "en": "sack, bag", "emoji": "🎒", "clip": "assets/audio/roka-l1/zsák.mp3", "ts": 42.4 },
+            { "hu": "ház", "en": "house", "emoji": "🏠", "clip": "assets/audio/roka-l1/ház.mp3", "ts": 49.2 },
+            { "hu": "ember", "en": "person, man", "emoji": "🧍", "clip": "assets/audio/roka-l1/ember.mp3", "ts": 59.9 },
+            { "hu": "tolvaj", "en": "thief", "emoji": "🕵️", "clip": "assets/audio/roka-l1/tolvaj.mp3", "ts": 73.9 },
+            { "hu": "szép", "en": "beautiful, nice", "emoji": "🌸", "clip": "assets/audio/roka-l1/szép.mp3", "ts": 111.7 },
+            { "hu": "kakas", "en": "rooster", "emoji": "🐓", "clip": "assets/audio/roka-l1/kakas.mp3", "ts": 118.7 },
+            { "hu": "nagy", "en": "big", "emoji": "🐘", "clip": "assets/audio/roka-l1/nagy.mp3", "ts": 133.9 },
+            { "hu": "lop", "en": "to steal", "emoji": "🥷", "clip": "assets/audio/roka-l1/lop.mp3", "ts": 175.8 }
+          ],
+          "games": ["hear-picture", "hear-word", "read-meaning"],
+          "postReview": 3
+        }
+      ]
+    },
+    {
       "id": "vuk-a1",
       "film": "vuk",
-      "title": "Level 1: Vuk",
+      "title": "Level 2: Vuk",
       "subtitle": "Eight words a scene, then the scene itself, from the 1981 film",
       "video": "MjbywdXm1WU",
       "videoCredit": "Vuk (1981), dir. Attila Dargay, Pannonia Filmstudio. Footage: official excerpt on the Nemzeti Filmintezet channel. The full film streams on Filmio.",
