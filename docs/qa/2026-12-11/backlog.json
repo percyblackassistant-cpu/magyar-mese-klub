@@ -1,0 +1,84 @@
+{
+ "day": "2026-12-11",
+ "changes": [
+  {
+   "rank": 1,
+   "title": "RAISED CONFIRMED (recurring, second night): raise all failing text to WCAG AA contrast",
+   "why": "Lesson labels, the coming-soon note and breadcrumbs are the exact strings a visitor needs to orient and choose a next step; at 2.6-3.8:1 they are unreliable to read, which directly undermines trust and understandability.",
+   "where": "Home page ('Lesson 2', 'coming', the 13px 4.08:1 strings), lesson/story pages ('Level 1: A szállást kérő róka', 'Step 1: Prep', 'Speed', footer and breadcrumb text at 3.82:1). Colour/token change only, no layout.",
+   "evidence": [
+    "Measured probe: same failing strings on all 14 steps, desktop and mobile, two nights running",
+    "Senior product designer: contrast fail, blocking",
+    "Front-end and accessibility lead: contrast fail, blocking"
+   ],
+   "acceptance": "Re-run the contrast probe on 01-home, 02-lesson, s01-story and m01-home: no text below 4.5:1 (or 3:1 for large text); both expert criteria flip to pass.",
+   "effort": "S",
+   "risk": "low",
+   "auto_mergeable": true
+  },
+  {
+   "rank": 2,
+   "title": "RAISED CONFIRMED (recurring, second night): enlarge breadcrumb links, play buttons, speed buttons and 'Report a problem' to at least 44x44 px hit areas",
+   "why": "Back-links and word-clip buttons are the primary actions inside a lesson; at 17px tall they cause missed taps exactly when the visitor must act, and 72m at 125% zoom found them too small outright.",
+   "where": "'← level map', 'level map', 'Vuk story page', '← all stories', 'YouTube ↗', 'Play the clip for …' buttons, '0.5×/0.85×' speed buttons, 'Report a problem', padding/hit-area only, visual size of text unchanged.",
+   "evidence": [
+    "Measured probe: same sub-44px targets on desktop-first-visit/02-07, story-page/s01-s04, mobile-first-visit/m01-m03, two nights running",
+    "72m, Brazil, A0: 'the small play button' (annoying)"
+   ],
+   "acceptance": "Re-run the target-size probe on 02-lesson, s01-story and m03-open: no interactive element under 44x44 px.",
+   "effort": "S",
+   "risk": "low",
+   "auto_mergeable": true
+  },
+  {
+   "rank": 3,
+   "title": "NEW: make play-button states and purpose self-explanatory",
+   "why": "Four of six learners could not tell whether pressing play worked, or what the buttons were for. The state change to 'Playing' is ambiguous, it looks like a label, not feedback. Copy and state only: rename buttons to say what they play, and make the pressed state confirm what happened and what to do next.",
+   "where": "Word-clip buttons in lesson steps (e.g. 'Play the clip for ház' → keep label, but pressed state becomes 'Playing ház… press to hear again' and returns to the play label when done); clip buttons on the story page; no new features, no backend.",
+   "evidence": [
+    "14f, UK, A1: 'changed to Playing but I didn't hear anything. Did it work?' (minor)",
+    "27m, Germany, A2: 'feedback after pressing the play button was not immediate or clear' (minor) and 'purpose of the play buttons' (annoying)",
+    "34f, Japan, A0: 'how the play buttons work and what to do next' (annoying)",
+    "72m, Brazil, A0: 'lack of clear feedback' (annoying)"
+   ],
+   "acceptance": "A first-time visitor, given one play button, can say before pressing what it will do, and after pressing can say whether it worked; spot-check with one new learner or a walkthrough of the states.",
+   "effort": "S",
+   "risk": "low",
+   "auto_mergeable": true
+  }
+ ],
+ "blocking": [
+  {
+   "issue": "RECURRING from last night (rank 1, still not fixed): key text fails WCAG AA contrast on every measured step, 'Lesson 2' at 2.6:1, 'coming' at 2.68:1, 'Level 1: A szállást kérő róka' and 'Step 1: Prep' at 3.08:1, footer/breadcrumb text at 3.82:1. A first-time visitor with weaker vision still cannot reliably read lesson labels, the coming-soon note, or the breadcrumb trail.",
+   "who": [
+    "measured probe, all desktop, story and mobile steps",
+    "Senior product designer (contrast: fail, blocking)",
+    "Front-end and accessibility lead (contrast: fail, blocking)"
+   ],
+   "evidence": "Tonight's probes list the identical low-contrast strings as last night on 01-home through 07-font200, s01-s04 and m01-m03; both experts independently marked contrast fail with blocking severity."
+  },
+  {
+   "issue": "RECURRING from last night (rank 2, still not fixed): core navigation and playback targets remain far below 44x44 px, '← level map' 81x17, 'level map' 63x17, 'Play the clip for ház' 72x38, 'Report a problem' 133-136x33-35 on mobile, speed buttons 56-65x37. On a phone, a first-time visitor struggles to hit the back link and word-clip buttons at the exact moments they must act.",
+   "who": [
+    "measured probe, desktop-first-visit/02-07, story-page/s01-s04, mobile-first-visit/m01-m03",
+    "72m, Brazil, A0, laptop at 125% zoom ('the small play button and the lack of clear feedback', annoying)"
+   ],
+   "evidence": "Tonight's probes show the same 17px-high breadcrumb links and sub-44px play buttons flagged last night; the fix has not shipped or has not been re-measured."
+  },
+  {
+   "issue": "A first-time visitor cannot tell whether pressing a play button worked. The button flips to 'Playing' but learners were unsure any audio played, and the buttons' purpose is not explained.",
+   "who": [
+    "14f, United Kingdom, A1, phone ('The play button changed to Playing but I didn't hear anything. Did it work?', minor)",
+    "27m, Germany, A2, laptop ('feedback after pressing the play button was not immediate or clear', minor; also 'purpose of the play buttons', annoying)",
+    "34f, Japan, A0, laptop ('how the play buttons work and what to do next', annoying)",
+    "72m, Brazil, A0, laptop ('lack of clear feedback', annoying)"
+   ],
+   "evidence": "Four of six learners independently hesitated on the same control in the first two minutes of a lesson; this is the single most-repeated learner hesitation tonight."
+  }
+ ],
+ "questions": [
+  "For the owner: 22f (Italy, A2) did not understand the site name 'Magyar Mese Klub' and asked for English glosses of Hungarian terms on the home page. Adding an English tagline under the name is copy, not teaching content, but the name itself is brand, your call.",
+  "For the owner: several learners (34f, 58f, 22f) hesitated over what the levels and lessons involve and whether to start at Level 1 or 2. A one-line 'start here' hint would fix it, but deciding what to tell them touches how the curriculum is framed, your call.",
+  "For the owner: both experts fail the site on missing nav/ARIA landmark roles. It is a small markup fix, but it did not make the top three against learner-facing evidence this week; confirm you want it queued."
+ ]
+}
