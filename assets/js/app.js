@@ -8,13 +8,32 @@ function esc(s = '') {
 
 /* ---------------- audio ---------------- */
 let currentAudio = null;
-function playClip(clip, rate = 1) {
+let playingBtn = null;
+function setPlaying(btn, on) {
+  if (!btn) return;
+  if (on) {
+    if (!btn.dataset.label) btn.dataset.label = btn.textContent;
+    btn.classList.add('is-playing');
+    btn.textContent = '▶ Playing';
+    btn.setAttribute('aria-pressed', 'true');
+  } else {
+    btn.classList.remove('is-playing');
+    if (btn.dataset.label) { btn.textContent = btn.dataset.label; }
+    btn.removeAttribute('aria-pressed');
+  }
+}
+function playClip(clip, rate = 1, btn = null) {
   if (!clip) return;
+  setPlaying(playingBtn, false);
+  playingBtn = btn;
   if (currentAudio) { try { currentAudio.pause(); } catch (e) {} }
   const a = new Audio(clip);
   a.playbackRate = rate;
   currentAudio = a;
-  a.play().catch(() => {});
+  if (btn) setPlaying(btn, true);
+  a.addEventListener('ended', () => { if (playingBtn === btn) { setPlaying(btn, false); playingBtn = null; } });
+  a.addEventListener('error', () => { if (playingBtn === btn) { setPlaying(btn, false); playingBtn = null; } });
+  a.play().catch(() => { if (playingBtn === btn) { setPlaying(btn, false); playingBtn = null; } });
 }
 
 /* ---------------- spaced repetition ----------------
@@ -131,7 +150,7 @@ function buildReview(container, stories) {
     const w = queue[i];
     prog.textContent = `${i + 1} / ${queue.length}`;
     playBtn.style.display = w.clip ? '' : 'none';
-    playBtn.onclick = () => playClip(w.clip);
+    playBtn.onclick = () => playClip(w.clip, 1, playBtn);
     const wrong = pool.filter(x => x.key !== w.key && x.emoji).sort(() => Math.random() - 0.5).slice(0, 3);
     const options = [w, ...wrong].sort(() => Math.random() - 0.5);
     opts.innerHTML = options.map(o => `
@@ -218,7 +237,7 @@ function wireQuiz(root, items, storyId) {
   const playBtn = $('.quiz-play', box);
   let i = 0, score = 0;
 
-  if (playBtn) playBtn.addEventListener('click', () => playClip(items[i] && items[i].clip));
+  if (playBtn) playBtn.addEventListener('click', () => playClip(items[i] && items[i].clip, 1, playBtn));
 
   function draw() {
     const q = items[i];
@@ -355,14 +374,13 @@ function renderTiles(container, tasks) {
     shuffled.forEach(word => {
       const b = document.createElement('button');
       b.className = 'tile'; b.textContent = word;
-      b.addEventListener('click', () => { drop.appendChild(b); });
       bank.appendChild(b);
     });
   }
 
   container.addEventListener('click', e => {
     const tile = e.target.closest('.tile');
-    if (tile && drop.contains(tile)) { bank.appendChild(tile); return; }
+    if (tile) { if (drop.contains(tile)) { bank.appendChild(tile); } else { drop.appendChild(tile); } fb.textContent = ''; return; }
     if (e.target.closest('.tiles-check')) {
       const got = $$('.tile', drop).map(b => b.textContent);
       const want = tasks[t].hu;
@@ -495,7 +513,7 @@ async function renderStory() {
 
     host.addEventListener('click', e => {
       const play = e.target.closest('.play');
-      if (play) { e.stopPropagation(); playClip(play.dataset.clip, Number(play.dataset.rate || 1)); return; }
+      if (play) { e.stopPropagation(); playClip(play.dataset.clip, Number(play.dataset.rate || 1), play); return; }
       const card = e.target.closest('.word');
       if (card) card.classList.toggle('revealed');
     });
@@ -704,7 +722,7 @@ async function renderLesson() {
     $$('.lesson-word .play', stepBox).forEach(btn => btn.addEventListener('click', () => {
       const card = btn.closest('.lesson-word');
       const hu = $('.hu', card).textContent;
-      playClip(btn.dataset.clip);
+      playClip(btn.dataset.clip, 1, btn);
       if (!watched.has(hu)) {
         watched.add(hu);
         card.classList.add('heard');
@@ -771,7 +789,8 @@ async function renderLesson() {
       } else {
         prompt.innerHTML = '<button class="btn quiz-play" type="button">▶ Play the clip</button>';
       }
-      $('.quiz-play', prompt).addEventListener('click', () => playClip(w.clip));
+      const lessonPlay = $('.quiz-play', prompt);
+      lessonPlay.addEventListener('click', () => playClip(w.clip, 1, lessonPlay));
 
       const others = shuffle(words.filter(x => x.hu !== w.hu)).slice(0, 3);
       const options = shuffle([w, ...others]);
