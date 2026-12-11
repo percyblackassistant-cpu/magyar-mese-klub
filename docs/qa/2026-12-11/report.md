@@ -95,6 +95,7 @@ The site has some accessibility issues, particularly with contrast that does not
 ## Proposed changes (max three, nothing applied yet)
 
 ### 1. Raise all failing text to WCAG AA contrast (4.5:1 for body, 3:1 for large text)
+- Tracked as [#4](https://github.com/percyblackassistant-cpu/magyar-mese-klub/issues/4)
 - Why: This is the only blocking finding, independently confirmed by both expert audits and the measured probes. Low contrast on lesson titles and step labels directly undermines the 'finished and trustworthy' goal, a site you can't quite read feels broken, not polished.
 - Where: Home page ('Lesson 2', 'coming', '8 words'), lesson page ('Level 1: A szállást kérő róka', 'Step 1: Prep', breadcrumbs), story page ('Speed', source line, '← all stories'). Colour-token change only, no layout impact.
 - Evidence: Senior product designer: contrast verdict 'fail', severity blocking, 13 instances listed · Front-end and accessibility lead: contrast verdict 'fail', severity blocking, same elements · Measured probes: 'Lesson 2 (2.6:1, 15px)' on home, 'Step 1: Prep (3.08:1, 13px)' on lesson, 'Speed (3.08:1, 12px)' on story page
@@ -102,6 +103,7 @@ The site has some accessibility issues, particularly with contrast that does not
 - Effort S, risk low, whitelisted for automatic merge
 
 ### 2. One copy pass on the home page: add 'Tap a lesson to start learning.' and a plain-English subtitle under 'Magyar Mese Klub'
+- Tracked as [#5](https://github.com/percyblackassistant-cpu/magyar-mese-klub/issues/5)
 - Why: Three of six learners hesitated on the home page because nothing told them what to do, and a true beginner couldn't parse the Hungarian site name. Both fixes are pure copy, the cheapest possible hesitation remover.
 - Where: Home page: one instruction line above the lesson list; one short subtitle (e.g. 'Hungarian Cartoon Club, learn Hungarian with cartoons') next to or under the site name.
 - Evidence: 14f (A1, phone): 'the instructions were unclear', wanted 'Tap a lesson to start learning.', severity annoying · 22f (A2, phone): 'lack of clear instructions on how to start', wanted 'Click on a lesson to begin learning.' · 27m (A2, laptop): confused by 'the layout of the levels and lessons', wanted 'Click on a lesson to start learning.' · 34f (A0, laptop): didn't understand 'Magyar Mese Klub', wanted 'Hungarian Story Club' beside it
@@ -109,11 +111,18 @@ The site has some accessibility issues, particularly with contrast that does not
 - Effort S, risk low, whitelisted for automatic merge
 
 ### 3. Increase base font size and link/button target sizes (min 16px text, 44px touch targets)
+- Tracked as [#6](https://github.com/percyblackassistant-cpu/magyar-mese-klub/issues/6)
 - Why: Two learners independently struggled to read the site, and the probes confirm tiny targets, 13, 17px links like '← level map (81x17)' and 16px citation links. A retired teacher without her glasses and a 72-year-old at 125% zoom both hit a readability wall; that reads as carelessness, not polish.
 - Where: Global type scale (13px body → 16px minimum) and interactive targets: breadcrumb links, play buttons ('Play the clip for zsák 72x38'), speed buttons ('0.5× 56x37'), 'Report a problem'. Spacing/size only, no structural layout change.
 - Evidence: 58f (A1, laptop): 'The small text size made it hard to read without my glasses', severity annoying · 72m (A0, laptop, 125% zoom): 'the small text under the story titles' and 'the small play buttons', severity annoying · Measured probes: smallTargets on every step, e.g. '← level map 81x17', 'YouTube ↗ 73x17'; tinyMobile 'Report a problem 136x35' on every mobile step
 - Done when: No text below 16px on any page; all interactive targets ≥44x44px on mobile viewports; re-run probes show zero smallTargets/tinyMobile entries; no horizontal overflow introduced.
 - Effort M, risk medium, needs your approval
+
+## Filed as GitHub issues
+
+- [#4](https://github.com/percyblackassistant-cpu/magyar-mese-klub/issues/4) filed from this report
+- [#5](https://github.com/percyblackassistant-cpu/magyar-mese-klub/issues/5) filed from this report
+- [#6](https://github.com/percyblackassistant-cpu/magyar-mese-klub/issues/6) filed from this report
 
 ## Blocking
 
