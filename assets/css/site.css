@@ -135,7 +135,7 @@ h2.section{font-size:24px;font-weight:600;margin:30px 0 6px}
 .quiz-feedback.bad{color:var(--paprika-dark)}
 .quiz-progress{float:right;font-size:13px;color:var(--ink-soft);font-weight:400}
 .quiz-audio{margin:0 0 14px}
-.quiz-play{background:var(--green);border-color:var(--green);color:#fff}
+.btn.quiz-play{background:var(--green);border-color:var(--green);color:#fff}
 
 /* grammar */
 .grammar{background:#fffdf7;border:1px solid var(--line);border-left:5px solid var(--gold);border-radius:14px;padding:20px 22px}
