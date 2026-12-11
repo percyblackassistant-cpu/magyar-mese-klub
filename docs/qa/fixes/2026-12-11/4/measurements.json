@@ -1,0 +1,24 @@
+{
+  "issue": 4,
+  "day": "2026-12-11",
+  "before": {
+    "contrast": 23,
+    "tiny": 22,
+    "small": 8,
+    "nameless": 0,
+    "noAlt": 0,
+    "overflow": 0,
+    "errors": 0,
+    "playOk": true
+  },
+  "after": {
+    "contrast": 0,
+    "tiny": 22,
+    "small": 8,
+    "nameless": 0,
+    "noAlt": 0,
+    "overflow": 0,
+    "errors": 0,
+    "playOk": true
+  }
+}
