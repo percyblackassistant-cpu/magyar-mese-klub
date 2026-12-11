@@ -4,10 +4,10 @@
  "en": "Vuk (1981) — the little fox",
  "emoji": "🦊",
  "video": "K9tghJ1cwsg",
- "duration": "43 perc",
+ "duration": "43 min",
  "credit": "Dargay Attila, Pannónia Filmstúdió",
- "source": "Vuk (teljes mese)",
- "videoNote": "A teljes film, magyar hanggal.",
+ "source": "Vuk (full film)",
+ "videoNote": "The whole film, in Hungarian.",
  "words": [
   {
    "hu": "róka",
@@ -81,7 +81,7 @@
   }
  ],
  "grammar": {
-  "title": "A többes szám: -k · the plural",
+  "title": "The plural: -k",
   "body": "Hungarian makes a plural by adding -k to the noun, and the vowel before it often shifts to keep the word easy to say. The film says rókák (foxes) constantly, because Vuk grows up among them.\nYou do not need the plural when there is already a number: két róka, not két rókák.",
   "examples": [
    {

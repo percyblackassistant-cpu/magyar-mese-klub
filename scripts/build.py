@@ -20,11 +20,11 @@ STORIES = [
         "en": "Vuk (1981) — the little fox",
         "emoji": "🦊",
         "video": "K9tghJ1cwsg",
-        "duration": "43 perc",
+        "duration": "43 min",
         "audio": SRC / "vuk.m4a",
         "credit": "Dargay Attila, Pannónia Filmstúdió",
-        "source": "Vuk (teljes mese)",
-        "videoNote": "A teljes film, magyar hanggal.",
+        "source": "Vuk (full film)",
+        "videoNote": "The whole film, in Hungarian.",
         "words": [
             ("róka", "fox", "🦊", 374.5, 1),
             ("erdő", "forest", "🌲", 210.4, 1),
@@ -38,7 +38,7 @@ STORIES = [
             ("csend", "silence, quiet", "🤫", 2568.7, 2),
         ],
         "grammar": {
-            "title": "A többes szám: -k · the plural",
+            "title": "The plural: -k",
             "body": "Hungarian makes a plural by adding -k to the noun, and the vowel before it often shifts to keep the word easy to say. The film says rókák (foxes) constantly, because Vuk grows up among them.\nYou do not need the plural when there is already a number: két róka, not két rókák.",
             "examples": [
                 {"hu": "róka → rókák", "en": "fox → foxes"},
@@ -69,11 +69,11 @@ STORIES = [
         "en": "Cinderella — Hungarian folk tale",
         "emoji": "👠",
         "video": "8geiXHWcci4",
-        "duration": "6 perc",
+        "duration": "6 min",
         "audio": SRC / "hamu.m4a",
-        "credit": "Magyar népmesék · Hungarian Folk Tales",
+        "credit": "Magyar népmesék (Hungarian Folk Tales)",
         "source": "Hamupipőke",
-        "videoNote": "Rövid mese, tiszta magyar hang.",
+        "videoNote": "A short tale, with clear Hungarian voices.",
         "words": [
             ("lány", "girl, daughter", "👧", 30.76, 1),
             ("mostoha", "stepmother", "🧹", 92.40, 1),
@@ -86,7 +86,7 @@ STORIES = [
             ("dió", "walnut", "🌰", 108.64, 2),
         ],
         "grammar": {
-            "title": "Múlt idő: a -t végződés · the past tense",
+            "title": "The past tense: -t",
             "body": "Hungarian tells a story in the past by putting -t on the verb. The tale repeats three of them on the first page: volt (was), elment (went away), maradt (stayed).\nThe person is in the ending, so one word can be a whole sentence: elment = he or she went away.",
             "examples": [
                 {"hu": "Volt egyszer egy szegény ember.", "en": "Once there was a poor man."},

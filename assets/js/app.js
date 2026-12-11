@@ -27,12 +27,12 @@ async function renderIndex() {
         <p class="en">${esc(s.en)}</p>
         <div class="meta">
           <span class="chip">${esc(s.duration)}</span>
-          <span class="chip green">${s.wordCount} szó · words</span>
-          <span class="chip red">5 / 10 / 15 perc</span>
+          <span class="chip green">${s.wordCount} words</span>
+          <span class="chip red">5 / 10 / 15 min</span>
         </div>
       </a>`).join('');
   } catch (e) {
-    box.innerHTML = '<p class="loading">A mesék most nem töltenek be. Nyisd meg újra az oldalt.</p>';
+    box.innerHTML = '<p class="loading">The stories did not load. Reload the page.</p>';
   }
 }
 
@@ -40,13 +40,13 @@ async function renderIndex() {
 function wordCard(w) {
   return `
     <article class="word" data-word="${esc(w.hu)}" tabindex="0">
-      <span class="hint">koppints · tap</span>
+      <span class="hint">tap to reveal</span>
       <span class="emoji" aria-hidden="true">${w.emoji || '•'}</span>
       <div class="hu">${esc(w.hu)}</div>
       <div class="en">${esc(w.en)}</div>
       <div class="ctx">${esc(w.ctx || '')}</div>
       <button class="play" ${w.clip ? '' : 'disabled'} data-clip="${esc(w.clip || '')}">
-        ${w.clip ? '▶ Hallgasd' : 'nincs hang'}
+        ${w.clip ? '▶ Play' : 'no audio'}
       </button>
     </article>`;
 }
@@ -55,11 +55,10 @@ function quizBlock(items, kind) {
   return `
     <div class="quiz" data-kind="${kind}">
       <p class="quiz-q">
-        ${kind === 'audio' ? 'Hallgasd meg, és válaszd ki a képet.' : 'Mit jelent ez? Válassz.'}
-        <span class="hint">${kind === 'audio' ? 'Listen, then pick the picture.' : 'Pick the right meaning.'}</span>
+        ${kind === 'audio' ? 'Listen, then pick the picture.' : 'What does it mean? Pick one.'}
         <span class="quiz-progress"></span>
       </p>
-      <p class="quiz-audio"><button class="btn quiz-play" type="button">▶ hallgasd meg · play the clip</button></p>
+      <p class="quiz-audio"><button class="btn quiz-play" type="button">▶ Play the clip</button></p>
       <div class="options"></div>
       <p class="quiz-feedback" aria-live="polite"></p>
     </div>`;
@@ -93,20 +92,20 @@ function wireQuiz(root, items) {
     $$('.option', opts).forEach(b => (b.disabled = true));
     if (idx === correct) {
       btn.classList.add('correct'); score++;
-      fb.textContent = q.explain || 'Jól van! ✓';
+      fb.textContent = q.explain || 'Correct.';
       fb.classList.remove('bad');
       if (q.audioAfter) playClip(q.audioAfter);
     } else {
       btn.classList.add('wrong');
       $$('.option', opts)[correct].classList.add('correct');
-      fb.textContent = (q.explain || '') + ' ' + (q.correctHu ? `A helyes: ${q.correctHu}` : '');
+      fb.textContent = (q.explain || '') + ' ' + (q.correctHu ? `The word was ${q.correctHu}.` : '');
       fb.classList.add('bad');
     }
     i++;
     setTimeout(() => {
       if (i < items.length) { fb.textContent = ''; draw(); }
       else {
-        fb.textContent = `Vége. ${score} / ${items.length} találat.`;
+        fb.textContent = `Done — ${score} / ${items.length} correct.`;
         fb.classList.toggle('bad', score < items.length - 1);
         opts.innerHTML = '';
       }
@@ -144,12 +143,12 @@ function renderTiles(container, tasks) {
       const got = $$('.tile', drop).map(b => b.textContent);
       const want = tasks[t].hu;
       if (got.length === want.length && got.every((w, i) => w === want[i])) {
-        fb.textContent = 'Így van! ✓'; fb.classList.remove('bad');
+        fb.textContent = 'Correct.'; fb.classList.remove('bad');
         if (tasks[t].clip) playClip(tasks[t].clip);
         t++;
         setTimeout(() => { if (t < tasks.length) draw(); }, 1200);
       } else {
-        fb.textContent = 'Még nem az. Próbáld újra.'; fb.classList.add('bad');
+        fb.textContent = 'Not yet — try again.'; fb.classList.add('bad');
       }
     }
     if (e.target.closest('.tiles-reset')) {
@@ -165,22 +164,22 @@ function tierPanel(name, story) {
   const words = story.words.filter(w => (w.tier || 3) <= level);
   const wordHtml = `<div class="word-grid">${words.map(wordCard).join('')}</div>`;
   let html = `
-    <p class="section-note">${name === '5' ? `${words.length} szó, hanggal. Koppints a kártyára, ha látni akarod a jelentést.` : `Ugyanaz a ${words.length} szó, plusz amit a mese ismétel.`}</p>
+    <p class="section-note">${name === '5' ? `${words.length} words with real audio. Tap a card to see the meaning.` : `The same ${words.length} words, plus the pattern the film keeps repeating.`}</p>
     ${wordHtml}`;
 
   if (name === '5') {
     html += `
-      <h2 class="section">Hallgasd meg</h2>
-      <p class="section-note">Melyik képet hallottad? · Which picture did you hear?</p>
+      <h2 class="section">Listening</h2>
+      <p class="section-note">Which picture did you hear?</p>
       ${quizBlock([], 'audio')}
-      <p class="section-note" style="margin-top:18px">Utána nézd meg a film első két percét. Ne aggódj, ha nem értesz mindent.</p>`;
+      <p class="section-note" style="margin-top:18px">Then watch the first two minutes of the film. Do not worry if you do not understand everything yet.</p>`;
   }
 
   if (name === '10' || name === '15') {
     const g = story.grammar;
     if (g) {
       html += `
-        <h2 class="section">Nyelvtan · grammar</h2>
+        <h2 class="section">Grammar</h2>
         <div class="grammar">
           <h3>${esc(g.title)}</h3>
           ${g.body.split('\n').map(p => `<p>${esc(p)}</p>`).join('')}
@@ -188,15 +187,15 @@ function tierPanel(name, story) {
         </div>`;
     }
     html += `
-      <h2 class="section">Szórend · word order</h2>
-      <p class="section-note">Tedd a szavakat a helyes sorrendbe.</p>
+      <h2 class="section">Word order</h2>
+      <p class="section-note">Put the words in the right order.</p>
       <div class="tiles">
         <p class="tiles-target"></p>
-        <div class="tiles-drop" aria-label="A válasz helye"></div>
+        <div class="tiles-drop" aria-label="Your answer"></div>
         <div class="tiles-bank"></div>
         <div class="tiles-actions">
-          <button class="btn primary tiles-check">Ellenőrzés</button>
-          <button class="btn tiles-reset">Újra</button>
+          <button class="btn primary tiles-check">Check</button>
+          <button class="btn tiles-reset">Reset</button>
           <span class="tiles-feedback" aria-live="polite"></span>
         </div>
       </div>`;
@@ -204,14 +203,14 @@ function tierPanel(name, story) {
 
   if (name === '15') {
     html += `
-      <h2 class="section">Három mondat · shadowing</h2>
-      <p class="section-note">Hallgasd meg, mondd utána, még egyszer. · Listen, repeat, again.</p>
+      <h2 class="section">Three lines to shadow</h2>
+      <p class="section-note">Play the line, say it out loud, then play it again.</p>
       ${(story.sentences || []).map(s => `
         <div class="sentence">
           <div class="hu">${esc(s.hu)}<span class="en">${esc(s.en)}</span></div>
           <button class="play" data-clip="${esc(s.clip || '')}" ${s.clip ? '' : 'disabled'}>▶</button>
         </div>`).join('')}
-      <h2 class="section">Kérdések · comprehension</h2>
+      <h2 class="section">Comprehension</h2>
       ${quizBlock([], 'meaning')}`;
   }
   return html;
@@ -229,9 +228,9 @@ async function renderStory() {
 
     host.innerHTML = `
       <header class="story-head">
-        <a class="backlink" href="index.html">← vissza · back</a>
+        <a class="backlink" href="index.html">← all stories</a>
         <h1 class="story-title">${esc(s.hu)}</h1>
-        <p class="story-sub">${esc(s.en)} · ${esc(s.duration)} · ${s.words.length} szó</p>
+        <p class="story-sub">${esc(s.en)} · ${esc(s.duration)} · ${s.words.length} words</p>
       </header>
       <div class="player">
         <iframe src="https://www.youtube-nocookie.com/embed/${esc(s.video)}?rel=0"
@@ -240,17 +239,17 @@ async function renderStory() {
       </div>
       <p class="player-note">${esc(s.videoNote || '')} <a href="https://www.youtube.com/watch?v=${esc(s.video)}" target="_blank" rel="noopener">YouTube ↗</a></p>
 
-      <div class="tiers" role="tablist" aria-label="Időtartam">
-        <button class="tier-btn" role="tab" aria-selected="true" data-tier="5">5 perc</button>
-        <button class="tier-btn" role="tab" aria-selected="false" data-tier="10">10 perc</button>
-        <button class="tier-btn" role="tab" aria-selected="false" data-tier="15">15 perc</button>
+      <div class="tiers" role="tablist" aria-label="Session length">
+        <button class="tier-btn" role="tab" aria-selected="true" data-tier="5">5 min</button>
+        <button class="tier-btn" role="tab" aria-selected="false" data-tier="10">10 min</button>
+        <button class="tier-btn" role="tab" aria-selected="false" data-tier="15">15 min</button>
       </div>
       <div class="tier-panel active" data-panel="5">${tierPanel('5', s)}</div>
       <div class="tier-panel" data-panel="10"></div>
       <div class="tier-panel" data-panel="15"></div>
       <p class="sources">
-        Forrás · source: <a href="https://www.youtube.com/watch?v=${esc(s.video)}" target="_blank" rel="noopener">${esc(s.source || s.hu)}</a>${s.credit ? ' · ' + esc(s.credit) : ''}.
-        Szavak a mese szövegéből, kézzel válogatva. Words come from the film's own dialogue, hand-picked and glossed.
+        Source: <a href="https://www.youtube.com/watch?v=${esc(s.video)}" target="_blank" rel="noopener">${esc(s.source || s.hu)}</a>${s.credit ? ' · ' + esc(s.credit) : ''}.
+        Words come from the film's own dialogue, hand-picked and glossed.
       </p>`;
 
     // reveal / play
@@ -288,7 +287,7 @@ async function renderStory() {
     const q5 = s.quiz || [];
     wireQuiz($('[data-panel="5"] .quiz'), q5);
   } catch (e) {
-    host.innerHTML = '<p class="loading">Ez a mese nem található. <a href="index.html">Vissza</a></p>';
+    host.innerHTML = '<p class="loading">Story not found. <a href="index.html">All stories</a></p>';
   }
 }
 

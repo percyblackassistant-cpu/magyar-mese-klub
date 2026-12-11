@@ -13,9 +13,9 @@ Each story has three tiers cut from the same material:
 
 | Tier | What happens |
 |---|---|
-| 5 perc | 8 word cards with real audio, a listen-and-pick-the-picture quiz, then the first two minutes of the film |
-| 10 perc | the same words plus one grammar point the film repeats, and a word-order tile game |
-| 15 perc | the whole episode, five comprehension questions, and three lines to shadow |
+| 5 min | 8 word cards with real audio, a listen-and-pick-the-picture quiz, then the first two minutes of the film |
+| 10 min | the same words plus one grammar point the film repeats, and a word-order tile game |
+| 15 min | the whole episode, five comprehension questions, and three lines to shadow |
 
 The English gloss is hidden until you tap the card. Guessing first, translation second: reading a translation teaches the translation, guessing teaches the word.
 
