@@ -25,6 +25,7 @@ STORIES = [
         "credit": "Dargay Attila, Pannónia Filmstúdió",
         "source": "Vuk (full film)",
         "videoNote": "The whole film, in Hungarian.",
+        "watch": {"start": 0, "end": 120},
         "words": [
             ("róka", "fox", "🦊", 374.5, 1),
             ("erdő", "forest", "🌲", 210.4, 1),
@@ -74,6 +75,7 @@ STORIES = [
         "credit": "Magyar népmesék (Hungarian Folk Tales)",
         "source": "Hamupipőke",
         "videoNote": "A short tale, with clear Hungarian voices.",
+        "watch": {"start": 0, "end": 90},
         "words": [
             ("lány", "girl, daughter", "👧", 30.76, 1),
             ("mostoha", "stepmother", "🧹", 92.40, 1),
@@ -191,6 +193,7 @@ def main():
             "video": s["video"], "duration": s["duration"],
             "credit": s.get("credit", ""), "source": s.get("source", ""),
             "videoNote": s.get("videoNote", ""),
+            "watch": s.get("watch", {"start": 0, "end": 120}),
             "words": words,
             "grammar": s.get("grammar"),
             "sentences": sentences,

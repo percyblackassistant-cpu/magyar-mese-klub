@@ -8,6 +8,10 @@
  "credit": "Dargay Attila, Pannónia Filmstúdió",
  "source": "Vuk (full film)",
  "videoNote": "The whole film, in Hungarian.",
+ "watch": {
+  "start": 0,
+  "end": 120
+ },
  "words": [
   {
    "hu": "róka",

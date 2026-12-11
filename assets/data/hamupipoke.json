@@ -8,6 +8,10 @@
  "credit": "Magyar népmesék (Hungarian Folk Tales)",
  "source": "Hamupipőke",
  "videoNote": "A short tale, with clear Hungarian voices.",
+ "watch": {
+  "start": 0,
+  "end": 90
+ },
  "words": [
   {
    "hu": "lány",

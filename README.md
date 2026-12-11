@@ -19,6 +19,17 @@ Each story has three tiers cut from the same material:
 
 The English gloss is hidden until you tap the card. Guessing first, translation second: reading a translation teaches the translation, guessing teaches the word.
 
+## How the practice is set up
+
+The design follows what the research on learning a second language from video actually supports:
+
+- **Audiovisual input, watched closely.** A meta-analysis of audiovisual input in second-language acquisition finds reliable gains, with vocabulary the strongest area. The useful variable is depth of contact with the same short scene, which is why every page has *Start at the lesson clip* and *Loop this part* rather than a playlist. ([meta-analysis, SSLA](https://doi.org/10.1017/S0272263126101612))
+- **Hungarian captions optional, English never on the video.** Captioned video has a solid effect on listening and vocabulary ([meta-analysis, System](https://doi.org/10.1016/j.system.2013.07.013)), but translation captions split attention between sound and meaning. The English lives on the cards, off the screen while the film plays.
+- **Retrieval before explanation.** The quiz comes first; the answer is shown after the guess. Every answer updates a small spaced schedule in `localStorage`: recalled words return after a day, then longer, missed ones within ten minutes ([spaced practice meta-analysis, Language Learning](https://onlinelibrary.wiley.com/doi/10.1111/lang.12479)). The homepage *Review* block is that queue, mixing words from every story.
+- **Slow playback without slowed-down speech.** Word clips are cut from the film at real speed; a separate 0.7× button replays them slower. The video itself can run at 0.5× or 0.85× while you find your feet.
+- **Shadowing.** The 15-minute session ends on three film lines to repeat out loud, the cheapest pronunciation work available ([Foote & McDonough 2017](https://cal-lab.ca/uploads/1/3/5/8/135818832/foote___mcdonough_2017.pdf)).
+- **Small word loads.** Eight new words per two-minute scene keeps the rest of the scene comprehensible instead of turning viewing into decoding.
+
 ## How the content was made
 
 1. Captions were pulled with `yt-dlp --js-runtimes node --write-auto-subs --sub-langs hu`, and where the upload had no captions, `faster-whisper` (small, `language="hu"`, word timestamps) transcribed the audio.
@@ -50,7 +61,7 @@ Both are third-party uploads, embedded from YouTube rather than re-hosted. Only 
 ## Next
 
 - Kukori és Kotkoda, Frakk a macskák réme, Mézga család, Vízipók-csodapók. These uploads have no Hungarian captions, so each needs a Whisper pass before it can be built the same way.
-- Slower playback on each card (0.7×), which currently only exists as a browser feature.
+- A second pass on the SRS: showing what is due on each story card, and exporting the review queue.
 
 ## Credits
 

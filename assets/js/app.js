@@ -6,10 +6,64 @@ function esc(s = '') {
   return String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 }
 
-function playClip(clip) {
+/* ---------------- audio ---------------- */
+let currentAudio = null;
+function playClip(clip, rate = 1) {
   if (!clip) return;
+  if (currentAudio) { try { currentAudio.pause(); } catch (e) {} }
   const a = new Audio(clip);
+  a.playbackRate = rate;
+  currentAudio = a;
   a.play().catch(() => {});
+}
+
+/* ---------------- spaced repetition ----------------
+   A word comes back after 1 day, then 3, then longer; a miss brings it
+   back within ten minutes. Stored in localStorage, nothing leaves the browser. */
+const SRS_KEY = 'mmk.srs.v1';
+const DAY = 86400000;
+
+function srsLoad() {
+  try { return JSON.parse(localStorage.getItem(SRS_KEY)) || {}; } catch (e) { return {}; }
+}
+function srsSave(d) {
+  try { localStorage.setItem(SRS_KEY, JSON.stringify(d)); } catch (e) {}
+}
+function srsGrade(state, correct) {
+  const now = Date.now();
+  if (!state) state = { ease: 2.5, interval: 0, reps: 0, due: now };
+  if (correct) {
+    state.reps = (state.reps || 0) + 1;
+    state.interval = state.interval ? Math.min(60, Math.round(state.interval * state.ease)) : (state.reps === 1 ? 1 : 3);
+    state.ease = Math.min(3.0, state.ease + 0.1);
+    state.due = now + state.interval * DAY;
+  } else {
+    state.reps = 0;
+    state.interval = 0;
+    state.ease = Math.max(1.7, state.ease - 0.2);
+    state.due = now + 10 * 60000;
+  }
+  return state;
+}
+function srsRecord(key, correct) {
+  const d = srsLoad();
+  d[key] = srsGrade(d[key], correct);
+  srsSave(d);
+}
+function srsDue(key) {
+  const st = srsLoad()[key];
+  return !st || st.due <= Date.now();
+}
+
+/* ---------------- shared loaders ---------------- */
+async function loadAllStories() {
+  const res = await fetch('assets/data/stories.json', { cache: 'no-store' });
+  const list = await res.json();
+  const full = await Promise.all(list.map(async s => {
+    const r = await fetch(`assets/data/${encodeURIComponent(s.id)}.json`, { cache: 'no-store' });
+    return r.ok ? r.json() : null;
+  }));
+  return full.filter(Boolean);
 }
 
 /* ---------------- index page ---------------- */
@@ -36,6 +90,88 @@ async function renderIndex() {
   }
 }
 
+/* ---------------- review (spaced) ---------------- */
+function buildReview(container, stories) {
+  const pool = [];
+  stories.forEach(s => (s.words || []).forEach(w => {
+    pool.push({ key: `${s.id}:${w.hu}`, hu: w.hu, en: w.en, emoji: w.emoji, clip: w.clip });
+  }));
+  if (!pool.length) { container.innerHTML = ''; return; }
+
+  const due = pool.filter(w => srsDue(w.key));
+  const queue = (due.length ? due.slice().sort(() => Math.random() - 0.5) : pool.slice().sort(() => Math.random() - 0.5).slice(0, 8)).slice(0, 12);
+  const label = due.length
+    ? `${due.length} word${due.length === 1 ? '' : 's'} due today`
+    : 'Nothing is due yet, so here are eight at random';
+
+  container.innerHTML = `
+    <h2 class="section">Review</h2>
+    <p class="section-note">${label}. Words you get right return later; words you miss come back in ten minutes.</p>
+    <div class="quiz review">
+      <p class="quiz-q">Listen, then pick the picture.<span class="quiz-progress"></span></p>
+      <p class="quiz-audio"><button class="btn quiz-play" type="button">▶ Play the clip</button></p>
+      <div class="options"></div>
+      <p class="quiz-feedback" aria-live="polite"></p>
+    </div>`;
+
+  const box = $('.quiz', container);
+  const opts = $('.options', box);
+  const fb = $('.quiz-feedback', box);
+  const prog = $('.quiz-progress', box);
+  const playBtn = $('.quiz-play', box);
+  let i = 0, score = 0;
+
+  function draw() {
+    const w = queue[i];
+    prog.textContent = `${i + 1} / ${queue.length}`;
+    playBtn.style.display = w.clip ? '' : 'none';
+    playBtn.onclick = () => playClip(w.clip);
+    const wrong = pool.filter(x => x.key !== w.key && x.emoji).sort(() => Math.random() - 0.5).slice(0, 3);
+    const options = [w, ...wrong].sort(() => Math.random() - 0.5);
+    opts.innerHTML = options.map(o => `
+      <button class="option" data-key="${esc(o.key)}" aria-label="${esc(o.hu)}">
+        ${o.emoji ? `<span aria-hidden="true">${o.emoji}</span>` : esc(o.hu)}
+      </button>`).join('');
+    $$('.option', opts).forEach(btn => btn.addEventListener('click', () => answer(options.find(o => o.key === btn.dataset.key), btn)));
+    playClip(w.clip);
+  }
+
+  function answer(chosen, btn) {
+    const w = queue[i];
+    const ok = chosen && chosen.key === w.key;
+    srsRecord(w.key, ok);
+    $$('.option', opts).forEach(b => (b.disabled = true));
+    btn.classList.add(ok ? 'correct' : 'wrong');
+    if (!ok) {
+      const right = $$('.option', opts).find(b => b.getAttribute('aria-label') === w.hu);
+      if (right) right.classList.add('correct');
+    }
+    if (ok) score++;
+    fb.textContent = ok ? `${w.hu} — ${w.en}` : `The word was ${w.hu} — ${w.en}`;
+    fb.classList.toggle('bad', !ok);
+    i++;
+    setTimeout(() => {
+      if (i < queue.length) { fb.textContent = ''; draw(); }
+      else {
+        fb.textContent = `Done — ${score} / ${queue.length} correct.`;
+        fb.classList.toggle('bad', score < queue.length - 1);
+        opts.innerHTML = '';
+        playBtn.style.display = 'none';
+      }
+    }, 1500);
+  }
+  draw();
+}
+
+async function renderReview() {
+  const box = $('#review');
+  if (!box) return;
+  try {
+    const stories = await loadAllStories();
+    buildReview(box, stories);
+  } catch (e) { box.innerHTML = ''; }
+}
+
 /* ---------------- story page ---------------- */
 function wordCard(w) {
   return `
@@ -45,9 +181,12 @@ function wordCard(w) {
       <div class="hu">${esc(w.hu)}</div>
       <div class="en">${esc(w.en)}</div>
       <div class="ctx">${esc(w.ctx || '')}</div>
-      <button class="play" ${w.clip ? '' : 'disabled'} data-clip="${esc(w.clip || '')}">
-        ${w.clip ? '▶ Play' : 'no audio'}
-      </button>
+      <div class="word-actions">
+        <button class="play" ${w.clip ? '' : 'disabled'} data-clip="${esc(w.clip || '')}">
+          ${w.clip ? '▶ Play' : 'no audio'}
+        </button>
+        ${w.clip ? `<button class="play slow" data-clip="${esc(w.clip)}" data-rate="0.7">0.7×</button>` : ''}
+      </div>
     </article>`;
 }
 
@@ -64,7 +203,8 @@ function quizBlock(items, kind) {
     </div>`;
 }
 
-function wireQuiz(root, items) {
+function wireQuiz(root, items, storyId) {
+  if (!root) return;
   if (!items || !items.length) { root.style.display = 'none'; return; }
   const box = root;
   const opts = $('.options', box);
@@ -89,8 +229,10 @@ function wireQuiz(root, items) {
   function answer(idx, btn) {
     const q = items[i];
     const correct = q.options.findIndex(o => o.correct);
+    const ok = idx === correct;
+    if (q.correctHu && storyId) srsRecord(`${storyId}:${q.correctHu}`, ok);
     $$('.option', opts).forEach(b => (b.disabled = true));
-    if (idx === correct) {
+    if (ok) {
       btn.classList.add('correct'); score++;
       fb.textContent = q.explain || 'Correct.';
       fb.classList.remove('bad');
@@ -114,7 +256,84 @@ function wireQuiz(root, items) {
   draw();
 }
 
+/* ---------------- YouTube player controls ---------------- */
+let ytReady = null;
+function loadYouTubeApi() {
+  if (window.YT && window.YT.Player) return Promise.resolve();
+  if (ytReady) return ytReady;
+  ytReady = new Promise(resolve => {
+    window.onYouTubeIframeAPIReady = () => resolve();
+    const s = document.createElement('script');
+    s.src = 'https://www.youtube.com/iframe_api';
+    document.head.appendChild(s);
+    setTimeout(resolve, 6000);
+  });
+  return ytReady;
+}
+
+async function setupPlayer(story, host) {
+  const controls = $('.player-controls', host);
+  if (!controls || !story.video) return;
+  const seg = story.watch || { start: 0, end: 120 };
+  await loadYouTubeApi();
+  if (!window.YT || !window.YT.Player) { controls.style.display = 'none'; return; }
+
+  let player;
+  try {
+    player = new YT.Player('yt-player', {
+      videoId: story.video,
+      host: 'https://www.youtube-nocookie.com',
+      playerVars: { rel: 0, modestbranding: 1, origin: location.origin },
+      events: { onReady: () => { controls.classList.add('ready'); } },
+    });
+  } catch (e) { controls.style.display = 'none'; return; }
+  window.__mmkPlayer = player;
+  setTimeout(() => {
+    if (!controls.classList.contains('ready')) controls.style.display = 'none';
+  }, 9000);
+
+  let loop = false, timer = null;
+  const loopBtn = $('.ctrl-loop', controls);
+  const speedButtons = $$('.ctrl-speed', controls);
+
+  speedButtons.forEach(b => b.addEventListener('click', () => {
+    speedButtons.forEach(x => x.classList.toggle('active', x === b));
+    try { player.setPlaybackRate(Number(b.dataset.rate)); } catch (e) {}
+  }));
+  const def = speedButtons.find(b => Number(b.dataset.rate) === 0.85);
+  if (def) { def.classList.add('active'); }
+
+  if (loopBtn) loopBtn.addEventListener('click', () => {
+    loop = !loop;
+    loopBtn.classList.toggle('active', loop);
+    loopBtn.textContent = loop ? 'Looping this part' : 'Loop this part';
+    clearInterval(timer);
+    if (loop) {
+      try { player.seekTo(seg.start, true); player.playVideo(); } catch (e) {}
+      timer = setInterval(() => {
+        try { if (player.getCurrentTime && player.getCurrentTime() > seg.end) player.seekTo(seg.start, true); } catch (e) {}
+      }, 700);
+    }
+  });
+
+  const startBtn = $('.ctrl-start', controls);
+  if (startBtn) startBtn.addEventListener('click', () => {
+    try { player.seekTo(seg.start, true); player.playVideo(); } catch (e) {}
+  });
+
+  const capBtn = $('.ctrl-captions', controls);
+  if (capBtn) capBtn.addEventListener('click', () => {
+    const on = capBtn.classList.toggle('active');
+    try {
+      player.loadModule('captions');
+      player.setOption('captions', 'track', on ? { languageCode: 'hu' } : {});
+    } catch (e) {}
+  });
+}
+
+/* ---------------- tiles ---------------- */
 function renderTiles(container, tasks) {
+  if (!container) return;
   if (!tasks || !tasks.length) { container.innerHTML = ''; return; }
   let t = 0;
   const target = $('.tiles-target', container);
@@ -204,11 +423,14 @@ function tierPanel(name, story) {
   if (name === '15') {
     html += `
       <h2 class="section">Three lines to shadow</h2>
-      <p class="section-note">Play the line, say it out loud, then play it again.</p>
+      <p class="section-note">Play the line, say it out loud, then play it again. Match the speed of the film, not your own.</p>
       ${(story.sentences || []).map(s => `
         <div class="sentence">
           <div class="hu">${esc(s.hu)}<span class="en">${esc(s.en)}</span></div>
-          <button class="play" data-clip="${esc(s.clip || '')}" ${s.clip ? '' : 'disabled'}>▶</button>
+          <div class="word-actions">
+            <button class="play" data-clip="${esc(s.clip || '')}" ${s.clip ? '' : 'disabled'}>▶</button>
+            <button class="play slow" data-clip="${esc(s.clip || '')}" data-rate="0.7" ${s.clip ? '' : 'disabled'}>0.7×</button>
+          </div>
         </div>`).join('')}
       <h2 class="section">Comprehension</h2>
       ${quizBlock([], 'meaning')}`;
@@ -233,9 +455,23 @@ async function renderStory() {
         <p class="story-sub">${esc(s.en)} · ${esc(s.duration)} · ${s.words.length} words</p>
       </header>
       <div class="player">
-        <iframe src="https://www.youtube-nocookie.com/embed/${esc(s.video)}?rel=0"
-          title="${esc(s.hu)}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; picture-in-picture"
-          allowfullscreen loading="lazy"></iframe>
+        <div id="yt-player"></div>
+        <noscript><a href="https://www.youtube.com/watch?v=${esc(s.video)}">Watch the film on YouTube</a></noscript>
+      </div>
+      <div class="player-controls">
+        <div class="ctrl-group">
+          <span class="ctrl-label">Speed</span>
+          <button class="ctrl ctrl-speed" data-rate="0.5" type="button">0.5×</button>
+          <button class="ctrl ctrl-speed" data-rate="0.85" type="button">0.85×</button>
+          <button class="ctrl ctrl-speed" data-rate="1" type="button">1×</button>
+        </div>
+        <div class="ctrl-group">
+          <button class="ctrl ctrl-start" type="button">Start at the lesson clip</button>
+          <button class="ctrl ctrl-loop" type="button">Loop this part</button>
+        </div>
+        <div class="ctrl-group">
+          <button class="ctrl ctrl-captions" type="button">Hungarian captions</button>
+        </div>
       </div>
       <p class="player-note">${esc(s.videoNote || '')} <a href="https://www.youtube.com/watch?v=${esc(s.video)}" target="_blank" rel="noopener">YouTube ↗</a></p>
 
@@ -252,10 +488,9 @@ async function renderStory() {
         Words come from the film's own dialogue, hand-picked and glossed.
       </p>`;
 
-    // reveal / play
     host.addEventListener('click', e => {
       const play = e.target.closest('.play');
-      if (play) { e.stopPropagation(); playClip(play.dataset.clip); return; }
+      if (play) { e.stopPropagation(); playClip(play.dataset.clip, Number(play.dataset.rate || 1)); return; }
       const card = e.target.closest('.word');
       if (card) card.classList.toggle('revealed');
     });
@@ -265,7 +500,6 @@ async function renderStory() {
       }
     });
 
-    // tabs
     const panels = { 5: $('[data-panel="5"]', host), 10: $('[data-panel="10"]', host), 15: $('[data-panel="15"]', host) };
     $$('.tier-btn', host).forEach(btn => btn.addEventListener('click', () => {
       const tier = btn.dataset.tier;
@@ -274,18 +508,16 @@ async function renderStory() {
       if (!panels[tier].dataset.built) {
         panels[tier].innerHTML = tierPanel(tier, s);
         panels[tier].dataset.built = '1';
-        if (tier === '10' || tier === '15') {
-          renderTiles($('.tiles', panels[tier]), s.tiles);
-        }
+        if (tier === '10' || tier === '15') renderTiles($('.tiles', panels[tier]), s.tiles);
         const qEl = $('.quiz[data-kind="meaning"]', panels[tier]);
-        if (qEl) wireQuiz(qEl, s.comprehension);
+        if (qEl) wireQuiz(qEl, s.comprehension, s.id);
       }
       window.scrollTo({ top: panels[tier].offsetTop - 80, behavior: 'smooth' });
     }));
 
-    // build 5-min quiz now (needs clips)
     const q5 = s.quiz || [];
-    wireQuiz($('[data-panel="5"] .quiz'), q5);
+    wireQuiz($('[data-panel="5"] .quiz'), q5, s.id);
+    setupPlayer(s, host);
   } catch (e) {
     host.innerHTML = '<p class="loading">Story not found. <a href="index.html">All stories</a></p>';
   }
@@ -293,5 +525,6 @@ async function renderStory() {
 
 document.addEventListener('DOMContentLoaded', () => {
   renderIndex();
+  renderReview();
   renderStory();
 });
