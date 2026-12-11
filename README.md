@@ -17,7 +17,7 @@ Each story has three tiers cut from the same material:
 | 10 min | the same words plus one grammar point the film repeats, and a word-order tile game |
 | 15 min | the whole episode, five comprehension questions, and three lines to shadow |
 
-The English gloss is hidden until you tap the card. Guessing first, translation second: reading a translation teaches the translation, guessing teaches the word.
+The English gloss sits under every Hungarian word from the start; the guessing happens in the quizzes, where the meaning is not shown until you answer.
 
 ## How the practice is set up
 

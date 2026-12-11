@@ -181,8 +181,7 @@ async function renderReview() {
 /* ---------------- story page ---------------- */
 function wordCard(w) {
   return `
-    <article class="word" data-word="${esc(w.hu)}" tabindex="0">
-      <span class="hint">tap to reveal</span>
+    <article class="word" data-word="${esc(w.hu)}">
       <span class="emoji" aria-hidden="true">${w.emoji || '•'}</span>
       <div class="hu">${esc(w.hu)}</div>
       <div class="en">${esc(w.en)}</div>
@@ -499,11 +498,6 @@ async function renderStory() {
       if (play) { e.stopPropagation(); playClip(play.dataset.clip, Number(play.dataset.rate || 1)); return; }
       const card = e.target.closest('.word');
       if (card) card.classList.toggle('revealed');
-    });
-    host.addEventListener('keydown', e => {
-      if ((e.key === 'Enter' || e.key === ' ') && e.target.classList?.contains('word')) {
-        e.preventDefault(); e.target.classList.toggle('revealed');
-      }
     });
 
     const panels = { 5: $('[data-panel="5"]', host), 10: $('[data-panel="10"]', host), 15: $('[data-panel="15"]', host) };
