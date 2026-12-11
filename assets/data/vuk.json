@@ -1,13 +1,13 @@
 {
  "id": "vuk",
  "hu": "Vuk",
- "en": "Vuk (1981) — the little fox",
+ "en": "Vuk (1981), the little fox",
  "emoji": "🦊",
- "video": "K9tghJ1cwsg",
- "duration": "43 min",
+ "video": "MjbywdXm1WU",
+ "duration": "10 min excerpt",
  "credit": "Dargay Attila, Pannónia Filmstúdió",
- "source": "Vuk (full film)",
- "videoNote": "The whole film, in Hungarian.",
+ "source": "Vuk (1981), official excerpt",
+ "videoNote": "The official ten-minute excerpt from the film. The full film streams on Filmio.",
  "watch": {
   "start": 0,
   "end": 120
@@ -143,7 +143,7 @@
   {
    "clip": "assets/audio/vuk/róka.mp3",
    "correctHu": "róka",
-   "explain": "róka — fox",
+   "explain": "róka: fox",
    "options": [
     {
      "emoji": "🐕",
@@ -170,7 +170,7 @@
   {
    "clip": "assets/audio/vuk/erdő.mp3",
    "correctHu": "erdő",
-   "explain": "erdő — forest",
+   "explain": "erdő: forest",
    "options": [
     {
      "emoji": "🏹",
@@ -197,7 +197,7 @@
   {
    "clip": "assets/audio/vuk/kutya.mp3",
    "correctHu": "kutya",
-   "explain": "kutya — dog",
+   "explain": "kutya: dog",
    "options": [
     {
      "emoji": "🏹",
@@ -224,7 +224,7 @@
   {
    "clip": "assets/audio/vuk/víz.mp3",
    "correctHu": "víz",
-   "explain": "víz — water",
+   "explain": "víz: water",
    "options": [
     {
      "emoji": "🦊",
@@ -251,7 +251,7 @@
   {
    "clip": "assets/audio/vuk/éjszaka.mp3",
    "correctHu": "éjszaka",
-   "explain": "éjszaka — night",
+   "explain": "éjszaka: night",
    "options": [
     {
      "emoji": "🦊",
@@ -365,5 +365,6 @@
    ],
    "explain": ""
   }
- ]
+ ],
+ "audioNote": "Word clips on this page are cut from the Hungaroton audio dramatization of the story, not from the film."
 }

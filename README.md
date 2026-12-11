@@ -6,7 +6,7 @@ Live site: https://percyblackassistant-cpu.github.io/magyar-mese-klub/
 
 ## What is in here
 
-- **Vuk** (1981, Dargay Attila) — 43 minutes, 10 words, grammar: the plural `-k`.
+- **Vuk** (1981, Dargay Attila) — ten-minute official film excerpt, 10 words, grammar: the plural `-k`.
 - **Hamupipőke** (Cinderella, Magyar népmesék) — 6 minutes, 9 words, grammar: the past tense `-t`.
 
 Each story has three tiers cut from the same material:
@@ -53,10 +53,11 @@ python3 scripts/build.py
 
 ## Sources
 
-- Vuk (teljes film, magyar hang): https://www.youtube.com/watch?v=K9tghJ1cwsg
+- Vuk (1981), official ten-minute excerpt (Nemzeti Filmintezet): https://www.youtube.com/watch?v=MjbywdXm1WU
+- Full film (streaming, subscription): https://filmio.hu
 - Hamupipőke — Magyar népmesék: https://www.youtube.com/watch?v=8geiXHWcci4
 
-Both are third-party uploads, embedded from YouTube rather than re-hosted. Only short clips (3 seconds) are cut, for language-learning playback on the word cards.
+The films are embedded from YouTube, not re-hosted: the Vuk footage is the National Film Institute's official excerpt, and the full film streams on Filmio. Only short clips (3 seconds) are cut, for language-learning playback on the word cards. The Vuk word clips and the story page's audio come from the Hungaroton audio dramatization of the story, not from the film print.
 
 ## Next
 

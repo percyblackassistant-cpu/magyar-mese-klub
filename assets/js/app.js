@@ -691,7 +691,7 @@ async function renderLesson() {
     showStep(`
       <section class="lesson-step">
         <h2 class="step-kicker" tabindex="-1">Step 1: Prep</h2>
-        <p class="step-note">All eight of these words are spoken in the next four minutes of the film.</p>
+        <p class="step-note">All eight of these words are spoken between ${timeLabel(scene.start)} and ${timeLabel(scene.end)} of the film excerpt.</p>
         <div class="word-grid lesson-words">${cards}</div>
         <p class="heard-count" aria-live="polite">Heard 0 of ${words.length}</p>
         ${patternHtml}
@@ -845,7 +845,7 @@ async function renderLesson() {
         <h2 class="step-kicker" tabindex="-1">Step 5: Watch</h2>
         <div class="unlock">
           <h3>You know these words. Now watch the scene.</h3>
-          <p>The scene runs from ${timeLabel(scene.end)} in the film, and every word above is spoken inside it.</p>
+          <p>The scene runs from ${timeLabel(scene.start)} to ${timeLabel(scene.end)} in the film, and every word above is spoken inside it.</p>
           <button class="btn primary" type="button" id="watch-scene">Watch the scene</button>
           <div class="scene-player" id="scene-player"></div>
           <p class="scene-link"><a class="unlock-link" href="${esc(watchUrl)}" target="_blank" rel="noopener">open it on YouTube</a></p>

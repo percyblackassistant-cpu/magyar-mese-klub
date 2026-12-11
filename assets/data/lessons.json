@@ -4,32 +4,32 @@
       "id": "vuk-a1",
       "film": "vuk",
       "title": "Level 1: Vuk",
-      "subtitle": "Twelve scenes, 8 words each, then the whole film",
-      "video": "K9tghJ1cwsg",
-      "videoCredit": "Vuk (1981), Dargay Attila, Pannónia Filmstúdió",
-      "lessonCount": 12,
+      "subtitle": "Eight words a scene, then the scene itself, from the 1981 film",
+      "video": "MjbywdXm1WU",
+      "videoCredit": "Vuk (1981), dir. Attila Dargay, Pannonia Filmstudio. Footage: official excerpt on the Nemzeti Filmintezet channel. The full film streams on Filmio.",
+      "lessonCount": 2,
       "lessons": [
         {
           "id": "vuk-l1",
           "n": 1,
-          "title": "The first morning",
+          "title": "The fox in the yard",
           "built": true,
-          "scene": { "start": 0, "end": 235 },
-          "sceneNote": "The opening four minutes: the fox parents, the hunter's forest, and the first mention of Vuk.",
+          "scene": { "start": 60, "end": 285 },
+          "sceneNote": "A man counts his eggs and his ducks, and works out who has been visiting. This is the film itself, from 1:00 to 4:45.",
           "pattern": {
-            "hu": "Nézd!",
-            "en": "Look!",
-            "body": "Nézd comes from nézni, to look. The -d ending turns it into a command to one person, so it is what one fox says to another when there is something to see. It is worth learning first because you can use it the moment you point at anything."
+            "hu": "A liba lába",
+            "en": "the goose's leg",
+            "body": "When something belongs to something else, Hungarian puts -a or -e on the owner's word: liba becomes liba lába, the goose's leg. The film keeps coming back to that leg, so you will hear the pattern more than once. Learn it as a whole phrase first; the endings make sense later."
           },
           "words": [
-            { "hu": "róka", "en": "fox", "emoji": "🦊", "clip": "assets/audio/vuk-l1/róka.mp3", "ts": 148.8 },
-            { "hu": "kölyök", "en": "cub, kid", "emoji": "🐾", "clip": "assets/audio/vuk-l1/kölyök.mp3", "ts": 30.5 },
-            { "hu": "anya", "en": "mother", "emoji": "👩", "clip": "assets/audio/vuk-l1/anya.mp3", "ts": 157.1 },
-            { "hu": "szem", "en": "eye", "emoji": "👁️", "clip": "assets/audio/vuk-l1/szem.mp3", "ts": 162.8 },
-            { "hu": "néz", "en": "to look", "emoji": "👀", "clip": "assets/audio/vuk-l1/néz.mp3", "ts": 167.5 },
-            { "hu": "erdő", "en": "forest", "emoji": "🌳", "clip": "assets/audio/vuk-l1/erdő.mp3", "ts": 211.0 },
-            { "hu": "fél", "en": "to be afraid", "emoji": "😨", "clip": "assets/audio/vuk-l1/fél.mp3", "ts": 66.1 },
-            { "hu": "megy", "en": "to go", "emoji": "🚶", "clip": "assets/audio/vuk-l1/megy.mp3", "ts": 220.3 }
+            { "hu": "jön", "en": "to come", "emoji": "🚶", "clip": "assets/audio/vuk-l1/jön.mp3", "ts": 67.2 },
+            { "hu": "kacsa", "en": "duck", "emoji": "🦆", "clip": "assets/audio/vuk-l1/kacsa.mp3", "ts": 76.7 },
+            { "hu": "tojás", "en": "egg", "emoji": "🥚", "clip": "assets/audio/vuk-l1/tojás.mp3", "ts": 102.6 },
+            { "hu": "visz", "en": "to carry, to take", "emoji": "🧺", "clip": "assets/audio/vuk-l1/visz.mp3", "ts": 104.2 },
+            { "hu": "róka", "en": "fox", "emoji": "🦊", "clip": "assets/audio/vuk-l1/róka.mp3", "ts": 143.2 },
+            { "hu": "nagyon", "en": "very", "emoji": "‼️", "clip": "assets/audio/vuk-l1/nagyon.mp3", "ts": 144.8 },
+            { "hu": "szép", "en": "beautiful, nice", "emoji": "🌸", "clip": "assets/audio/vuk-l1/szép.mp3", "ts": 162.9 },
+            { "hu": "láb", "en": "leg, foot", "emoji": "🦵", "clip": "assets/audio/vuk-l1/láb.mp3", "ts": 276.0 }
           ],
           "games": ["hear-picture", "hear-word", "read-meaning"],
           "postReview": 3
