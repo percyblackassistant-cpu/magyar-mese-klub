@@ -57,7 +57,7 @@ python3 scripts/build.py
 - Full film (streaming, subscription): https://filmio.hu
 - Hamupipőke — Magyar népmesék: https://www.youtube.com/watch?v=8geiXHWcci4
 
-The films are embedded from YouTube, not re-hosted: the Vuk footage is the National Film Institute's official excerpt, and the full film streams on Filmio. Only short clips (3 seconds) are cut, for language-learning playback on the word cards. The Vuk word clips and the story page's audio come from the Hungaroton audio dramatization of the story, not from the film print.
+The films are embedded from YouTube, not re-hosted: the Vuk footage is the National Film Institute's official excerpt, and the full film streams on Filmio. Only short clips (3 seconds) are cut, for language-learning playback on the word cards. Lesson 1 uses clips cut from the film print; the older story page for Vuk still uses the Hungaroton audio dramatization, and says so.
 
 ## Next
 
