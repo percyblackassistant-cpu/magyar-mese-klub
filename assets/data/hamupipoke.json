@@ -1,0 +1,358 @@
+{
+ "id": "hamupipoke",
+ "hu": "Hamupipőke",
+ "en": "Cinderella — Hungarian folk tale",
+ "emoji": "👠",
+ "video": "8geiXHWcci4",
+ "duration": "6 perc",
+ "credit": "Magyar népmesék · Hungarian Folk Tales",
+ "source": "Hamupipőke",
+ "videoNote": "Rövid mese, tiszta magyar hang.",
+ "words": [
+  {
+   "hu": "lány",
+   "en": "girl, daughter",
+   "emoji": "👧",
+   "tier": 1,
+   "clip": "assets/audio/hamupipoke/lány.mp3"
+  },
+  {
+   "hu": "mostoha",
+   "en": "stepmother",
+   "emoji": "🧹",
+   "tier": 1,
+   "clip": "assets/audio/hamupipoke/mostoha.mp3"
+  },
+  {
+   "hu": "borsó",
+   "en": "pea",
+   "emoji": "🫛",
+   "tier": 1,
+   "clip": "assets/audio/hamupipoke/borsó.mp3"
+  },
+  {
+   "hu": "galamb",
+   "en": "dove, pigeon",
+   "emoji": "🕊️",
+   "tier": 1,
+   "clip": "assets/audio/hamupipoke/galamb.mp3"
+  },
+  {
+   "hu": "királyfi",
+   "en": "prince",
+   "emoji": "🤴",
+   "tier": 1,
+   "clip": "assets/audio/hamupipoke/királyfi.mp3"
+  },
+  {
+   "hu": "cipellő",
+   "en": "little shoe, slipper",
+   "emoji": "👠",
+   "tier": 1,
+   "clip": "assets/audio/hamupipoke/cipellő.mp3"
+  },
+  {
+   "hu": "szép",
+   "en": "beautiful",
+   "emoji": "✨",
+   "tier": 1,
+   "clip": "assets/audio/hamupipoke/szép.mp3"
+  },
+  {
+   "hu": "vasárnap",
+   "en": "Sunday",
+   "emoji": "📅",
+   "tier": 1,
+   "clip": "assets/audio/hamupipoke/vasárnap.mp3"
+  },
+  {
+   "hu": "dió",
+   "en": "walnut",
+   "emoji": "🌰",
+   "tier": 2,
+   "clip": "assets/audio/hamupipoke/dió.mp3"
+  }
+ ],
+ "grammar": {
+  "title": "Múlt idő: a -t végződés · the past tense",
+  "body": "Hungarian tells a story in the past by putting -t on the verb. The tale repeats three of them on the first page: volt (was), elment (went away), maradt (stayed).\nThe person is in the ending, so one word can be a whole sentence: elment = he or she went away.",
+  "examples": [
+   {
+    "hu": "Volt egyszer egy szegény ember.",
+    "en": "Once there was a poor man."
+   },
+   {
+    "hu": "A mostoha elment a misére.",
+    "en": "The stepmother went to mass."
+   },
+   {
+    "hu": "Hamupipőke otthon maradt.",
+    "en": "Cinderella stayed at home."
+   }
+  ]
+ },
+ "sentences": [
+  {
+   "hu": "Volt egyszer egy szegény ember.",
+   "en": "Once there was a poor man.",
+   "clip": "assets/audio/hamupipoke/sent-0.mp3"
+  },
+  {
+   "hu": "A mostoha elment a misére.",
+   "en": "The stepmother went to mass.",
+   "clip": "assets/audio/hamupipoke/sent-1.mp3"
+  },
+  {
+   "hu": "A királyfi rögtön utána ment.",
+   "en": "The prince went after her at once.",
+   "clip": "assets/audio/hamupipoke/sent-2.mp3"
+  }
+ ],
+ "tiles": [
+  {
+   "en": "The stepmother went to mass.",
+   "hu": [
+    "A",
+    "mostoha",
+    "elment",
+    "a",
+    "misére."
+   ]
+  },
+  {
+   "en": "Cinderella stayed at home.",
+   "hu": [
+    "Hamupipőke",
+    "otthon",
+    "maradt."
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "clip": "assets/audio/hamupipoke/borsó.mp3",
+   "correctHu": "borsó",
+   "explain": "borsó — pea",
+   "options": [
+    {
+     "emoji": "🧹",
+     "hu": "mostoha",
+     "correct": false
+    },
+    {
+     "emoji": "🫛",
+     "hu": "borsó",
+     "correct": true
+    },
+    {
+     "emoji": "👧",
+     "hu": "lány",
+     "correct": false
+    },
+    {
+     "emoji": "🕊️",
+     "hu": "galamb",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "clip": "assets/audio/hamupipoke/galamb.mp3",
+   "correctHu": "galamb",
+   "explain": "galamb — dove, pigeon",
+   "options": [
+    {
+     "emoji": "🫛",
+     "hu": "borsó",
+     "correct": false
+    },
+    {
+     "emoji": "🧹",
+     "hu": "mostoha",
+     "correct": false
+    },
+    {
+     "emoji": "👧",
+     "hu": "lány",
+     "correct": false
+    },
+    {
+     "emoji": "🕊️",
+     "hu": "galamb",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "clip": "assets/audio/hamupipoke/királyfi.mp3",
+   "correctHu": "királyfi",
+   "explain": "királyfi — prince",
+   "options": [
+    {
+     "emoji": "👧",
+     "hu": "lány",
+     "correct": false
+    },
+    {
+     "emoji": "🫛",
+     "hu": "borsó",
+     "correct": false
+    },
+    {
+     "emoji": "🤴",
+     "hu": "királyfi",
+     "correct": true
+    },
+    {
+     "emoji": "🧹",
+     "hu": "mostoha",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "clip": "assets/audio/hamupipoke/cipellő.mp3",
+   "correctHu": "cipellő",
+   "explain": "cipellő — little shoe, slipper",
+   "options": [
+    {
+     "emoji": "🫛",
+     "hu": "borsó",
+     "correct": false
+    },
+    {
+     "emoji": "👧",
+     "hu": "lány",
+     "correct": false
+    },
+    {
+     "emoji": "🧹",
+     "hu": "mostoha",
+     "correct": false
+    },
+    {
+     "emoji": "👠",
+     "hu": "cipellő",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "clip": "assets/audio/hamupipoke/szép.mp3",
+   "correctHu": "szép",
+   "explain": "szép — beautiful",
+   "options": [
+    {
+     "emoji": "🫛",
+     "hu": "borsó",
+     "correct": false
+    },
+    {
+     "emoji": "👧",
+     "hu": "lány",
+     "correct": false
+    },
+    {
+     "emoji": "🧹",
+     "hu": "mostoha",
+     "correct": false
+    },
+    {
+     "emoji": "✨",
+     "hu": "szép",
+     "correct": true
+    }
+   ]
+  }
+ ],
+ "comprehension": [
+  {
+   "q": "Who had a daughter at the start?",
+   "options": [
+    {
+     "label": "A poor man",
+     "correct": true
+    },
+    {
+     "label": "The stepmother",
+     "correct": false
+    },
+    {
+     "label": "The prince",
+     "correct": false
+    },
+    {
+     "label": "The priest",
+     "correct": false
+    }
+   ],
+   "explain": ""
+  },
+  {
+   "q": "What did the stepmother make Cinderella pick out of the ashes?",
+   "options": [
+    {
+     "label": "Peas",
+     "correct": true
+    },
+    {
+     "label": "Walnuts",
+     "correct": false
+    },
+    {
+     "label": "Wheat",
+     "correct": false
+    },
+    {
+     "label": "Coins",
+     "correct": false
+    }
+   ],
+   "explain": ""
+  },
+  {
+   "q": "Who helped her do it?",
+   "options": [
+    {
+     "label": "Doves",
+     "correct": true
+    },
+    {
+     "label": "The prince",
+     "correct": false
+    },
+    {
+     "label": "A fox",
+     "correct": false
+    },
+    {
+     "label": "The neighbours",
+     "correct": false
+    }
+   ],
+   "explain": ""
+  },
+  {
+   "q": "What did she lose at the church?",
+   "options": [
+    {
+     "label": "A slipper",
+     "correct": true
+    },
+    {
+     "label": "A ring",
+     "correct": false
+    },
+    {
+     "label": "A dress",
+     "correct": false
+    },
+    {
+     "label": "A walnut",
+     "correct": false
+    }
+   ],
+   "explain": ""
+  }
+ ]
+}

@@ -1,0 +1,365 @@
+{
+ "id": "vuk",
+ "hu": "Vuk",
+ "en": "Vuk (1981) — the little fox",
+ "emoji": "🦊",
+ "video": "K9tghJ1cwsg",
+ "duration": "43 perc",
+ "credit": "Dargay Attila, Pannónia Filmstúdió",
+ "source": "Vuk (teljes mese)",
+ "videoNote": "A teljes film, magyar hanggal.",
+ "words": [
+  {
+   "hu": "róka",
+   "en": "fox",
+   "emoji": "🦊",
+   "tier": 1,
+   "clip": "assets/audio/vuk/róka.mp3"
+  },
+  {
+   "hu": "erdő",
+   "en": "forest",
+   "emoji": "🌲",
+   "tier": 1,
+   "clip": "assets/audio/vuk/erdő.mp3"
+  },
+  {
+   "hu": "vadász",
+   "en": "hunter",
+   "emoji": "🏹",
+   "tier": 1,
+   "clip": "assets/audio/vuk/vadász.mp3"
+  },
+  {
+   "hu": "kutya",
+   "en": "dog",
+   "emoji": "🐕",
+   "tier": 1,
+   "clip": "assets/audio/vuk/kutya.mp3"
+  },
+  {
+   "hu": "ember",
+   "en": "human, person",
+   "emoji": "🧍",
+   "tier": 1,
+   "clip": "assets/audio/vuk/ember.mp3"
+  },
+  {
+   "hu": "víz",
+   "en": "water",
+   "emoji": "💧",
+   "tier": 1,
+   "clip": "assets/audio/vuk/víz.mp3"
+  },
+  {
+   "hu": "szél",
+   "en": "wind",
+   "emoji": "🌬️",
+   "tier": 1,
+   "clip": "assets/audio/vuk/szél.mp3"
+  },
+  {
+   "hu": "éjszaka",
+   "en": "night",
+   "emoji": "🌙",
+   "tier": 1,
+   "clip": "assets/audio/vuk/éjszaka.mp3"
+  },
+  {
+   "hu": "fészek",
+   "en": "nest",
+   "emoji": "🪺",
+   "tier": 2,
+   "clip": "assets/audio/vuk/fészek.mp3"
+  },
+  {
+   "hu": "csend",
+   "en": "silence, quiet",
+   "emoji": "🤫",
+   "tier": 2,
+   "clip": "assets/audio/vuk/csend.mp3"
+  }
+ ],
+ "grammar": {
+  "title": "A többes szám: -k · the plural",
+  "body": "Hungarian makes a plural by adding -k to the noun, and the vowel before it often shifts to keep the word easy to say. The film says rókák (foxes) constantly, because Vuk grows up among them.\nYou do not need the plural when there is already a number: két róka, not két rókák.",
+  "examples": [
+   {
+    "hu": "róka → rókák",
+    "en": "fox → foxes"
+   },
+   {
+    "hu": "kutya → kutyák",
+    "en": "dog → dogs"
+   },
+   {
+    "hu": "ember → emberek",
+    "en": "person → people"
+   }
+  ]
+ },
+ "sentences": [
+  {
+   "hu": "Nem vagyok fáradt.",
+   "en": "I am not tired.",
+   "clip": "assets/audio/vuk/sent-0.mp3"
+  },
+  {
+   "hu": "Azóta itt vagyok.",
+   "en": "Since then I have been here.",
+   "clip": "assets/audio/vuk/sent-1.mp3"
+  },
+  {
+   "hu": "Biztosan visszajössz értem.",
+   "en": "You will surely come back for me.",
+   "clip": "assets/audio/vuk/sent-2.mp3"
+  }
+ ],
+ "tiles": [
+  {
+   "en": "The fox is in the forest.",
+   "hu": [
+    "A",
+    "róka",
+    "az",
+    "erdőben",
+    "van."
+   ]
+  },
+  {
+   "en": "The hunter is coming.",
+   "hu": [
+    "Jön",
+    "a",
+    "vadász."
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "clip": "assets/audio/vuk/róka.mp3",
+   "correctHu": "róka",
+   "explain": "róka — fox",
+   "options": [
+    {
+     "emoji": "🐕",
+     "hu": "kutya",
+     "correct": false
+    },
+    {
+     "emoji": "🏹",
+     "hu": "vadász",
+     "correct": false
+    },
+    {
+     "emoji": "🦊",
+     "hu": "róka",
+     "correct": true
+    },
+    {
+     "emoji": "🌲",
+     "hu": "erdő",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "clip": "assets/audio/vuk/erdő.mp3",
+   "correctHu": "erdő",
+   "explain": "erdő — forest",
+   "options": [
+    {
+     "emoji": "🏹",
+     "hu": "vadász",
+     "correct": false
+    },
+    {
+     "emoji": "🦊",
+     "hu": "róka",
+     "correct": false
+    },
+    {
+     "emoji": "🌲",
+     "hu": "erdő",
+     "correct": true
+    },
+    {
+     "emoji": "🐕",
+     "hu": "kutya",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "clip": "assets/audio/vuk/kutya.mp3",
+   "correctHu": "kutya",
+   "explain": "kutya — dog",
+   "options": [
+    {
+     "emoji": "🏹",
+     "hu": "vadász",
+     "correct": false
+    },
+    {
+     "emoji": "🦊",
+     "hu": "róka",
+     "correct": false
+    },
+    {
+     "emoji": "🐕",
+     "hu": "kutya",
+     "correct": true
+    },
+    {
+     "emoji": "🌲",
+     "hu": "erdő",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "clip": "assets/audio/vuk/víz.mp3",
+   "correctHu": "víz",
+   "explain": "víz — water",
+   "options": [
+    {
+     "emoji": "🦊",
+     "hu": "róka",
+     "correct": false
+    },
+    {
+     "emoji": "🏹",
+     "hu": "vadász",
+     "correct": false
+    },
+    {
+     "emoji": "💧",
+     "hu": "víz",
+     "correct": true
+    },
+    {
+     "emoji": "🌲",
+     "hu": "erdő",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "clip": "assets/audio/vuk/éjszaka.mp3",
+   "correctHu": "éjszaka",
+   "explain": "éjszaka — night",
+   "options": [
+    {
+     "emoji": "🦊",
+     "hu": "róka",
+     "correct": false
+    },
+    {
+     "emoji": "🏹",
+     "hu": "vadász",
+     "correct": false
+    },
+    {
+     "emoji": "🌲",
+     "hu": "erdő",
+     "correct": false
+    },
+    {
+     "emoji": "🌙",
+     "hu": "éjszaka",
+     "correct": true
+    }
+   ]
+  }
+ ],
+ "comprehension": [
+  {
+   "q": "Who is Vuk?",
+   "options": [
+    {
+     "label": "A young fox",
+     "correct": true
+    },
+    {
+     "label": "A dog",
+     "correct": false
+    },
+    {
+     "label": "A hunter",
+     "correct": false
+    },
+    {
+     "label": "A crow",
+     "correct": false
+    }
+   ],
+   "explain": ""
+  },
+  {
+   "q": "Where does Vuk live?",
+   "options": [
+    {
+     "label": "In the forest",
+     "correct": true
+    },
+    {
+     "label": "In a village house",
+     "correct": false
+    },
+    {
+     "label": "In a church",
+     "correct": false
+    },
+    {
+     "label": "By the sea",
+     "correct": false
+    }
+   ],
+   "explain": ""
+  },
+  {
+   "q": "Who is the danger in the story?",
+   "options": [
+    {
+     "label": "The hunters",
+     "correct": true
+    },
+    {
+     "label": "The other foxes",
+     "correct": false
+    },
+    {
+     "label": "The wind",
+     "correct": false
+    },
+    {
+     "label": "The water",
+     "correct": false
+    }
+   ],
+   "explain": ""
+  },
+  {
+   "q": "What do the foxes keep talking about?",
+   "options": [
+    {
+     "label": "Freedom",
+     "correct": true
+    },
+    {
+     "label": "Money",
+     "correct": false
+    },
+    {
+     "label": "Food only",
+     "correct": false
+    },
+    {
+     "label": "The weather",
+     "correct": false
+    }
+   ],
+   "explain": ""
+  }
+ ]
+}
