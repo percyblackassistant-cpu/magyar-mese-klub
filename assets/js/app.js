@@ -22,7 +22,12 @@ function setPlaying(btn, on) {
     btn.removeAttribute('aria-pressed');
   }
 }
+let userGestured = false;
+['pointerdown', 'keydown', 'touchstart'].forEach(function (ev) {
+  window.addEventListener(ev, function () { userGestured = true; }, { once: true, capture: true, passive: true });
+});
 function playClip(clip, rate = 1, btn = null) {
+  if (!userGestured) return;
   if (!clip) return;
   setPlaying(playingBtn, false);
   playingBtn = btn;
@@ -158,7 +163,6 @@ function buildReview(container, stories) {
         ${o.emoji ? `<span aria-hidden="true">${o.emoji}</span>` : esc(o.hu)}
       </button>`).join('');
     $$('.option', opts).forEach(btn => btn.addEventListener('click', () => answer(options.find(o => o.key === btn.dataset.key), btn)));
-    playClip(w.clip);
   }
 
   function answer(chosen, btn) {
