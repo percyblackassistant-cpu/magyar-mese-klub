@@ -1,6 +1,6 @@
 # Night shift: automated QA of the live site
 
-Every night at 00:05 a script loads the live site in a real browser, walks three scripted journeys, and then has six learner personas and two experts review what happened. It writes this folder: one dated report per night, with screenshots as evidence.
+Every night at 00:05 a script loads the live site in a real browser, walks four scripted journeys, and then has six learner personas and two experts review what happened. It writes this folder: one dated report per night, with screenshots as evidence.
 
 Nothing here changes the site. The first nights are report-only, deliberately.
 
