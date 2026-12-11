@@ -1,4 +1,4 @@
-// Magyar Mese Klub — static site, no build step, no framework.
+// Magyar Mese Klub: static site, no build step, no framework.
 const $ = (sel, root = document) => root.querySelector(sel);
 const $$ = (sel, root = document) => Array.from(root.querySelectorAll(sel));
 
@@ -153,13 +153,13 @@ function buildReview(container, stories) {
       if (right) right.classList.add('correct');
     }
     if (ok) score++;
-    fb.textContent = ok ? `${w.hu} — ${w.en}` : `The word was ${w.hu} — ${w.en}`;
+    fb.textContent = ok ? `${w.hu}, ${w.en}.` : `The word was ${w.hu}, ${w.en}.`;
     fb.classList.toggle('bad', !ok);
     i++;
     setTimeout(() => {
       if (i < queue.length) { fb.textContent = ''; draw(); }
       else {
-        fb.textContent = `Done — ${score} / ${queue.length} correct.`;
+        fb.textContent = `Done: ${score} / ${queue.length} correct.`;
         fb.classList.toggle('bad', score < queue.length - 1);
         opts.innerHTML = '';
         playBtn.style.display = 'none';
@@ -252,7 +252,7 @@ function wireQuiz(root, items, storyId) {
     setTimeout(() => {
       if (i < items.length) { fb.textContent = ''; draw(); }
       else {
-        fb.textContent = `Done — ${score} / ${items.length} correct.`;
+        fb.textContent = `Done: ${score} / ${items.length} correct.`;
         fb.classList.toggle('bad', score < items.length - 1);
         opts.innerHTML = '';
       }
@@ -372,7 +372,7 @@ function renderTiles(container, tasks) {
         t++;
         setTimeout(() => { if (t < tasks.length) draw(); }, 1200);
       } else {
-        fb.textContent = 'Not yet — try again.'; fb.classList.add('bad');
+        fb.textContent = 'Not yet. Try again.'; fb.classList.add('bad');
       }
     }
     if (e.target.closest('.tiles-reset')) {
@@ -407,7 +407,7 @@ function tierPanel(name, story) {
         <div class="grammar">
           <h3>${esc(g.title)}</h3>
           ${g.body.split('\n').map(p => `<p>${esc(p)}</p>`).join('')}
-          ${g.examples?.length ? `<ul class="examples">${g.examples.map(x => `<li><strong>${esc(x.hu)}</strong> — ${esc(x.en)}</li>`).join('')}</ul>` : ''}
+          ${g.examples?.length ? `<ul class="examples">${g.examples.map(x => `<li><strong>${esc(x.hu)}</strong>, ${esc(x.en)}</li>`).join('')}</ul>` : ''}
         </div>`;
     }
     html += `
@@ -451,7 +451,7 @@ async function renderStory() {
     const res = await fetch(`assets/data/${encodeURIComponent(id)}.json`, { cache: 'no-store' });
     if (!res.ok) throw new Error('404');
     const s = await res.json();
-    document.title = `${s.hu} — Magyar Mese Klub`;
+    document.title = `${s.hu} · Magyar Mese Klub`;
 
     host.innerHTML = `
       <header class="story-head">
@@ -523,8 +523,408 @@ async function renderStory() {
   }
 }
 
+/* ---------------- lessons ---------------- */
+const lessonKey = id => `mmk:lesson:${id}`;
+
+function lessonIsDone(id) {
+  try {
+    const raw = localStorage.getItem(lessonKey(id));
+    if (!raw) return false;
+    return !!JSON.parse(raw).done;
+  } catch (e) { return false; }
+}
+
+function lessonMarkDone(id) {
+  try { localStorage.setItem(lessonKey(id), JSON.stringify({ done: true })); } catch (e) {}
+}
+
+function lessonClearDone(id) {
+  try { localStorage.removeItem(lessonKey(id)); } catch (e) {}
+}
+
+async function loadLessons() {
+  const res = await fetch('assets/data/lessons.json', { cache: 'no-store' });
+  if (!res.ok) throw new Error('404');
+  return res.json();
+}
+
+function shuffle(list) {
+  const a = list.slice();
+  for (let i = a.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    const t = a[i]; a[i] = a[j]; a[j] = t;
+  }
+  return a;
+}
+
+function timeLabel(seconds) {
+  const s = Math.max(0, Math.round(Number(seconds) || 0));
+  const m = Math.floor(s / 60);
+  const r = s % 60;
+  return `${m}:${String(r).padStart(2, '0')}`;
+}
+
+/* level map on the index page */
+async function renderLevels() {
+  const box = $('#levels');
+  if (!box) return;
+  try {
+    const data = await loadLessons();
+    const levels = (data.levels || []).filter(l => l && l.id);
+    if (!levels.length) { box.innerHTML = ''; return; }
+
+    box.innerHTML = levels.map(level => {
+      const lessons = level.lessons || [];
+      const byNumber = new Map();
+      lessons.forEach((lesson, idx) => byNumber.set(lesson.n || idx + 1, lesson));
+      const total = Math.max(Number(level.lessonCount) || 0, lessons.length);
+
+      let items = '';
+      for (let n = 1; n <= total; n++) {
+        const lesson = byNumber.get(n);
+        if (lesson && lesson.built) {
+          const done = lessonIsDone(lesson.id);
+          const words = (lesson.words || []).length;
+          items += `
+            <li>
+              <a class="lesson-item${done ? ' done' : ''}" href="lesson.html?id=${encodeURIComponent(lesson.id)}">
+                <span class="lesson-num" aria-hidden="true">${n}</span>
+                <span class="lesson-name">Lesson ${n}${lesson.title ? ` · ${esc(lesson.title)}` : ''}</span>
+                <span class="lesson-meta">${done
+                  ? '<span class="lesson-check" aria-hidden="true">✓</span><span class="sr-only">Completed</span>'
+                  : `<span class="lesson-time">${words} words</span>`}</span>
+              </a>
+            </li>`;
+        } else {
+          items += `
+            <li>
+              <div class="lesson-item locked" aria-disabled="true">
+                <span class="lesson-num" aria-hidden="true">${n}</span>
+                <span class="lesson-name">Lesson ${n}</span>
+                <span class="lesson-meta"><span class="chip">coming</span></span>
+              </div>
+            </li>`;
+        }
+      }
+
+      return `
+        <section class="level-block" id="${esc(level.id)}" aria-labelledby="level-h-${esc(level.id)}">
+          <div class="level-head">
+            <h2 id="level-h-${esc(level.id)}">${esc(level.title)}</h2>
+            ${level.subtitle ? `<p class="level-sub">${esc(level.subtitle)}</p>` : ''}
+            <p class="level-note">Each lesson preps eight words, then unlocks the scene those words are spoken in.</p>
+          </div>
+          <ol class="lesson-list">${items}</ol>
+        </section>`;
+    }).join('');
+  } catch (e) {
+    box.innerHTML = '<p class="loading">The lessons did not load. Reload the page.</p>';
+  }
+}
+
+/* lesson page */
+async function renderLesson() {
+  const host = $('#lesson');
+  if (!host) return;
+  const id = new URLSearchParams(location.search).get('id');
+
+  let level = null, lesson = null;
+  try {
+    const data = await loadLessons();
+    (data.levels || []).forEach(l => (l.lessons || []).forEach(x => {
+      if (x.id === id) { level = l; lesson = x; }
+    }));
+  } catch (e) {}
+
+  if (!level || !lesson || !lesson.built) {
+    host.innerHTML = '<p class="loading">Lesson not found. <a href="index.html">Back to the level map</a></p>';
+    return;
+  }
+
+  document.title = `Lesson ${lesson.n}: ${lesson.title} · Magyar Mese Klub`;
+
+  const words = (lesson.words || []).filter(w => w && w.hu);
+  const scene = lesson.scene || { start: 0, end: 0 };
+  const watched = new Set();
+
+  host.innerHTML = `
+    <header class="lesson-head">
+      <a class="backlink" href="index.html#${esc(level.id)}">← level map</a>
+      <p class="lesson-level">${esc(level.title)}</p>
+      <h1 class="lesson-title">Lesson ${lesson.n} · ${esc(lesson.title)}</h1>
+    </header>
+    <div id="lesson-step"></div>`;
+  const stepBox = $('#lesson-step', host);
+
+  function showStep(html) {
+    stepBox.innerHTML = html;
+    const focusEl = $('.step-kicker', stepBox) || $('h2', stepBox);
+    if (focusEl) {
+      if (!focusEl.hasAttribute('tabindex')) focusEl.setAttribute('tabindex', '-1');
+      focusEl.focus({ preventScroll: true });
+    }
+    const top = host.getBoundingClientRect().top + window.scrollY;
+    window.scrollTo({ top: Math.max(0, top - 16), behavior: 'smooth' });
+  }
+
+  /* step 1: prep */
+  function prepStep() {
+    const pattern = lesson.pattern;
+    const patternHtml = pattern && pattern.hu ? `
+        <aside class="pattern-card" aria-labelledby="pattern-title">
+          <h3 id="pattern-title">The pattern in this scene</h3>
+          <p class="pattern-form">
+            <span class="pattern-hu" lang="hu">${esc(pattern.hu)}</span>
+            <span class="pattern-en">(${esc(pattern.en || '')})</span>
+          </p>
+          ${pattern.body ? `<p class="pattern-body">${esc(pattern.body)}</p>` : ''}
+        </aside>` : '';
+
+    const cards = words.map(w => `
+      <article class="word lesson-word">
+        <span class="emoji" aria-hidden="true">${esc(w.emoji || '•')}</span>
+        <div class="hu" lang="hu">${esc(w.hu)}</div>
+        <div class="en">${esc(w.en)}</div>
+        <button class="play" type="button" data-clip="${esc(w.clip || '')}" aria-label="Play the clip for ${esc(w.hu)}" ${w.clip ? '' : 'disabled'}>▶ Play</button>
+      </article>`).join('');
+
+    showStep(`
+      <section class="lesson-step">
+        <h2 class="step-kicker" tabindex="-1">Step 1: Prep</h2>
+        <p class="step-note">All eight of these words are spoken in the next four minutes of the film.</p>
+        <div class="word-grid lesson-words">${cards}</div>
+        <p class="heard-count" aria-live="polite">Heard 0 of ${words.length}</p>
+        ${patternHtml}
+        <div class="step-actions">
+          <button class="btn primary" type="button" id="start-games">Start the games</button>
+        </div>
+      </section>`);
+
+    const count = $('.heard-count', stepBox);
+    $$('.lesson-word .play', stepBox).forEach(btn => btn.addEventListener('click', () => {
+      const card = btn.closest('.lesson-word');
+      const hu = $('.hu', card).textContent;
+      playClip(btn.dataset.clip);
+      if (!watched.has(hu)) {
+        watched.add(hu);
+        card.classList.add('heard');
+        count.textContent = `Heard ${watched.size} of ${words.length}`;
+      }
+    }));
+
+    $('#start-games', stepBox).addEventListener('click', () => gameStep(0));
+  }
+
+  /* steps 2 to 4: the three games, plus the closing listen check */
+  function choiceBody(w, choice) {
+    if (choice === 'picture') {
+      return `<span class="choice-emoji" aria-hidden="true">${esc(w.emoji || '•')}</span>
+              <span class="choice-label">${esc(w.en)}</span>`;
+    }
+    if (choice === 'hu') {
+      return `<span class="choice-label" lang="hu">${esc(w.hu)}</span>`;
+    }
+    return `<span class="choice-label">${esc(w.en)}</span>`;
+  }
+
+  function renderQuiz(cfg) {
+    const total = cfg.items.length;
+    let i = 0;
+    let locked = false;
+
+    showStep(`
+      <section class="lesson-step">
+        <h2 class="step-kicker" tabindex="-1">${esc(cfg.kicker)}</h2>
+        <div class="quiz lesson-quiz">
+          <p class="quiz-q" tabindex="-1">${esc(cfg.question)}<span class="quiz-progress">1 / ${total}</span></p>
+          <div class="progress" aria-hidden="true"><span class="progress-fill"></span></div>
+          <div class="quiz-prompt"></div>
+          <div class="choice-grid" role="group" aria-label="Answers"></div>
+          <p class="quiz-feedback" aria-live="polite"></p>
+          <div class="quiz-next"><button class="btn primary" type="button" hidden>Next</button></div>
+        </div>
+      </section>`);
+
+    const qEl = $('.quiz-q', stepBox);
+    const prog = $('.quiz-progress', stepBox);
+    const fill = $('.progress-fill', stepBox);
+    const prompt = $('.quiz-prompt', stepBox);
+    const grid = $('.choice-grid', stepBox);
+    const fb = $('.quiz-feedback', stepBox);
+    const next = $('.quiz-next .btn', stepBox);
+
+    function draw() {
+      const w = cfg.items[i];
+      locked = false;
+      next.hidden = true;
+      fb.textContent = '';
+      fb.classList.remove('bad');
+      prog.textContent = `${i + 1} / ${total}`;
+      fill.style.width = `${(i / total) * 100}%`;
+
+      if (cfg.prompt === 'text') {
+        prompt.innerHTML = `
+          <div class="prompt-word">
+            <span class="prompt-hu" lang="hu">${esc(w.hu)}</span>
+            <button class="btn quiz-play" type="button" aria-label="Play the clip for ${esc(w.hu)}">▶ Play the word</button>
+          </div>`;
+      } else {
+        prompt.innerHTML = '<button class="btn quiz-play" type="button">▶ Play the clip</button>';
+      }
+      $('.quiz-play', prompt).addEventListener('click', () => playClip(w.clip));
+
+      const others = shuffle(words.filter(x => x.hu !== w.hu)).slice(0, 3);
+      const options = shuffle([w, ...others]);
+      grid.innerHTML = options.map(o => `
+        <button class="choice" type="button" data-hu="${esc(o.hu)}">
+          ${choiceBody(o, cfg.choice)}
+        </button>`).join('');
+      $$('.choice', grid).forEach(btn => btn.addEventListener('click', () => answer(btn)));
+
+      playClip(w.clip);
+      qEl.focus({ preventScroll: true });
+    }
+
+    function answer(btn) {
+      if (locked) return;
+      locked = true;
+      const w = cfg.items[i];
+      const ok = btn.dataset.hu === w.hu;
+      $$('.choice', grid).forEach(b => {
+        b.disabled = true;
+        if (b.dataset.hu === w.hu) b.classList.add('correct');
+      });
+      if (!ok) btn.classList.add('wrong');
+      fb.innerHTML = ok
+        ? `Correct. <span lang="hu">${esc(w.hu)}</span> means ${esc(w.en)}.`
+        : `Not quite. That was <span lang="hu">${esc(w.hu)}</span>, which means ${esc(w.en)}.`;
+      fb.classList.toggle('bad', !ok);
+      fill.style.width = `${((i + 1) / total) * 100}%`;
+      next.hidden = false;
+      next.textContent = (i + 1 < total) ? 'Next' : (cfg.nextLabel || 'Next');
+      next.focus();
+    }
+
+    next.addEventListener('click', () => {
+      i++;
+      if (i < total) draw();
+      else cfg.onDone();
+    });
+
+    draw();
+  }
+
+  const GAMES = [
+    { kicker: 'Game 1 of 3: Listen and pick the picture', question: 'Which picture did you hear?', prompt: 'audio', choice: 'picture' },
+    { kicker: 'Game 2 of 3: Listen and pick the word', question: 'Which Hungarian word did you hear?', prompt: 'audio', choice: 'hu' },
+    { kicker: 'Game 3 of 3: Read and pick the meaning', question: 'What does this word mean?', prompt: 'text', choice: 'en' },
+  ];
+
+  function gameStep(n) {
+    if (n >= GAMES.length) { unlockStep(); return; }
+    const g = GAMES[n];
+    renderQuiz({
+      items: shuffle(words),
+      prompt: g.prompt,
+      choice: g.choice,
+      question: g.question,
+      kicker: g.kicker,
+      nextLabel: n + 1 < GAMES.length ? 'Next game' : 'Next',
+      onDone: () => gameStep(n + 1),
+    });
+  }
+
+  /* step 5: unlock the scene */
+  function unlockStep() {
+    const start = Number(scene.start) || 0;
+    const end = Number(scene.end) || 0;
+    const watchUrl = `https://www.youtube.com/watch?v=${encodeURIComponent(level.video)}&start=${start}&end=${end}`;
+
+    showStep(`
+      <section class="lesson-step">
+        <h2 class="step-kicker" tabindex="-1">Step 5: Watch</h2>
+        <div class="unlock">
+          <h3>You know these words. Now watch the scene.</h3>
+          <p>The scene runs from ${timeLabel(scene.end)} in the film, and every word above is spoken inside it.</p>
+          <button class="btn primary" type="button" id="watch-scene">Watch the scene</button>
+          <div class="scene-player" id="scene-player"></div>
+          <p class="scene-link"><a class="unlock-link" href="${esc(watchUrl)}" target="_blank" rel="noopener">open it on YouTube</a></p>
+          <label class="check-row">
+            <input type="checkbox" id="watched">
+            <span>I watched the scene</span>
+          </label>
+          <div class="step-actions">
+            <button class="btn primary" type="button" id="to-post" disabled>Continue</button>
+          </div>
+        </div>
+      </section>`);
+
+    const watchBtn = $('#watch-scene', stepBox);
+    const check = $('#watched', stepBox);
+    const cont = $('#to-post', stepBox);
+
+    watchBtn.addEventListener('click', () => {
+      const player = $('#scene-player', stepBox);
+      player.innerHTML = `
+        <div class="player lesson-player">
+          <iframe src="https://www.youtube.com/embed/${encodeURIComponent(level.video)}?start=${start}&end=${end}"
+                  title="The scene from the film"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                  allowfullscreen></iframe>
+        </div>`;
+      watchBtn.disabled = true;
+      watchBtn.textContent = 'Scene ready';
+    });
+
+    check.addEventListener('change', () => { cont.disabled = !check.checked; });
+    cont.addEventListener('click', () => { if (check.checked) postStep(); });
+  }
+
+  /* step 6: three more listens, then the closing card */
+  function postStep() {
+    const picks = shuffle(words).slice(0, Math.min(3, words.length));
+    renderQuiz({
+      items: picks,
+      prompt: 'audio',
+      choice: 'en',
+      question: 'Which word did you hear?',
+      kicker: 'Last step: three more listens',
+      nextLabel: 'Finish',
+      onDone: finish,
+    });
+  }
+
+  function finish() {
+    lessonMarkDone(lesson.id);
+    showStep(`
+      <section class="lesson-step lesson-final">
+        <div class="final-card">
+          <span class="final-mark" aria-hidden="true">🦊</span>
+          <h2>Lesson ${lesson.n} done. Eight words, one scene, and you understood it.</h2>
+          <p class="step-note">Keep the eight words warm: come back tomorrow and play the clips again.</p>
+          <div class="step-actions">
+            <a class="btn primary" href="index.html#${esc(level.id)}">Back to the level map</a>
+            <a class="btn" href="story.html?id=${encodeURIComponent(level.film)}">Vuk story page</a>
+            <button class="btn" type="button" id="again">Do it again</button>
+          </div>
+        </div>
+      </section>`);
+
+    $('#again', stepBox).addEventListener('click', () => {
+      lessonClearDone(lesson.id);
+      watched.clear();
+      prepStep();
+    });
+  }
+
+  if (lessonIsDone(lesson.id)) finish();
+  else prepStep();
+}
+
 document.addEventListener('DOMContentLoaded', () => {
   renderIndex();
   renderReview();
   renderStory();
+  renderLevels();
+  renderLesson();
 });

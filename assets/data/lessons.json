@@ -1,0 +1,40 @@
+{
+  "levels": [
+    {
+      "id": "vuk-a1",
+      "film": "vuk",
+      "title": "Level 1: Vuk",
+      "subtitle": "Twelve scenes, 8 words each, then the whole film",
+      "video": "K9tghJ1cwsg",
+      "videoCredit": "Vuk (1981), Dargay Attila, Pannónia Filmstúdió",
+      "lessonCount": 12,
+      "lessons": [
+        {
+          "id": "vuk-l1",
+          "n": 1,
+          "title": "The first morning",
+          "built": true,
+          "scene": { "start": 0, "end": 235 },
+          "sceneNote": "The opening four minutes: the fox parents, the hunter's forest, and the first mention of Vuk.",
+          "pattern": {
+            "hu": "Nézd!",
+            "en": "Look!",
+            "body": "Nézd comes from nézni, to look. The -d ending turns it into a command to one person, so it is what one fox says to another when there is something to see. It is worth learning first because you can use it the moment you point at anything."
+          },
+          "words": [
+            { "hu": "róka", "en": "fox", "emoji": "🦊", "clip": "assets/audio/vuk-l1/róka.mp3", "ts": 148.8 },
+            { "hu": "kölyök", "en": "cub, kid", "emoji": "🐾", "clip": "assets/audio/vuk-l1/kölyök.mp3", "ts": 30.5 },
+            { "hu": "anya", "en": "mother", "emoji": "👩", "clip": "assets/audio/vuk-l1/anya.mp3", "ts": 157.1 },
+            { "hu": "szem", "en": "eye", "emoji": "👁️", "clip": "assets/audio/vuk-l1/szem.mp3", "ts": 162.8 },
+            { "hu": "néz", "en": "to look", "emoji": "👀", "clip": "assets/audio/vuk-l1/néz.mp3", "ts": 167.5 },
+            { "hu": "erdő", "en": "forest", "emoji": "🌳", "clip": "assets/audio/vuk-l1/erdő.mp3", "ts": 211.0 },
+            { "hu": "fél", "en": "to be afraid", "emoji": "😨", "clip": "assets/audio/vuk-l1/fél.mp3", "ts": 66.1 },
+            { "hu": "megy", "en": "to go", "emoji": "🚶", "clip": "assets/audio/vuk-l1/megy.mp3", "ts": 220.3 }
+          ],
+          "games": ["hear-picture", "hear-word", "read-meaning"],
+          "postReview": 3
+        }
+      ]
+    }
+  ]
+}
