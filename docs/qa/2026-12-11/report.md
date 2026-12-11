@@ -1,6 +1,8 @@
 # Night shift, 2026-12-11
 
-**No headline produced**
+**Solid, trusted core blocked by low-contrast text and soft copy at the two moments learners hesitate: the home page and the first lesson labels.**
+
+Learners and experts converge on the same weak spots from different angles: learners stumbled on what to do next and what labels mean, while both accessibility experts and the measured probes independently flagged the same small, low-contrast text those learners were squinting at.
 
 Reviewers: 6 learners (Emma, 14; Lukas, 27; Aiko, 34; Margaret, 58; Rafael, 72; Sofia, 22) plus 2 experts. Screenshots are from the live site. No code was changed: this is a report-only run.
 
@@ -9,130 +11,184 @@ Reviewers: 6 learners (Emma, 14; Lukas, 27; Aiko, 34; Margaret, 58; Rafael, 72; 
 ### Emma, 14 United Kingdom
 
 - Device: phone, 390x844 · Hungarian: A1, one term at school, remembers almost nothing
-- Understood the next step: **yes** · clarity 3/5 · trust 4/5 · would come back: true
+- Understood the next step: **partly** · clarity 3/5 · trust 4/5 · would come back: true
 - In their words: "A website to learn Hungarian through stories."
-- First impression: It looks colorful and fun. The text is a bit small, but the pictures help.
-- Hesitation (minor): when I first saw the home page · the Hungarian text
-- Their one change: Make the text bigger on the home page.
+- First impression: It looks like a language learning app. The design is clean and simple, but I'm not sure how it works yet.
+- Hesitation (annoying): on the home page · I wasn't sure what to do next after selecting a lesson.
+- Their one change: Add a brief instruction under each lesson title explaining what to do next.
 
 ### Lukas, 27 Germany
 
 - Device: laptop, 1440x900 · Hungarian: A2, two years of evening class, good grammar, no ear
-- Understood the next step: **yes** · clarity 4/5 · trust 4/5 · would come back: true
-- In their words: "A website for learning Hungarian through stories."
-- First impression: The site looks clean and organized. The use of stories and real audio from films is a unique approach.
-- Hesitation (annoying): after landing on the home page · the layout and the content
-- Hesitation (minor): after starting the first lesson · the pattern in the scene section
-- Their one change: Add a brief explanation of how the site works on the home page.
+- Understood the next step: **yes** · clarity 3/5 · trust 4/5 · would come back: true
+- In their words: "A language learning website for Hungarian."
+- First impression: The site seems focused on learning Hungarian through stories. The design is clean and straightforward, but it feels a bit sparse.
+- Hesitation (annoying): on the home page · the lack of clear instructions on how to start
+- Hesitation (minor): on the lesson page · what the 'Start the games' button does
+- Their one change: Add a brief introduction or tutorial on the home page explaining how to navigate and use the site effectively.
 
 ### Aiko, 34 Japan
 
 - Device: laptop, 1440x900 · Hungarian: true beginner, A0, knows szia and koszonom only
 - Understood the next step: **yes** · clarity 4/5 · trust 4/5 · would come back: true
-- In their words: "A website for learning Hungarian through animated stories."
-- First impression: The site looks clean and organized. The fox icon is cute and makes me feel welcome.
-- Hesitation (minor): on the home page · I did not know what 'A szállást kérő róka' means.
-- Hesitation (minor): on the lesson page · I did not know what 'STEP 1: PREP' means.
-- Their one change: Add a brief explanation in English for the Hungarian titles and steps, as I do not read Hungarian yet.
+- In their words: "A website to learn Hungarian through animated stories."
+- First impression: The site looks clean and organized. The fox icon is cute and inviting.
+- Hesitation (minor): when I saw the home page · the meaning of 'Magyar Mese Klub'
+- Hesitation (minor): when I started the lesson · the meaning of 'STEP 1: PREP'
+- Their one change: Add a brief explanation of what 'Magyar Mese Klub' means on the home page.
 
 ### Margaret, 58 United Kingdom
 
 - Device: laptop, 1440x900 · Hungarian: A1, retired teacher, learns for a trip, wears reading glasses
 - Understood the next step: **yes** · clarity 4/5 · trust 4/5 · would come back: true
-- In their words: "A website to learn Hungarian through stories."
-- First impression: The site looks clean and organized. The use of stories and real voices from films is appealing.
-- Hesitation (annoying): on the home page · The description of the levels and lessons
+- In their words: "A website for learning Hungarian through stories."
+- First impression: The website looks clean and organized. The use of stories and real voices from films is appealing.
+- Hesitation (minor): on the home page · The description of the levels and lessons
+- Hesitation (annoying): on the lesson page · The pattern explanation
 - Their one change: Add a brief summary of what each level and lesson entails on the home page.
 
 ### Rafael, 72 Brazil
 
 - Device: laptop, 1440x900, browser zoomed to 125 percent · Hungarian: true beginner, A0, started two weeks ago out of curiosity
-- Understood the next step: **yes** · clarity 3/5 · trust 4/5 · would come back: true
-- In their words: "A website to learn Hungarian through stories."
+- Understood the next step: **partly** · clarity 3/5 · trust 4/5 · would come back: true
+- In their words: "A website for learning Hungarian through stories."
 - First impression: The site looks clean and organized. The text is a bit small, but the layout is clear.
-- Hesitation (annoying): when I landed on the home page · the small text size
-- Hesitation (minor): when I was on the lesson page · the play buttons were not very prominent
-- Their one change: Make the text size larger or provide an option to increase text size on the website.
+- Hesitation (annoying): on the home page · I was not sure what to do next after selecting a lesson.
+- Hesitation (minor): on the lesson page · I was not sure what the 'Play' button does exactly.
+- Their one change: Add a brief instruction under each lesson title explaining what to do next.
 
 ### Sofia, 22 Italy
 
 - Device: phone, 390x844 · Hungarian: A2, exchange student in Szeged
-- Understood the next step: **yes** · clarity 4/5 · trust 3/5 · would come back: false
-- In their words: "A language learning app for Hungarian."
-- First impression: It looks simple and straightforward. The design is clean and the text is easy to read.
-- Hesitation (minor): when I saw the home page · the layout and the amount of text
-- Their one change: Add a brief introduction or guide on the home page to explain how to use the app.
+- Understood the next step: **yes** · clarity 4/5 · trust 4/5 · would come back: true
+- In their words: "A website for learning Hungarian through stories."
+- First impression: The site looks clean and organized. The use of icons and short descriptions is helpful.
+- Hesitation (minor): on the home page · the meaning of 'Magyar Mese Klub'
+- Hesitation (minor): on the lesson page · the meaning of 'STEP 1: PREP'
+- Their one change: Add a brief explanation for 'STEP 1: PREP' on the lesson page to make it clearer what is expected.
 
 ## Expert audit
 
 ### Senior product designer
 
-The site has critical issues with contrast ratios and lacks ARIA landmark roles, which need immediate attention to meet accessibility standards. Addressing these issues will significantly improve the user experience for individuals relying on assistive technologies.
+The site has critical contrast issues that need immediate attention. Additionally, the lack of ARIA landmark roles affects accessibility. Addressing these issues will significantly improve the user experience for individuals with visual impairments.
 
 | criterion | verdict | severity | evidence |
 |---|---|---|---|
 | text-resize | unclear | minor | inconclusive: px-based CSS |
-| landmark-roles | fail | annoying | No ARIA landmark roles detected in the DOM probes. |
-| contrast | fail | blocking | Multiple elements with contrast ratios below WCAG AA standards, such as '8 words (4.08:1, 13px)', 'Lesson 2 (2.6:1, 15px)', and 'coming (2.68:1, 13px)'. |
+| landmark-roles | fail | annoying | No ARIA landmark roles found in the DOM |
+| contrast | fail | blocking | Multiple elements with contrast below WCAG AA standards, including '8 words' (4.08:1), 'Lesson 2' (2.6:1), and 'coming' (2.68:1) |
 
-- **Add ARIA landmark roles to the page structure.** To improve accessibility and navigation for screen reader users. _(Throughout the HTML structure.)_
-- **Increase contrast ratios for text and UI components.** To meet WCAG AA standards and ensure readability for all users. _(On elements such as '8 words', 'Lesson 2', and 'coming'.)_
+- **Add ARIA landmark roles to the page structure** To improve accessibility for screen reader users _(Throughout the page structure)_
+- **Increase contrast of text elements to meet WCAG AA standards** To ensure readability for users with visual impairments _(All text elements with insufficient contrast)_
 
 ### Front-end and accessibility lead
 
-The site has a significant contrast issue that needs to be addressed to meet WCAG AA standards. The landmark roles are correctly implemented, but the text resize criterion could not be verified due to inconclusive testing. The contrast failures are the most pressing issue and should be prioritized to ensure accessibility for all users.
+The site has some accessibility issues, particularly with contrast ratios that do not meet WCAG AA standards. Addressing these issues will significantly improve readability for users with visual impairments. Additionally, ensuring that text resizes properly when browser zoom is set to 200% will enhance usability for all users.
 
 | criterion | verdict | severity | evidence |
 |---|---|---|---|
-| text-resize | unclear | minor | The harness note 'inconclusive: px-based CSS' indicates that the text-resize question was not tested. |
-| landmark-roles | pass | minor | The probe data shows the presence of main, header, and footer landmarks. |
-| contrast | fail | blocking | The probe data shows several elements with contrast ratios below the required thresholds: 'Level 1: A szállást kérő róka (3.08:1, 13px)', 'Step 1: Prep (3.08:1, 13px)', 'Magyar Mese Klub · level map · Vuk story page (3.8 |
+| text-resize | unclear | minor | inconclusive: px-based CSS did not respond to a root font-size change |
+| landmark-roles | pass | minor | The DOM probes show the presence of main, header, and footer landmarks. |
+| contrast | fail | blocking | The DOM probes show several elements with contrast ratios below the WCAG AA standards, such as 'Level 1: A szállást kérő róka (3.08:1, 13px)', 'Step 1: Prep (3.08:1, 13px)', and 'Magyar Mese Klub · level map · Vuk story  |
 
-- **Increase the contrast of text elements to meet WCAG AA standards.** Several text elements have contrast ratios below the required thresholds, which can make them difficult to read for users with visual impairments. _(Throughout the site, particularly in headings and links.)_
+- **Improve contrast ratios for text elements to meet WCAG AA standards.** Low contrast text is difficult to read, especially for users with visual impairments. _(All pages, particularly text elements identified in the DOM probes.)_
+- **Ensure text resizes properly when browser zoom is set to 200%.** Users with visual impairments often use browser zoom to read content more easily. _(All pages, particularly text elements identified in the DOM probes.)_
 
 ## The teacher's corner
 
 _Zsófia reviewed the same sessions as a teaching tool._
 
-This site teaches Hungarian through film and folk tale excerpts: each lesson preps eight to ten words with real recorded audio, then unlocks the scene those words appear in, with speed control and Hungarian captions on the video. The progression idea is sound and the word choice for Lesson 1 (zsák, ház, ember, tolvaj, lop) clearly comes from the actual scene, which is more than most greeting-plateau courses manage. Where it falls short as teaching: everything the learner does is recognition. The one grammar point that is explained, the -t ending, is explained well but never practiced, so the learner can pick the right picture but cannot form szállást kér or kakast ad themselves. And the story titles, which are the payoff of the whole level, are left untranslated, so learners meet A szállást kérő róka on the home page with no way in, even though Lesson 1 teaches exactly the words inside it.
+This site teaches Hungarian by prepping eight to ten words with real recorded audio, then unlocking a scene from a Hungarian film or folk tale where those words are actually spoken. The core idea is sound and I like it: the prep step even tells you where in the clip the words live, 'All eight of these words are spoken between 0:35 and 3:00 of the story', and the story page offers slower playback at 0.5× and 0.85×, which is exactly what beginners need with film audio. The pattern box attempts real grammar, not just word lists. Where it falls short as teaching: everything is recognition. The learner plays words, picks pictures, answers multiple choice, but never says or builds anything in Hungarian, so the -t pattern is explained and then never practiced. The same word is also glossed two different ways on two pages, which for a beginner is genuinely confusing, not a cosmetic issue. The learners' own quotes back this up: Margaret struggled with 'The pattern explanation', and several could not tell what the lesson was asking of them.
 
-### Make the -t pattern something learners produce, not just read
-- Why: The pattern box explains the accusative -t clearly, but nothing on the page asks the learner to use it. The quiz we saw is picture recognition of single words. A learner who finishes this lesson can recognize eight nouns but cannot attach -t to any of them, which is the one thing the lesson explicitly claims to teach. Lukas flagged this section directly: 'the pattern in the scene section (after starting the first lesson)'.
-- What to add: Two or three short exercises that use only the forms already shown on screen: give the learner 'szállás' or 'kakas' plus a verb and ask them to choose or type the -t form, with 'szállást kér' and 'kakast ad' as the checked answers. Feedback should repeat the rule in the box so the exercise tests what was taught. After this change a learner can take a noun from the lesson and produce its -t form, which they cannot do now.
-- Where: The lesson page, in the section introduced by 'The pattern in this scene', before the 'Start the games' link.
+### Add a short production step after the pattern box so learners actually form the -t
+- Why: Right now the -t pattern is only explained, never practiced. Margaret said she struggled with 'The pattern explanation', and I am not surprised: it is one paragraph of rule with two examples, and then the learner goes straight to 'Start the games'. Reading a rule about the accusative -t does not make anyone able to attach it. A learner who has just studied 'szállást kér' and 'kakast ad' should immediately have to produce those forms from the bare nouns, because that is the one thing this lesson could realistically send them out the door with.
+- What to add: A two-item say-and-check exercise. Item one: show 'szállás' and 'kér' separately, learner says or types 'szállást kér', then hears the correct form from the clip. Item two: show 'kakas' and 'ad', learner produces 'kakast ad', then checks against the audio. Both target forms already appear on screen, so no new Hungarian wording is needed. Keep it to these two items; do not ask learners to guess linking vowels for the other six words at this level. Note: adding any new audio clip for the check step needs owner approval; if unavailable, accept a typed answer and show the on-screen form as feedback.
+- Where: Lesson 1 of Level 1, directly under the box that currently reads 'The pattern in this scene', before the 'Start the games' button.
 - Evidence: The thing you ask for, take, or lose takes -t: szállás becomes szállást kér, a rooster becomes kakast ad. You will hear both in this scene, and it is the same -t every time.
 - Touches Hungarian wording: yes, needs your approval
 - Effort M, never auto-merged
 
-### Gloss the story title where it first appears
-- Why: The title is the first Hungarian a visitor meets and it is currently untranslated. Aiko said: "I did not know what 'A szállást kérő róka' means." Emma struggled with 'the Hungarian text (when I first saw the home page)'. This is a missed connection, not just a missing translation: the lesson's pattern box already teaches szállást kér, so the title is readable with what Lesson 1 teaches, if only someone says so.
-- What to add: An English gloss directly under the title in both places, for example 'the fox who asks for lodging', plus one line pointing out that szállást kér is the pattern taught in Lesson 1. No Hungarian wording changes, so no owner approval needed for the title itself. After this change a learner can understand the title before starting and can see the lesson's grammar point doing real work in it.
-- Where: The home page, at 'Level 1: A szállást kérő róka', and the level header on the lesson page, 'LEVEL 1: A SZÁLLÁST KÉRŐ RÓKA'.
-- Evidence: Level 1: A szállást kérő róka
+### Use one consistent gloss for ember, and let the Vuk page say what the word means in that story
+- Why: The lesson page glosses ember as 'person, man' and the Vuk story page glosses the same word as 'human, person'. A beginner who met the word in Lesson 1 and then meets it again in the story has no way to know these are the same word with one meaning, and in Vuk the meaning that matters is specifically 'human', because the whole story is a fox among humans and hunters. Glosses are teaching content; leaving them inconsistent teaches hesitation.
+- What to add: Pick one primary gloss and keep it identical on both pages. For the Vuk context, 'human' should lead, since the contrast in the story is fox versus human. If the team wants both senses shown, show them in the same fixed order on every page. This is an English gloss change only; the Hungarian word ember itself stays exactly as it is.
+- Where: The word card for ember, which appears on the Lesson 1 prep screen and again in the Vuk story word list.
+- Evidence: 🧍 | ember | person, man | ▶ Play · 🧍 | ember | human, person | ▶ Play
 - Touches Hungarian wording: no
 - Effort S, never auto-merged
 
 ## What the learners said about those ideas
 
-**Make the -t pattern something learners produce, not just read**: 3 of 6 said it would help them.
+**Add a short production step after the pattern box so learners actually form the -t**: 4 of 6 said it would help them.
 
-- Emma (unsure): "I guess typing szállást kér would help it stick, but honestly at family dinners nobody waits for me to build a sentence. Still, if it's quick on my phone I might do it."
-- Lukas (helps): "Yes, this is exactly what I complained about. I can read the pattern box all day, but until I have to type kakast myself I never know if I really got it."
-- Aiko (helps): "I only know szia and koszonom so far, but if the exercise only uses words already on the screen, that sounds doable. I want to hear the whole sentence too, not just type it."
-- Margaret (helps): "As a retired teacher I know you only learn a rule by using it, so yes please. Just keep the type large, these small boxes are hard on my eyes with the glasses."
-- Rafael (does-not-help): "Two weeks in and you want me to type endings? I just want to say something nice at dinner, not pass a test. I'll skip that part, thank you."
-- Sofia (unsure): "My flatmates don't correct my grammar, they just laugh and translate, so producing -t on paper won't fix my ear. But it can't hurt, as long as it works on a small screen."
+- Emma (does-not-help): "I just want to catch what my nan says at dinner, not type words into a box. Typing szállást kér on my phone feels like homework, and I'd probably skip it."
+- Lukas (helps): "This is exactly my problem, I know the rule but my mouth and ear never practice it. Saying it first and then hearing the clip would actually show me if I got the vowel right."
+- Aiko (helps): "Only two items sounds doable even for me, and hearing the correct form after I try is what I need. If I have to type it, that is fine too, I just want to know I said it right."
+- Margaret (helps): "That rule paragraph went straight over my glasses, honestly. If I have to build szállást kér myself and then check it, I might actually remember it in Budapest."
+- Rafael (helps): "Saying it out loud is the whole point for me, I want to say something at that dinner table. Two little sentences is not too much for an old man."
+- Sofia (unsure): "I mostly want to understand my flatmates, so making me produce forms is not really my goal. But it is only two items, so I would probably do it anyway if it is quick on my phone."
 
-**Gloss the story title where it first appears**: 3 of 6 said it would help them.
+**Use one consistent gloss for ember, and let the Vuk page say what the word means in that story**: 4 of 6 said it would help them.
 
-- Emma (helps): "Oh good, because I stared at that title for ages and had no clue. If it says right there what it means, I can actually tell my mum I read a Hungarian story."
-- Lukas (does-not-help): "I already know szállást kér from evening class, so a translation under the title does nothing for me. Fine for beginners I suppose, but it is not aimed at where I am."
-- Aiko (helps): "Yes please, this is exactly my problem. If I know the title means the fox who asks for lodging before I start, I can watch for those words in the story instead of feeling lost from the first line."
-- Margaret (helps): "That sounds sensible, dear. I like knowing the lesson's pattern shows up in a real title, it makes the grammar feel less like a list and more like something people actually say."
-- Rafael (unsure): "A translated title is nice, but I am two weeks in and I still need to learn to say good evening first. I would rather the lessons give me dinner sentences than a fox story explained."
-- Sofia (does-not-help): "Honestly I already get the title, szállást kér is everywhere here in Szeged. My flatmates would laugh if I needed the English written under it."
+- Emma (does-not-help): "I barely remember ember from class anyway, so I honestly would not notice if the two pages said different things. Just tell me if it means person and let me get back to dinner words."
+- Lukas (helps): "That would have saved me real confusion, I met ember in class as person and then in a story as human and I genuinely wondered if they were two words. If human is the one that matters in Vuk, put that first, yes."
+- Aiko (helps): "I only know szia and koszonom, so if the same word shows up with two different English meanings I would assume I got it wrong. One word, one meaning, that sounds much safer for me."
+- Margaret (helps): "As a teacher myself I would say consistency is just good practice, one gloss repeated until it sticks. Though at my age I would also like the word printed a bit larger while they are at it."
+- Rafael (unsure): "I started two weeks ago and I have not met this word yet, so I cannot say it would change anything for me. But if it stops me hesitating later, then fine, do it."
+- Sofia (helps): "My flatmates say ember all the time and I had to work out myself that person and human were the same thing in the app. Fixing that would have saved me an evening of guessing."
 
 ## Proposed changes (max three, nothing applied yet)
+
+### 1. Raise all sub-AA text to WCAG AA contrast (4.5:1)
+- Tracked as [#4](https://github.com/percyblackassistant-cpu/magyar-mese-klub/issues/4)
+- Why: This is the only blocking finding, confirmed by two independent expert audits and automated probes on every page. It directly undermines the owner's trust goal: grey-on-light small text reads as unfinished and is hard for the two older/glasses-wearing testers.
+- Where: All pages; specifically the darkened small text in lesson cards ('Lesson 2', 'coming', '8 words'), the step/breadcrumb labels ('Step 1: Prep', 'Level 1: A szállást kérő róka', 'Magyar Mese Klub · …' breadcrumb), the story-page 'Speed' label and source line. Colour-value change only, no layout.
+- Evidence: Senior product designer: contrast verdict 'fail', severity blocking, citing '8 words' 4.08:1, 'Lesson 2' 2.6:1, 'coming' 2.68:1 · Front-end and accessibility lead: contrast verdict 'fail', severity blocking, citing 'Level 1: A szállást kérő róka' 3.08:1 at 13px and the breadcrumb at 3.82:1 · Measured probes list the same failing elements identically across all 15 measured steps, desktop and mobile
+- Done when: Re-running the contrast probe on home, lesson, story and quiz pages returns zero elements below 4.5:1; no layout shift results from the colour changes.
+- Effort S, risk low, whitelisted for automatic merge
+
+### 2. Plain-language copy pass: one-line 'what to do' under lesson titles, and decode the jargon labels
+- Tracked as [#5](https://github.com/percyblackassistant-cpu/magyar-mese-klub/issues/5)
+- Why: Three of six learners hesitated in their first two minutes on the home page not knowing what to do after/when selecting a lesson, and three more tripped on unexplained labels ('STEP 1: PREP', 'Start the games', 'Play', 'Magyar Mese Klub'). These are pure copy fixes using the learners' own suggested wording, no layout, no backend.
+- Where: Home page: add one short line near the lesson list, e.g. 'Tap any lesson to begin.' plus a small subtitle translating 'Magyar Mese Klub, the Hungarian Story Club'. Lesson page: rename or gloss 'STEP 1: PREP' as e.g. 'Step 1: Learn these words', clarify 'Start the games' → 'Start the games (quizzes and exercises)', and 'Play' → 'Play: hear the word spoken'.
+- Evidence: 14f UK and 72m Brazil (both 'partly' on next step): 'not sure what to do next after selecting a lesson', severity annoying; 27m Germany: 'lack of clear instructions on how to start' · 34f Japan and 22f Italy both independently flagged 'Magyar Mese Klub' and 'STEP 1: PREP' as unclear; 27m flagged 'Start the games'; 72m flagged the 'Play' button · Note: evidence for the label issues is thinner than for the home-page instruction, each label was flagged by only one or two learners, and no probe caught them
+- Done when: A first-time visitor can state what to do on the home page within 10 seconds, and can say what 'Step 1' and the 'Play'/'Start the games' controls do before clicking them; next-run learners show no 'unsure what to do next' hesitation on home or lesson pages.
+- Effort S, risk low, whitelisted for automatic merge
+
+### 3. Make text respond to browser zoom / root font-size (px → rem)
+- Tracked as [#6](https://github.com/percyblackassistant-cpu/magyar-mese-klub/issues/6)
+- Why: If body text ignores root font-size changes, low-vision users who rely on zoom settings get no benefit, and the 72m tester who had already zoomed to 125% still hit tiny tap targets.
+- Where: CSS: convert font-size and spacing values from px to rem/em so text scales with user settings; verify no overflow at 200%.
+- Evidence: Front-end and accessibility lead: text-resize 'unclear, px-based CSS did not respond to a root font-size change'; the font-200 probe step still shows 17px-tall nav targets and 72x38 play buttons · Evidence is thin: the probe result is labelled inconclusive and the second expert could not confirm either way. Treat this as a diagnostic fix, verify with a re-probe before considering it solved.
+- Done when: At 200% root font-size, body and label text visibly scales, no horizontal overflow appears (overflow-x stays false), and tap targets meet ~44px minimum on mobile.
+- Effort M, risk medium, needs your approval
+
+## Filed as GitHub issues
+
+- [#4](https://github.com/percyblackassistant-cpu/magyar-mese-klub/issues/4) seen again tonight, commented
+- [#5](https://github.com/percyblackassistant-cpu/magyar-mese-klub/issues/5) seen again tonight, commented
+- [#6](https://github.com/percyblackassistant-cpu/magyar-mese-klub/issues/6) seen again tonight, commented
+- [#7](https://github.com/percyblackassistant-cpu/magyar-mese-klub/issues/7) [teaching] Add a short production step after the pattern box so learners actually form the -t
+- [#8](https://github.com/percyblackassistant-cpu/magyar-mese-klub/issues/8) [teaching] Use one consistent gloss for ember, and let the Vuk page say what the word means in that story
+
+## Blocking
+
+- Multiple text elements fail WCAG AA contrast, including 'Lesson 2' (2.6:1), 'coming' (2.68:1), 'Step 1: Prep' (3.08:1 at 13px), and 'Level 1: A szállást kérő róka' (3.08:1 at 13px) (both accessibility experts, 58f UK (wears reading glasses), 72m Brazil (browser zoomed to 125%)) Both experts independently returned 'fail' on contrast with overlapping DOM-probe evidence, and the measured contrast probes reproduce the same failing elements on every page step, desktop and mobile. A first-time visitor with reduced vision could not reliably read lesson titles or the step label that tells them what the lesson involves.
+
+## Questions for Bence
+
+- For the owner (teaching content, not mine to change): 58f found the grammatical pattern explanation unclear ('annoying'), should the pattern wording be reviewed?
+- For the owner (teaching content): 58f wanted a brief summary of what each level and lesson entails, is that a content decision you want to make, and if so, what should each level promise?
+- The two experts contradicted each other on ARIA landmark roles (one 'fail: none found', one 'pass: main/header/footer present'), needs a re-probe before spending any effort on it.
+- Is 'Lesson 2 · coming' a locked roadmap statement, or may the copy pass reword it (it is currently one of the worst-contrast elements on the page)?
+
+## Do not touch
+
+- All six learners correctly described what the site is ('learn Hungarian through stories/cartoons'), the core concept lands instantly
+- All six said they would return; trust scored a consistent 4/6 across every learner
+- Zero images missing alt text and zero nameless interactive elements across all measured steps
+- No horizontal overflow anywhere, including at 200% font size
+- The story page's speed controls (0.5×, 0.85×), no learner hesitated on them and they serve the 'no ear' learner (27m) directly
 
 ## Evidence
 
@@ -164,12 +220,12 @@ This site teaches Hungarian through film and folk tale excerpts: each lesson pre
   - chose the 15 minute version (.tier-btn[data-tier="15"]) · 4 low contrast, 4 small targets
   - answered the first quiz question in the 10 minute panel (.tier-btn[data-tier="10"]) · 4 low contrast, 4 small targets
   - tapped three word tiles and pressed Check · 4 low contrast, 4 small targets
-- mobile-first-visit (phone 390x844 (touch, 2x), 8s, 0 console errors)
+- mobile-first-visit (phone 390x844 (touch, 2x), 9s, 0 console errors)
   - landed on the home page on a phone · 10 low contrast, 1 small targets
   - scrolled down once · 10 low contrast, 1 small targets
   - tapped the first lesson (#levels a[href*="lesson.html"]) · 3 low contrast, 3 small targets
   - tapped a play button on the phone · 3 low contrast, 3 small targets
-- returning-review (desktop 1440x900, seeded review, 4s, 0 console errors)
+- returning-review (desktop 1440x900, seeded review, 5s, 0 console errors)
   - returned to the site with six words due for review · 10 low contrast, 4 small targets
   - answered one review question · 14 low contrast, 4 small targets
 

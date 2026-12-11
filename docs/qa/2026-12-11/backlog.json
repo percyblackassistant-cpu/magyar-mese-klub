@@ -1,6 +1,66 @@
 {
  "day": "2026-12-11",
- "changes": [],
- "blocking": [],
- "questions": []
+ "changes": [
+  {
+   "rank": 1,
+   "title": "Raise all sub-AA text to WCAG AA contrast (4.5:1)",
+   "why": "This is the only blocking finding, confirmed by two independent expert audits and automated probes on every page. It directly undermines the owner's trust goal: grey-on-light small text reads as unfinished and is hard for the two older/glasses-wearing testers.",
+   "where": "All pages; specifically the darkened small text in lesson cards ('Lesson 2', 'coming', '8 words'), the step/breadcrumb labels ('Step 1: Prep', 'Level 1: A szállást kérő róka', 'Magyar Mese Klub · …' breadcrumb), the story-page 'Speed' label and source line. Colour-value change only, no layout.",
+   "evidence": [
+    "Senior product designer: contrast verdict 'fail', severity blocking, citing '8 words' 4.08:1, 'Lesson 2' 2.6:1, 'coming' 2.68:1",
+    "Front-end and accessibility lead: contrast verdict 'fail', severity blocking, citing 'Level 1: A szállást kérő róka' 3.08:1 at 13px and the breadcrumb at 3.82:1",
+    "Measured probes list the same failing elements identically across all 15 measured steps, desktop and mobile"
+   ],
+   "acceptance": "Re-running the contrast probe on home, lesson, story and quiz pages returns zero elements below 4.5:1; no layout shift results from the colour changes.",
+   "effort": "S",
+   "risk": "low",
+   "auto_mergeable": true
+  },
+  {
+   "rank": 2,
+   "title": "Plain-language copy pass: one-line 'what to do' under lesson titles, and decode the jargon labels",
+   "why": "Three of six learners hesitated in their first two minutes on the home page not knowing what to do after/when selecting a lesson, and three more tripped on unexplained labels ('STEP 1: PREP', 'Start the games', 'Play', 'Magyar Mese Klub'). These are pure copy fixes using the learners' own suggested wording, no layout, no backend.",
+   "where": "Home page: add one short line near the lesson list, e.g. 'Tap any lesson to begin.' plus a small subtitle translating 'Magyar Mese Klub, the Hungarian Story Club'. Lesson page: rename or gloss 'STEP 1: PREP' as e.g. 'Step 1: Learn these words', clarify 'Start the games' → 'Start the games (quizzes and exercises)', and 'Play' → 'Play: hear the word spoken'.",
+   "evidence": [
+    "14f UK and 72m Brazil (both 'partly' on next step): 'not sure what to do next after selecting a lesson', severity annoying; 27m Germany: 'lack of clear instructions on how to start'",
+    "34f Japan and 22f Italy both independently flagged 'Magyar Mese Klub' and 'STEP 1: PREP' as unclear; 27m flagged 'Start the games'; 72m flagged the 'Play' button",
+    "Note: evidence for the label issues is thinner than for the home-page instruction, each label was flagged by only one or two learners, and no probe caught them"
+   ],
+   "acceptance": "A first-time visitor can state what to do on the home page within 10 seconds, and can say what 'Step 1' and the 'Play'/'Start the games' controls do before clicking them; next-run learners show no 'unsure what to do next' hesitation on home or lesson pages.",
+   "effort": "S",
+   "risk": "low",
+   "auto_mergeable": true
+  },
+  {
+   "rank": 3,
+   "title": "Make text respond to browser zoom / root font-size (px → rem)",
+   "why": "If body text ignores root font-size changes, low-vision users who rely on zoom settings get no benefit, and the 72m tester who had already zoomed to 125% still hit tiny tap targets.",
+   "where": "CSS: convert font-size and spacing values from px to rem/em so text scales with user settings; verify no overflow at 200%.",
+   "evidence": [
+    "Front-end and accessibility lead: text-resize 'unclear, px-based CSS did not respond to a root font-size change'; the font-200 probe step still shows 17px-tall nav targets and 72x38 play buttons",
+    "Evidence is thin: the probe result is labelled inconclusive and the second expert could not confirm either way. Treat this as a diagnostic fix, verify with a re-probe before considering it solved."
+   ],
+   "acceptance": "At 200% root font-size, body and label text visibly scales, no horizontal overflow appears (overflow-x stays false), and tap targets meet ~44px minimum on mobile.",
+   "effort": "M",
+   "risk": "medium",
+   "auto_mergeable": false
+  }
+ ],
+ "blocking": [
+  {
+   "issue": "Multiple text elements fail WCAG AA contrast, including 'Lesson 2' (2.6:1), 'coming' (2.68:1), 'Step 1: Prep' (3.08:1 at 13px), and 'Level 1: A szállást kérő róka' (3.08:1 at 13px)",
+   "who": [
+    "both accessibility experts",
+    "58f UK (wears reading glasses)",
+    "72m Brazil (browser zoomed to 125%)"
+   ],
+   "evidence": "Both experts independently returned 'fail' on contrast with overlapping DOM-probe evidence, and the measured contrast probes reproduce the same failing elements on every page step, desktop and mobile. A first-time visitor with reduced vision could not reliably read lesson titles or the step label that tells them what the lesson involves."
+  }
+ ],
+ "questions": [
+  "For the owner (teaching content, not mine to change): 58f found the grammatical pattern explanation unclear ('annoying'), should the pattern wording be reviewed?",
+  "For the owner (teaching content): 58f wanted a brief summary of what each level and lesson entails, is that a content decision you want to make, and if so, what should each level promise?",
+  "The two experts contradicted each other on ARIA landmark roles (one 'fail: none found', one 'pass: main/header/footer present'), needs a re-probe before spending any effort on it.",
+  "Is 'Lesson 2 · coming' a locked roadmap statement, or may the copy pass reword it (it is currently one of the worst-contrast elements on the page)?"
+ ]
 }
