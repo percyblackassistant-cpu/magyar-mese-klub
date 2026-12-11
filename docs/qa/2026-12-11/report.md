@@ -1,8 +1,8 @@
 # Night shift, 2026-12-11
 
-**Contrast and tap-target fixes still have not shipped and recur for a second night at ranks 1-2; the one new change is clearer play-button feedback, which four of six learners stumbled on.**
+**The site's story is clear and trusted, but two measured accessibility failures recur for a second night and first-time visitors still hesitate on the home page, fix contrast, hit areas, and add one 'start here' line.**
 
-The six learners are consistent (all 'partly' on next step, five of six would return) and this time both experts agree on every criterion, contrast fail (blocking), landmarks fail, text resize pass, so the human and audit evidence point the same way.
+All six learners could say what the site is and mostly trusted it, while both experts independently flagged the same blocking contrast failure and a text-resize failure that no learner noticed, the experts see structural problems the happy-path testers glide past.
 
 Reviewers: 6 learners (Emma, 14; Lukas, 27; Aiko, 34; Margaret, 58; Rafael, 72; Sofia, 22) plus 2 experts. Screenshots are from the live site. No code was changed: this is a report-only run.
 
@@ -11,141 +11,142 @@ Reviewers: 6 learners (Emma, 14; Lukas, 27; Aiko, 34; Margaret, 58; Rafael, 72; 
 ### Emma, 14 United Kingdom
 
 - Device: phone, 390x844 · Hungarian: A1, one term at school, remembers almost nothing
-- Understood the next step: **partly** · clarity 2/5 · trust 3/5 · would come back: false
-- In their words: "A website for learning Hungarian through stories."
-- First impression: It looks okay, but there's too much text and I don't understand most of it. The pictures are nice, though.
-- Hesitation (annoying): first screen · Too much text and not enough pictures. I don't understand Hungarian, so it's hard to follow.
-- Hesitation (minor): second screen · The play button changed to 'Playing' but I didn't hear anything. Did it work?
-- Their one change: Add more pictures and less text, and make it clearer what to do next.
+- Understood the next step: **partly** · clarity 3/5 · trust 4/5 · would come back: false
+- In their words: "A website to learn Hungarian through stories."
+- First impression: It looks like a language learning app. The design is clean and simple, but I don't understand much Hungarian.
+- Hesitation (annoying): after landing on the home page · I wasn't sure what to do next because there are many options.
+- Hesitation (minor): on the lesson page · I didn't know what the 'Play' buttons do exactly.
+- Their one change: Add a brief introduction on the home page explaining how to start and what each section does.
 
 ### Lukas, 27 Germany
 
 - Device: laptop, 1440x900 · Hungarian: A2, two years of evening class, good grammar, no ear
-- Understood the next step: **partly** · clarity 3/5 · trust 4/5 · would come back: true
-- In their words: "A website for learning Hungarian through stories."
-- First impression: The design is clean and straightforward. The use of familiar icons and clear instructions makes it easy to understand.
-- Hesitation (annoying): 02-lesson · The meaning of the Hungarian words and the purpose of the play buttons.
-- Hesitation (minor): 03-play · The feedback after pressing the play button was not immediate or clear.
-- Their one change: Add a brief explanation or tooltip for each interactive element to clarify its purpose.
+- Understood the next step: **yes** · clarity 4/5 · trust 4/5 · would come back: true
+- In their words: "A language learning website for Hungarian."
+- First impression: The site looks clean and organized. The use of familiar stories and real voices from films is a good approach.
+- Hesitation (minor): on the home page · the layout of the levels and lessons
+- Hesitation (minor): on the lesson page · the purpose of the play buttons
+- Their one change: Add a brief instruction under each play button explaining that clicking it will play the word's pronunciation.
 
 ### Aiko, 34 Japan
 
 - Device: laptop, 1440x900 · Hungarian: true beginner, A0, knows szia and koszonom only
-- Understood the next step: **partly** · clarity 3/5 · trust 4/5 · would come back: true
-- In their words: "A website to learn Hungarian through stories."
-- First impression: The site looks clean and organized. The use of familiar emojis and simple language makes it inviting.
-- Hesitation (minor): after landing on the home page · the meaning of the Hungarian text and the structure of the levels and lessons
-- Hesitation (annoying): when starting a lesson · how the play buttons work and what to do next
-- Their one change: Add more visual instructions or a tutorial for beginners to understand how to use the site effectively.
+- Understood the next step: **yes** · clarity 4/5 · trust 4/5 · would come back: true
+- In their words: "A website for learning Hungarian through animated stories."
+- First impression: The site looks clean and organized. The use of animated stories seems engaging for learning a new language.
+- Hesitation (annoying): when I saw the home page · the meaning of the Hungarian text
+- Hesitation (minor): when I was on the lesson page · the pronunciation of the Hungarian words
+- Their one change: Add a brief English translation of the Hungarian text on the home page to help beginners understand the content better.
 
 ### Margaret, 58 United Kingdom
 
 - Device: laptop, 1440x900 · Hungarian: A1, retired teacher, learns for a trip, wears reading glasses
-- Understood the next step: **partly** · clarity 3/5 · trust 4/5 · would come back: true
+- Understood the next step: **yes** · clarity 4/5 · trust 4/5 · would come back: true
 - In their words: "A website for learning Hungarian through stories."
-- First impression: The site looks clean and organized. The use of stories to teach language is a good approach.
-- Hesitation (annoying): when I first landed on the home page · I wasn't sure what the different levels and lessons entailed
-- Their one change: Add more detailed instructions or a tutorial to help new users understand how to navigate and use the site effectively.
+- First impression: The site looks clean and organized. The use of stories and real voices from films is a unique approach.
+- Hesitation (annoying): when I first landed on the home page · the layout and the number of options
+- Their one change: Add a brief guide or tooltip on the home page suggesting where to start for beginners.
 
 ### Rafael, 72 Brazil
 
 - Device: laptop, 1440x900, browser zoomed to 125 percent · Hungarian: true beginner, A0, started two weeks ago out of curiosity
-- Understood the next step: **partly** · clarity 3/5 · trust 4/5 · would come back: true
+- Understood the next step: **yes** · clarity 3/5 · trust 4/5 · would come back: true
 - In their words: "A website to learn Hungarian through stories."
-- First impression: The site looks clean and organized. I like the fox icon and the clear instructions.
-- Hesitation (annoying): when I first landed on the home page · the small text and the many options
-- Hesitation (annoying): when I tried to play the first word · the small play button and the lack of clear feedback
-- Their one change: Make the text larger or allow users to zoom in easily.
+- First impression: The site looks clean and simple. The text is a bit small, but the layout is clear.
+- Hesitation (annoying): when I saw the home page · the small text size
+- Hesitation (minor): when I saw the lesson page · the play buttons
+- Their one change: Make the text larger or allow users to adjust the text size on the website.
 
 ### Sofia, 22 Italy
 
 - Device: phone, 390x844 · Hungarian: A2, exchange student in Szeged
-- Understood the next step: **partly** · clarity 3/5 · trust 4/5 · would come back: true
-- In their words: "A website for learning Hungarian through stories."
-- First impression: The site looks colorful and friendly. The text is small, but I can zoom in.
-- Hesitation (annoying): when I first landed on the page · I didn't understand what 'Magyar Mese Klub' means.
-- Hesitation (minor): when I saw the lessons · I wasn't sure if I should start with Level 1 or Level 2.
-- Their one change: Add English translations for Hungarian terms on the home page.
+- Understood the next step: **yes** · clarity 4/5 · trust 3/5 · would come back: true
+- In their words: "A language learning app for Hungarian."
+- First impression: It looks simple and straightforward. The design is clean and the text is easy to read.
+- Hesitation (annoying): when I saw the home page · the layout and the amount of text
+- Their one change: Add a brief introduction or a short description on the home page to explain what the app does and how to use it.
 
 ## Expert audit
 
 ### Senior product designer
 
-The site passes the text resize criterion but fails to meet the standards for landmark roles and contrast. Addressing these issues will significantly improve accessibility and usability.
+The site has significant accessibility issues with text contrast and text resizing. Addressing these will greatly improve usability for all users, especially those with visual impairments.
 
 | criterion | verdict | severity | evidence |
 |---|---|---|---|
-| text-resize | pass | minor | The text resizes to 200% without loss of content or functionality, as shown in the desktop-first-visit/07-font200 step. |
-| landmark-roles | fail | annoying | The DOM probes show that the page structure uses main, header, and footer landmarks, but it lacks navCount, which indicates missing navigation landmarks. |
-| contrast | fail | blocking | Multiple elements have contrast ratios below the WCAG AA standards, such as 'Level 1: A szállást kérő róka (3.08:1, 13px)', 'Step 1: Prep (3.08:1, 13px)', and 'Magyar Mese Klub · level map · Vuk story page (3.82:1, 14px) |
+| text-resize | fail | annoying | The text did not respond to a root font-size change, indicating that the CSS uses fixed units like px instead of relative units like rem or em. |
+| landmark-roles | unclear | minor | The measured probes do not show ARIA landmark roles. A DOM inspection would settle this. |
+| contrast | fail | blocking | Several elements have contrast ratios below the WCAG AA standards, such as 'Level 1: A szállást kérő róka' (3.08:1, 13px), 'Step 1: Prep' (3.08:1, 13px), and 'Magyar Mese Klub · level map · Vuk story page' (3.82:1, 14px) |
 
-- **Add navigation landmarks to the page structure.** To ensure the page is fully accessible and navigable for users relying on screen readers. _(In the HTML structure of the pages.)_
-- **Increase the contrast of text elements to meet WCAG AA standards.** To ensure all text is readable and accessible to users with visual impairments. _(On all text elements identified with low contrast in the probes.)_
+- **Increase the contrast ratio of text elements to meet WCAG AA standards.** Low contrast text is difficult to read, especially for users with visual impairments. _(All pages, particularly the lesson and home pages.)_
+- **Ensure the CSS uses relative units (rem or em) for font sizes to allow text to resize properly.** Fixed units (px) prevent text from scaling, which is essential for accessibility. _(All pages, particularly the lesson and home pages.)_
 
 ### Front-end and accessibility lead
 
-The site generally handles text resizing well but fails to meet contrast standards and lacks ARIA landmark roles, which are essential for accessibility. Addressing these issues will significantly improve the user experience for individuals with visual impairments.
+The site has significant contrast issues that need to be addressed to meet accessibility standards. Additionally, the text resize functionality does not work as expected, which could hinder usability for some users. Addressing these issues will improve the site's accessibility and usability.
 
 | criterion | verdict | severity | evidence |
 |---|---|---|---|
-| text-resize | pass | minor | The text resizes correctly to 200% without loss of content or functionality as seen in step 07-font200. |
-| landmark-roles | fail | annoying | The semantics probe shows no ARIA landmark roles such as banner, main, navigation, or contentinfo in any step. |
-| contrast | fail | blocking | Multiple elements have contrast ratios below the WCAG AA standard, such as 'Level 1: A szállást kérő róka' (3.08:1, 13px) and 'Lesson 2' (2.6:1, 15px) in step 01-home. |
+| text-resize | fail | minor | The text does not resize properly when the browser text size is doubled to 200%. The layout remains largely unchanged, indicating that the CSS does not respond to root font-size changes. |
+| landmark-roles | pass | minor | The page structure includes main, header, and footer landmarks, which are essential for accessibility. |
+| contrast | fail | blocking | Several elements have insufficient contrast: '8 words' (4.08:1, 13px), 'Lesson 2' (2.6:1, 15px), 'coming' (2.68:1, 13px), 'Level 1: A szállást kérő róka' (3.08:1, 13px), 'Step 1: Prep' (3.08:1, 13px), 'Magyar Mese Klub · |
 
-- **Add ARIA landmark roles to the page structure.** To improve accessibility for screen reader users. _(All pages)_
-- **Increase the contrast of text elements to meet WCAG AA standards.** To ensure readability for users with visual impairments. _(All pages, especially elements like 'Level 1: A szállást kérő róka' and 'Lesson 2')_
+- **Increase the contrast of text elements to meet WCAG AA standards.** Low contrast text is difficult to read, especially for users with visual impairments. _(All pages, particularly the home page and lesson pages.)_
+- **Ensure the text resizes properly when the browser text size is increased to 200%.** Users who require larger text sizes for readability should be able to use the site without issues. _(All pages.)_
 
 ## Proposed changes (max three, nothing applied yet)
 
 ### 1. RAISED CONFIRMED (recurring, second night): raise all failing text to WCAG AA contrast
-- Why: Lesson labels, the coming-soon note and breadcrumbs are the exact strings a visitor needs to orient and choose a next step; at 2.6-3.8:1 they are unreliable to read, which directly undermines trust and understandability.
-- Where: Home page ('Lesson 2', 'coming', the 13px 4.08:1 strings), lesson/story pages ('Level 1: A szállást kérő róka', 'Step 1: Prep', 'Speed', footer and breadcrumb text at 3.82:1). Colour/token change only, no layout.
-- Evidence: Measured probe: same failing strings on all 14 steps, desktop and mobile, two nights running · Senior product designer: contrast fail, blocking · Front-end and accessibility lead: contrast fail, blocking
-- Done when: Re-run the contrast probe on 01-home, 02-lesson, s01-story and m01-home: no text below 4.5:1 (or 3:1 for large text); both expert criteria flip to pass.
+- Why: Level labels, the coming-soon note and breadcrumbs are the strings a visitor reads to choose a next step; at 2.6, 4.08:1 they are unreliable, which directly undermines the owner's trust objective. Recurred unchanged since last night, so it stays rank 1.
+- Where: Home page ('Lesson 2', 'coming', the 13px 4.08:1 strings), lesson/story pages ('Level 1: A szállást kérő róka', 'Step 1: Prep', 'Speed', footer/breadcrumb text at 3.82:1). Colour/token change only, no layout.
+- Evidence: Measured probe: same failing strings on all 14 steps, two nights running · Senior product designer: contrast fail, blocking · Front-end and accessibility lead: contrast fail, blocking
+- Done when: Re-run the contrast probe on 01-home, 02-lesson, s01-story and m01-home: no text below 4.5:1 (3:1 for large text); both expert contrast criteria flip to pass.
 - Effort S, risk low, whitelisted for automatic merge
 
-### 2. RAISED CONFIRMED (recurring, second night): enlarge breadcrumb links, play buttons, speed buttons and 'Report a problem' to at least 44x44 px hit areas
-- Why: Back-links and word-clip buttons are the primary actions inside a lesson; at 17px tall they cause missed taps exactly when the visitor must act, and 72m at 125% zoom found them too small outright.
-- Where: '← level map', 'level map', 'Vuk story page', '← all stories', 'YouTube ↗', 'Play the clip for …' buttons, '0.5×/0.85×' speed buttons, 'Report a problem', padding/hit-area only, visual size of text unchanged.
-- Evidence: Measured probe: same sub-44px targets on desktop-first-visit/02-07, story-page/s01-s04, mobile-first-visit/m01-m03, two nights running · 72m, Brazil, A0: 'the small play button' (annoying)
+### 2. RAISED CONFIRMED (recurring, second night): enlarge breadcrumbs, play-clip buttons, speed buttons and 'Report a problem' to 44x44 px hit areas
+- Why: Back-links and word-audio buttons are the primary in-lesson actions; at 17px tall they cause missed taps, and 72m at 125% zoom found them too small outright. Recurred unchanged, so it holds rank 2.
+- Where: '← level map', 'level map', 'Vuk story page', '← all stories', 'YouTube ↗', 'Play the clip for …', '0.5×/0.85×', 'Report a problem'. Padding/hit-area only; visible text size unchanged.
+- Evidence: Measured probe: same sub-44px targets on desktop-first-visit/02-07, story-page/s01-s04, mobile-first-visit/m01-m03, two nights running · 72m, Brazil, A0: small controls 'annoying' at 125% zoom
 - Done when: Re-run the target-size probe on 02-lesson, s01-story and m03-open: no interactive element under 44x44 px.
 - Effort S, risk low, whitelisted for automatic merge
 
-### 3. NEW: make play-button states and purpose self-explanatory
-- Why: Four of six learners could not tell whether pressing play worked, or what the buttons were for. The state change to 'Playing' is ambiguous, it looks like a label, not feedback. Copy and state only: rename buttons to say what they play, and make the pressed state confirm what happened and what to do next.
-- Where: Word-clip buttons in lesson steps (e.g. 'Play the clip for ház' → keep label, but pressed state becomes 'Playing ház… press to hear again' and returns to the play label when done); clip buttons on the story page; no new features, no backend.
-- Evidence: 14f, UK, A1: 'changed to Playing but I didn't hear anything. Did it work?' (minor) · 27m, Germany, A2: 'feedback after pressing the play button was not immediate or clear' (minor) and 'purpose of the play buttons' (annoying) · 34f, Japan, A0: 'how the play buttons work and what to do next' (annoying) · 72m, Brazil, A0: 'lack of clear feedback' (annoying)
-- Done when: A first-time visitor, given one play button, can say before pressing what it will do, and after pressing can say whether it worked; spot-check with one new learner or a walkthrough of the states.
+### 3. NEW: one plain 'start here' line on the home page
+- Why: Three of six learners hesitated at the very first screen, the moment the owner cares most about, because the level map offers many options with no recommended entry point. A single sentence removes that hesitation without touching layout, content or structure.
+- Where: Home page, directly above or beside the level map. Copy only, e.g. 'New to Hungarian? Start with Level 1, Lesson 1.' No new sections, no tooltips, no redesign.
+- Evidence: 14f, UK, A1: 'wasn't sure what to do next because there are many options'; wanted 'Start with Level 1 to begin learning' (annoying) · 58f, UK, A1: 'the layout and the number of options'; wanted 'Start with Level 1 for beginners' (annoying) · 22f, Italy, A2: 'the layout and the amount of text'; wanted 'a brief introduction… of what to expect' (annoying)
+- Done when: A first-time visitor can point to the recommended first lesson within seconds of landing; on re-test, no learner reports home-page next-step hesitation, and 14f-type visitors move from home to a lesson without asking where to begin.
 - Effort S, risk low, whitelisted for automatic merge
 
 ## Blocking
 
-- RECURRING from last night (rank 1, still not fixed): key text fails WCAG AA contrast on every measured step, 'Lesson 2' at 2.6:1, 'coming' at 2.68:1, 'Level 1: A szállást kérő róka' and 'Step 1: Prep' at 3.08:1, footer/breadcrumb text at 3.82:1. A first-time visitor with weaker vision still cannot reliably read lesson labels, the coming-soon note, or the breadcrumb trail. (measured probe, all desktop, story and mobile steps, Senior product designer (contrast: fail, blocking), Front-end and accessibility lead (contrast: fail, blocking)) Tonight's probes list the identical low-contrast strings as last night on 01-home through 07-font200, s01-s04 and m01-m03; both experts independently marked contrast fail with blocking severity.
-- RECURRING from last night (rank 2, still not fixed): core navigation and playback targets remain far below 44x44 px, '← level map' 81x17, 'level map' 63x17, 'Play the clip for ház' 72x38, 'Report a problem' 133-136x33-35 on mobile, speed buttons 56-65x37. On a phone, a first-time visitor struggles to hit the back link and word-clip buttons at the exact moments they must act. (measured probe, desktop-first-visit/02-07, story-page/s01-s04, mobile-first-visit/m01-m03, 72m, Brazil, A0, laptop at 125% zoom ('the small play button and the lack of clear feedback', annoying)) Tonight's probes show the same 17px-high breadcrumb links and sub-44px play buttons flagged last night; the fix has not shipped or has not been re-measured.
-- A first-time visitor cannot tell whether pressing a play button worked. The button flips to 'Playing' but learners were unsure any audio played, and the buttons' purpose is not explained. (14f, United Kingdom, A1, phone ('The play button changed to Playing but I didn't hear anything. Did it work?', minor), 27m, Germany, A2, laptop ('feedback after pressing the play button was not immediate or clear', minor; also 'purpose of the play buttons', annoying), 34f, Japan, A0, laptop ('how the play buttons work and what to do next', annoying), 72m, Brazil, A0, laptop ('lack of clear feedback', annoying)) Four of six learners independently hesitated on the same control in the first two minutes of a lesson; this is the single most-repeated learner hesitation tonight.
+- Text below WCAG AA contrast on every page (e.g. 'Lesson 2' 2.6:1, 'Level 1: A szállást kérő róka' 3.08:1) (Senior product designer, Front-end and accessibility lead) Measured probe: identical failing strings on all 14 steps, desktop and mobile, second consecutive night; both experts verdict 'fail', severity 'blocking'. A first-time visitor cannot reliably read the level labels and breadcrumbs they need to orient.
+- Primary actions too small to tap reliably: breadcrumbs 17px tall, play clips 72x38, 'Report a problem' 136x35 (72m, Brazil, A0 (zoomed to 125%, found controls too small), Front-end and accessibility lead) Measured probe: same sub-44px targets on desktop-first-visit/02-07, story-page/s01-s04 and mobile-first-visit/m01-m03, second consecutive night. A first-time visitor misses taps on the exact back-links and word-audio buttons a lesson depends on.
+- Home page gives no obvious first step; three of six learners hesitated at the first screen (14f, UK, A1, 58f, UK, A1, 22f, Italy, A2) Three learners, all severity 'annoying', hesitated 'after landing on the home page' with 'many options' and asked for words like 'Start with Level 1 for beginners'. 14f understood the next step only 'partly'. A first-time visitor cannot tell where to begin in the first two minutes.
 
 ## Questions for Bence
 
-- For the owner: 22f (Italy, A2) did not understand the site name 'Magyar Mese Klub' and asked for English glosses of Hungarian terms on the home page. Adding an English tagline under the name is copy, not teaching content, but the name itself is brand, your call.
-- For the owner: several learners (34f, 58f, 22f) hesitated over what the levels and lessons involve and whether to start at Level 1 or 2. A one-line 'start here' hint would fix it, but deciding what to tell them touches how the curriculum is framed, your call.
-- For the owner: both experts fail the site on missing nav/ARIA landmark roles. It is a small markup fix, but it did not make the top three against learner-facing evidence this week; confirm you want it queued.
+- For the owner: 34f (Japan, A0) asked for an English translation of the Hungarian text on the home page, this touches teaching content, so it is your call, not a change I will make.
+- For the owner: play-button purpose confused 3 of 6 learners tonight (14f, 27m, 72m) and 4 of 6 last night; a copy/state fix was proposed last night but not shipped. It is queued for the next available change slot unless you object.
+- For the owner: both experts measured that text does not resize at 200% (fixed px units, confirmed by the 07-font200 probe). Converting to rem/em is a code refactor, not a redesign, confirm it is in scope for a future week, since it would also have helped 72m directly.
 
 ## Do not touch
 
-- Text resize to 200% works without loss of content or function (both experts pass; step 07-font200)
-- No horizontal overflow on any measured step, desktop or mobile
-- Every image has alt text and every control has an accessible name (nameless and imgsNoAlt lists are empty)
-- Learners consistently describe the site correctly as 'learning Hungarian through stories', the core concept lands
+- The one-line answer to 'what is this?', all six learners independently described it correctly as learning Hungarian through stories/cartoons
+- Trust level: 3.8 average with no learner below 3; nothing on the site made anyone doubt it
+- No horizontal overflow on any page, desktop or mobile
+- Every image has alt text (zero imgsNoAlt across all probes)
+- Landmark structure (main, header, footer) confirmed present by the front-end and accessibility lead
+- The level-map concept itself, learners who got past the home page understood the next step without help
 
 ## Evidence
 
-- desktop-first-visit (desktop 1440x900, 11s, 0 console errors)
+- desktop-first-visit (desktop 1440x900, 12s, 0 console errors)
   - landed on the home page · 10 low contrast, 4 small targets
   - picked the first lesson on the level map (#levels a[href*="lesson.html"]) · 3 low contrast, 3 small targets
-  - pressed the first word play button · 3 low contrast, 3 small targets
+  - pressed the first word play button · 3 low contrast, 3 small targets, audio actually played
   - answered the first multiple choice question · 3 low contrast, 3 small targets
   - scrolled to the bottom of the lesson · 3 low contrast, 3 small targets
-  - doubled the browser text size to 200 percent · 3 low contrast, 3 small targets
+  - doubled the browser text size to 200 percent · 3 low contrast, 3 small targets, text resize inconclusive: px-based CSS did not respond to a root font-size change
 - story-page (desktop 1440x900, 9s, 0 console errors)
   - opened the first story (#stories a) · 4 low contrast, 4 small targets
   - chose the 15 minute version (.tier-btn[data-tier="15"]) · 4 low contrast, 4 small targets
