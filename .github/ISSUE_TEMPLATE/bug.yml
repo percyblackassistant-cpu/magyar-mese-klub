@@ -1,0 +1,49 @@
+name: Bug report
+description: Something on the site is broken or does not do what it should
+title: "[bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        One issue per problem. Short is fine; the page, what you did, and what happened are the three things I need.
+  - type: input
+    id: page
+    attributes:
+      label: Page
+      description: Paste the URL if you can.
+      placeholder: https://percyblackassistant-cpu.github.io/magyar-mese-klub/lesson.html?id=roka-l1
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: What you did
+      placeholder: |
+        1. Opened the story page
+        2. Chose 10 min
+        3. Tapped a word tile
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Device and browser
+      placeholder: iPhone, Safari, or Windows, Chrome
+  - type: textarea
+    id: screenshot
+    attributes:
+      label: Screenshot or screen recording
+      description: Drag a file in here if you have one.
