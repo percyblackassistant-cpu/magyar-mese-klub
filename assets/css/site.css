@@ -320,7 +320,7 @@ a.lesson-item:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(60,40
 .final-card .step-actions{justify-content:center}
 
 /* focus */
-.btn:focus-visible,.choice:focus-visible,.lesson-item:focus-visible,.tier-btn:focus-visible,.ctrl:focus-visible,.word .play:focus-visible{
+a:focus,button:focus,input:focus,select:focus,textarea:focus{
   outline:2px solid var(--paprika);outline-offset:3px;
 }
 .sr-only{
