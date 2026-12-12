@@ -322,7 +322,13 @@ a.lesson-item:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(60,40
 .final-card .step-actions{justify-content:center}
 
 /* focus */
-a:focus,button:focus,input:focus,select:focus,textarea:focus{
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+summary:focus-visible,
+[tabindex]:not([tabindex="-1"]):focus-visible{
   outline:2px solid var(--paprika);outline-offset:3px;
 }
 .sr-only{
