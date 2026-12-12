@@ -1,0 +1,77 @@
+{
+ "day": "2026-12-12",
+ "changes": [
+  {
+   "rank": 1,
+   "title": "Add a visible keyboard focus indicator to every interactive element",
+   "why": "The only blocking finding from the audits. Keyboard users currently tab into an invisible state, which makes the site feel broken to anyone not using a mouse and undermines the trust goal. A single focus style is a states fix, not a layout change.",
+   "where": "All interactive elements site-wide: play buttons, 'Report a problem', '← level map', 'level map', 'Vuk story page', 'YouTube ↗', speed buttons (0.5×, 0.85×), quiz answers.",
+   "evidence": [
+    "Senior product designer: keyboard-focus verdict 'fail', severity blocking, probe reports focusInvisible on 'Report a problem', '← level map', 'Play the clip for zsák'",
+    "Front-end and accessibility lead: same verdict and severity, same probe elements, independently confirmed",
+    "Measured probe step 03-play shows the identical focusInvisible list"
+   ],
+   "acceptance": "Re-running the focus probe on home, lesson, story and quiz pages reports zero interactive elements with focusInvisible; the focus ring appears on every tab stop and does not shift layout.",
+   "effort": "S",
+   "risk": "low",
+   "auto_mergeable": true
+  },
+  {
+   "rank": 2,
+   "title": "Copy pass: one-line 'what to do' on the home page, English gloss under each Hungarian story title, and a plain-language subtitle for step labels",
+   "why": "Four of six learners hesitated in their first two minutes because nothing told them what to do, and two tripped on unexplained labels. This is the recurring copy fix from the last proposed run, it was never shipped, so it stays at the top of the copy work. Pure wording, no layout, no new content.",
+   "where": "Home page: one line under the page title, e.g. 'Pick a lesson below and press play, each lesson is a short cartoon clip with words and a quiz.' Under each lesson card title, a one-line English gloss of the Hungarian title. Lesson page: expand 'STEP 1: PREP' to e.g. 'Step 1: Prep, get ready to listen'.",
+   "evidence": [
+    "58f UK: 'I was not sure what to do next' on landing; wanted 'Click on a lesson to start learning' (annoying)",
+    "35m Ghana: confused by 'the layout of the levels and lessons'; wanted 'Click on any lesson to start learning'",
+    "34f Japan A0: could not understand 'Level 1: A szállást kérő róka' or 'STEP 1: PREP' (annoying/minor)",
+    "27m Germany: asked for 'a clear heading saying Start Learning Here or Pick a Lesson to Begin' (annoying)",
+    "Recurring since 2026-12-11: same copy-pass change was proposed in that night's list and the hesitations reappear unchanged in tonight's learners"
+   ],
+   "acceptance": "A first-time visitor can read, without clicking, what the site does, which card to click, what each Hungarian title means in English, and what each lesson step is for; no element moves position as a result of the added lines beyond normal text flow.",
+   "effort": "S",
+   "risk": "low",
+   "auto_mergeable": true
+  },
+  {
+   "rank": 3,
+   "title": "Enlarge undersized tap targets and small text via padding and font-size only (the week's one layout-touching change)",
+   "why": "One learner (72m, browsing at 125% zoom) called the text size 'annoying', and probes show several controls well below comfortable target size on mobile and at 200% zoom. This is the recurring sizing fix from 2026-12-11, still unshipped. It is the single layout-adjacent change allowed this week; everything else above is copy or states.",
+   "where": "Play buttons ('Play the clip for zsák/ház/ember' at 72x38), back links ('← level map' 81x17, 'level map' 63x17, 'Vuk story page' 101x17, '← all stories' 79x17), 'Report a problem' (136x35), and the small research-citation links on the home page (16px tall). Increase padding, min-height and root-relative font size; no repositioning of blocks.",
+   "evidence": [
+    "72m Brazil: 'the small text size' was confusing, severity annoying, at 125% browser zoom",
+    "Measured probes: tinyMobile lists 'Report a problem' 136x35 and play buttons 72x38 on every lesson/story step; smallTargets lists back links at 17px height on all desktop steps",
+    "Probe step 07-font200 shows play buttons still only 72x38 at 200% zoom, confirming they do not scale with user font settings",
+    "Recurring since 2026-12-11: the rem/zoom-responsiveness change was proposed that night and the same undersized elements reappear in tonight's probes"
+   ],
+   "acceptance": "Re-running the target-size probe shows no interactive element under ~44x44px on mobile viewports and none under ~24px height on desktop; at 200% font zoom the play buttons scale proportionally; no horizontal overflow appears at any probe step.",
+   "effort": "M",
+   "risk": "medium",
+   "auto_mergeable": false
+  }
+ ],
+ "blocking": [
+  {
+   "issue": "Keyboard focus indicators are invisible on interactive elements (Report a problem, ← level map, play buttons)",
+   "who": [
+    "Senior product designer",
+    "Front-end and accessibility lead"
+   ],
+   "evidence": "Both experts returned verdict 'fail', severity blocking, on the keyboard-focus criterion; the measured probe reports focusInvisible for 'Report a problem', '← level map', and 'Play the clip for zsák' at step 03-play. A first-time keyboard-only visitor cannot see where they are on the page, so tabbing through the lesson is disorienting and the site reads as unfinished."
+  },
+  {
+   "issue": "Home page gives no instruction on what to do, and Hungarian titles/step labels are unexplained",
+   "who": [
+    "27m Germany A2",
+    "34f Japan A0",
+    "58f UK A1",
+    "35m Ghana A1"
+   ],
+   "evidence": "Four of six learners hesitated on the home page in their first two minutes: two were 'not sure what to do next' (58f: 'annoying'; 35m confused by the levels/lessons layout), and 34f could not understand 'Level 1: A szállást kérő róka' or 'STEP 1: PREP'. All six still said they understood the next step, so this is friction at the exact moment the owner cares about, not a dead end."
+  }
+ ],
+ "questions": [
+  "For the owner: should Hungarian story titles like 'A szállást kérő róka' carry visible English glosses on the cards, or is meeting the Hungarian title unaided part of the teaching approach? I have proposed the gloss as copy, but if the bare title is intentional pedagogy, this becomes a teaching-content decision and I will drop change 2's gloss portion.",
+  "The review page shows four emoji (🧍👧🦊🤫) at roughly 1.96:1 contrast. They appear decorative; confirm they carry no meaning before deciding whether they need a contrast fix."
+ ]
+}
