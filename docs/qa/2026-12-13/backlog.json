@@ -1,0 +1,60 @@
+{
+ "day": "2026-12-13",
+ "changes": [
+  {
+   "rank": 1,
+   "title": "Copy pass: 'what to do' line, no-account note, and decode 'Heard 0 of 8'",
+   "why": "Removes the three first-two-minute hesitations learners actually hit: what to do, whether an account is needed, and what the progress counter means. Pure wording; the top item is recurring and unshipped.",
+   "where": "Home page: one line under the title, e.g. 'No account needed. Click any lesson to start.' Lesson page: expand 'Heard 0 of 8' to 'Heard 0 of 8 words, listen to each one'.",
+   "evidence": [
+    "58f UK: unsure if account needed, wanted 'No account needed. Start any lesson right away.' (annoying)",
+    "27m DE: 'lack of clear instructions on how to start' (annoying); 34f JP and 66f SE tripped on 'Tap a lesson' wording",
+    "66f SE: 'Heard 0 of 8' purpose unclear; 27m DE independently asked for progress wording",
+    "recurring since 2026-12-12"
+   ],
+   "acceptance": "Home page shows one plain instruction containing 'no account' and 'click/tap any lesson'; the lesson counter reads as a full sentence a beginner can parse without a tooltip.",
+   "effort": "S",
+   "risk": "low",
+   "auto_mergeable": true
+  },
+  {
+   "rank": 2,
+   "title": "Enlarge undersized tap targets via padding only",
+   "why": "Play buttons (72x38), speed buttons (56x37) and 'Report a problem' (133x33) sit below the 44px minimum on mobile, and the hard-of-hearing reviewer depends on speed controls. This is the week's one layout-touching change.",
+   "where": "Lesson and story pages: 'Play the clip for …' buttons, 0.5x/0.85x speed buttons, 'Report a problem', and the 17px-tall nav links ('← level map', 'level map', 'Vuk story page', 'YouTube ↗').",
+   "evidence": [
+    "Measured probes, every step tonight: 'Play the clip for zsák/ház' 72x38 on mobile; 'Report a problem' 133x33; speed buttons 56x37",
+    "Front-end and accessibility lead: 'several touch targets below the recommended minimum of 44px'",
+    "recurring since 2026-12-12"
+   ],
+   "acceptance": "Re-running the mobile probe reports zero interactive elements under 44x44 on lesson and story pages, with no horizontal overflow at 390px or at 200% font zoom.",
+   "effort": "M",
+   "risk": "medium",
+   "auto_mergeable": false
+  }
+ ],
+ "blocking": [
+  {
+   "issue": "Home page still lacks a 'what to do' line and a no-account reassurance; three learners hesitated on it tonight",
+   "who": [
+    "27m Germany",
+    "58f United Kingdom",
+    "34f Japan"
+   ],
+   "evidence": "recurring since 2026-12-12 (copy pass proposed, never shipped). Tonight: 58f asked 'do I need an account?' (annoying); 27m wanted 'Tap any lesson to begin'."
+  },
+  {
+   "issue": "Tap targets below 44px persist on lesson and story pages",
+   "who": [
+    "measured probes",
+    "72m Brazil (small-text/zoom user)"
+   ],
+   "evidence": "recurring since 2026-12-12 (enlarge-targets proposed, never shipped). Tonight's probes: 'Play the clip for zsák/ház' 72x38 on mobile, 'Report a problem' 133x33, speed buttons 56x37."
+  }
+ ],
+ "questions": [
+  "For the owner: 14f ignored the Hungarian text on the home page, should home-page Hungarian titles carry English glosses, or is裸 Hungarian intentional brand/teaching content? Not changing it without your call.",
+  "72m found base text small at 125% zoom, but the 200% zoom probe passes cleanly, evidence for raising base font size is thin (one learner). Hold unless it recurs.",
+  "Senior designer marked 'form feedback' unclear because the site has no forms, confirm no forms are planned, or the criterion needs a different test."
+ ]
+}
