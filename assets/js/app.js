@@ -565,6 +565,7 @@ function taleCard(t) {
       <div class="meta">
         <span class="chip red">${esc(t.level || 'A1')}</span>
         <span class="chip">8 words · 1 min listen</span>
+        ${t.video ? '<span class="chip muted">▶ animation</span>' : ''}
       </div>
     </a>`;
 }
@@ -627,6 +628,19 @@ async function renderTale() {
               aria-label="Play the word ${esc(w.hu)}" ${a.words[i] ? '' : 'disabled'}>▶ Play</button>
     </article>`).join('');
 
+  const v = t.video || {};
+  const videoHtml = v.id ? `
+    <h2 class="section">Watch the tale</h2>
+    <div class="tale-video">
+      <iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(v.id)}?rel=0"
+              title="${esc(t.hu)} · ${esc(v.source || 'the original animation')}"
+              loading="lazy"
+              allow="accelerometer; encrypted-media; gyroscope; picture-in-picture"
+              allowfullscreen></iframe>
+    </div>
+    <p class="player-note">Animation: ${esc(v.source || 'the original animation')} · <a href="https://www.youtube.com/watch?v=${encodeURIComponent(v.id)}" target="_blank" rel="noopener">${esc(t.hu)} on YouTube ↗</a></p>
+    <p class="player-note tale-video-note">The animation is the original episode. The sentences below are a simplified A1 retelling, not a transcript.</p>` : '';
+
   const p = t.pattern || {};
   const patternHtml = p.hu ? `
     <aside class="pattern-card" aria-labelledby="tale-pattern-title">
@@ -665,6 +679,7 @@ async function renderTale() {
       </div>
     </header>
 
+    ${videoHtml}
     <h2 class="section">Read and listen</h2>
     <div class="tale-sentences">${sentences}</div>
 
