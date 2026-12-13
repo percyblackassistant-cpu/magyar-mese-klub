@@ -334,51 +334,66 @@
   "emoji": "🐓",
   "origin": "Hungarian folk tale",
   "level": "A1",
-  "summary_en": "A hungry little rooster trades his shiny diamond farthing to the rich king for wheat.",
-  "moral_en": "Even a small treasure can help you if you use it wisely.",
+  "summary_en": "A poor woman's little rooster finds a diamond farthing, the greedy king takes it, and the rooster asks for it back every day until the king returns it.",
+  "moral_en": "Keep asking bravely every day, and even a greedy king must give back what he took.",
   "sentences": [
    {
-    "hu": "A kiskakas a földön kapar.",
-    "en": "The little rooster scratches on the ground."
+    "hu": "Egy szegény asszonynak van egy kiskakasa.",
+    "en": "A poor woman has a little rooster."
    },
    {
-    "hu": "Van neki egy gyémánt félkrajcárja.",
-    "en": "He has a diamond farthing."
+    "hu": "A kiskakas egy kicsi madár.",
+    "en": "The little rooster is a small bird."
    },
    {
-    "hu": "A félkrajcár kicsi és fényes.",
-    "en": "The farthing is small and shiny."
+    "hu": "A földön van egy gyémánt félkrajcár.",
+    "en": "There is a diamond farthing on the ground."
    },
    {
-    "hu": "A kiskakas éhes.",
-    "en": "The little rooster is hungry."
+    "hu": "A kiskakas felveszi a félkrajcárt.",
+    "en": "The little rooster picks up the farthing."
    },
    {
-    "hu": "Van neki egy zsákja.",
-    "en": "He has a sack."
+    "hu": "A mohó király elveszi a félkrajcárt.",
+    "en": "The greedy king takes the farthing."
    },
    {
-    "hu": "A zsák üres.",
-    "en": "The sack is empty."
+    "hu": "A kiskakas a királyhoz megy.",
+    "en": "The little rooster goes to the king."
    },
    {
-    "hu": "A király gazdag ember.",
-    "en": "The king is a rich man."
+    "hu": "A kiskakas hangosan kiabál.",
+    "en": "The little rooster shouts loudly."
    },
    {
-    "hu": "A kiskakas a királynak adja a gyémántot.",
-    "en": "The little rooster gives the diamond to the king."
+    "hu": "A király nem adja vissza.",
+    "en": "The king does not give it back."
    },
    {
-    "hu": "A zsákban búza van.",
-    "en": "There is wheat in the sack."
+    "hu": "A kiskakas minden nap a királyhoz megy.",
+    "en": "The little rooster goes to the king every day."
    },
    {
-    "hu": "A kiskakas most boldog.",
-    "en": "The little rooster is now happy."
+    "hu": "A király visszaadja a gyémánt félkrajcárt.",
+    "en": "The king gives back the diamond farthing."
    }
   ],
   "words": [
+   {
+    "hu": "szegény",
+    "en": "poor",
+    "emoji": "🧺"
+   },
+   {
+    "hu": "kicsi",
+    "en": "small",
+    "emoji": "🐣"
+   },
+   {
+    "hu": "madár",
+    "en": "bird",
+    "emoji": "🐦"
+   },
    {
     "hu": "gyémánt",
     "en": "diamond",
@@ -386,23 +401,13 @@
    },
    {
     "hu": "félkrajcár",
-    "en": "farthing",
+    "en": "farthing (old small coin)",
     "emoji": "🪙"
    },
    {
-    "hu": "fényes",
-    "en": "shiny",
-    "emoji": "✨"
-   },
-   {
-    "hu": "éhes",
-    "en": "hungry",
-    "emoji": "😋"
-   },
-   {
-    "hu": "zsák",
-    "en": "sack",
-    "emoji": "🧺"
+    "hu": "mohó",
+    "en": "greedy",
+    "emoji": "🤑"
    },
    {
     "hu": "király",
@@ -410,56 +415,51 @@
     "emoji": "👑"
    },
    {
-    "hu": "búza",
-    "en": "wheat",
-    "emoji": "🌾"
-   },
-   {
-    "hu": "boldog",
-    "en": "happy",
-    "emoji": "😊"
+    "hu": "hangosan",
+    "en": "loudly",
+    "emoji": "📢"
    }
   ],
   "pattern": {
-   "hu": "Van neki egy lova.",
-   "en": "He has a horse.",
-   "body": "Possession uses van with a possessor in -nak or -nek (a rókának, to the fox) or the word neki (to him), and the owned noun takes a possessive ending: ház becomes háza, zsák becomes zsákja."
+   "hu": "Elmegy a királyhoz.",
+   "en": "He goes to the king.",
+   "body": "Going to a person takes -hoz, -hez or -höz: a királyhoz (to the king), a lányhoz (to the girl). The ending follows vowel harmony."
   },
-  "pattern_id": "P1",
+  "pattern_id": "P4",
   "quiz": [
    {
-    "q": "What does the little rooster have?",
+    "q": "What does the little rooster find on the ground?",
     "options": [
-     "egy gyémánt félkrajcár",
-     "egy nagy ház",
-     "egy fekete ló"
+     "egy gyémánt félkrajcárt",
+     "egy nagy tojást",
+     "egy arany gyűrűt"
     ],
     "answer": 0
    },
    {
-    "q": "How is the sack at first?",
+    "q": "Who takes the farthing from the rooster?",
     "options": [
-     "nagy",
-     "üres",
-     "tele"
+     "az asszony",
+     "a mohó király",
+     "egy szolga"
     ],
     "answer": 1
    },
    {
-    "q": "Who is rich?",
+    "q": "What does the little rooster do every day?",
     "options": [
-     "a kiskakas",
-     "a király",
-     "a barát"
+     "alszik a házban",
+     "eszik",
+     "a királyhoz megy"
     ],
-    "answer": 1
+    "answer": 2
    },
    {
-    "q": "What is in the sack at the end?",
+    "q": "What does the king give back at the end?",
     "options": [
-     "búza",
-     "só",
-     "alma"
+     "a gyémánt félkrajcárt",
+     "a kiskakast",
+     "egy tojást"
     ],
     "answer": 0
    }
@@ -488,7 +488,7 @@
     "assets/audio/tales/kiskakas/w08.mp3"
    ],
    "whole": "assets/audio/tales/kiskakas/whole.mp3",
-   "seconds": 20
+   "seconds": 25
   }
  },
  {
@@ -662,48 +662,48 @@
   "emoji": "🌳",
   "origin": "Hungarian folk tale",
   "level": "A1",
-  "summary_en": "A poor man climbs a sky-high tree, picks golden apples, and marries the king's daughter.",
-  "moral_en": "Brave effort brings great reward.",
+  "summary_en": "A boy climbs a huge tree to the sky, meets a castle girl, and brings her home.",
+  "moral_en": "Brave steps lead to a good life.",
   "sentences": [
    {
-    "hu": "Régen volt egy szegény ember.",
-    "en": "Once there was a poor man."
+    "hu": "A fiúnak van egy hatalmas fája.",
+    "en": "The boy has a huge tree."
    },
    {
-    "hu": "Az embernek van egy magas fája.",
-    "en": "The man has a tall tree."
+    "hu": "A fa az ég felé nő.",
+    "en": "The tree grows toward the sky."
    },
    {
-    "hu": "A fa teteje az égben van.",
-    "en": "The top of the tree is in the sky."
+    "hu": "A fiú felmászik a fán.",
+    "en": "The boy climbs up on the tree."
    },
    {
-    "hu": "A fa tetején arany almák vannak.",
-    "en": "There are golden apples on top of the tree."
+    "hu": "Egy fehér felhő van előtte.",
+    "en": "A white cloud is in front of him."
    },
    {
-    "hu": "Régen volt egy gazdag király.",
-    "en": "Once there was a rich king."
+    "hu": "A felhő fölött egy vár áll.",
+    "en": "Above the cloud stands a castle."
    },
    {
-    "hu": "A király lánya nagyon szép.",
-    "en": "The king's daughter is very beautiful."
+    "hu": "A várban egy szép lány él.",
+    "en": "In the castle lives a beautiful girl."
    },
    {
-    "hu": "A király ígér egy nagy jutalmat az almáért.",
-    "en": "The king promises a big reward for the apples."
+    "hu": "A lánynak van egy arany ruhája.",
+    "en": "The girl has a golden dress."
    },
    {
-    "hu": "Az ember felmászik a fára.",
-    "en": "The man climbs up the tree."
+    "hu": "A fiú beszél a lánnyal.",
+    "en": "The boy talks with the girl."
    },
    {
-    "hu": "Leszed három arany almát.",
-    "en": "He picks three golden apples."
+    "hu": "A lány lemegy a fiúval.",
+    "en": "The girl goes down with the boy."
    },
    {
-    "hu": "Az ember feleségül veszi a király lányát.",
-    "en": "The man marries the king's daughter."
+    "hu": "A fiú és a lány otthon élnek.",
+    "en": "The boy and the girl live at home."
    }
   ],
   "words": [
@@ -715,81 +715,81 @@
    {
     "hu": "ég",
     "en": "sky",
+    "emoji": "🌌"
+   },
+   {
+    "hu": "felhő",
+    "en": "cloud",
     "emoji": "☁️"
    },
    {
-    "hu": "alma",
-    "en": "apple",
-    "emoji": "🍎"
+    "hu": "vár",
+    "en": "castle",
+    "emoji": "🏰"
+   },
+   {
+    "hu": "lány",
+    "en": "girl",
+    "emoji": "👧"
+   },
+   {
+    "hu": "hatalmas",
+    "en": "huge",
+    "emoji": "🏔️"
    },
    {
     "hu": "arany",
     "en": "gold",
-    "emoji": "🥇"
+    "emoji": "🟡"
    },
    {
-    "hu": "király",
-    "en": "king",
-    "emoji": "👑"
-   },
-   {
-    "hu": "lánya",
-    "en": "his daughter",
-    "emoji": "👧"
-   },
-   {
-    "hu": "szegény",
-    "en": "poor",
-    "emoji": "🙁"
-   },
-   {
-    "hu": "magas",
-    "en": "tall",
-    "emoji": "📏"
+    "hu": "otthon",
+    "en": "home",
+    "emoji": "🏠"
    }
   ],
   "pattern": {
-   "hu": "Régen volt egy király.",
-   "en": "Once there was a king.",
-   "body": "Tales open with volt (there was). Put the time word first, then volt, then the person or thing: Régen volt egy király."
+   "hu": "Van neki egy lova.",
+   "en": "He has a horse.",
+   "body": "Possession uses van with a possessor in -nak or -nek (a rókának, to the fox) or the word neki (to him), and the owned noun takes a possessive ending: ház becomes háza, zsák becomes zsákja."
   },
-  "pattern_id": "P6",
+  "pattern_id": "P1",
   "quiz": [
    {
-    "q": "What is on top of the tree?",
+    "q": "What does the boy have?",
     "options": [
-     "arany alma",
-     "ezüst körte",
-     "piros szilva"
+     "egy hatalmas fája",
+     "egy kis kutyája",
+     "egy gyors lova"
     ],
     "answer": 0
    },
    {
-    "q": "Who climbs the tree?",
+    "q": "What does the girl have?",
     "options": [
-     "a király",
-     "a szegény ember",
-     "a király lánya"
+     "egy arany ruhája",
+     "egy ezüst cipője",
+     "egy régi könyve"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Where does the girl live?",
+    "options": [
+     "a faluban",
+     "a várban",
+     "a városban"
     ],
     "answer": 1
    },
    {
-    "q": "What does the king promise for the apples?",
+    "q": "Where do the boy and the girl live at the end?",
     "options": [
-     "egy nagy jutalmat",
-     "egy új fát",
-     "egy lovat"
+     "a felhőn",
+     "a fán",
+     "otthon"
     ],
-    "answer": 0
-   },
-   {
-    "q": "Whom does the man marry?",
-    "options": [
-     "a király lányát",
-     "a királynőt",
-     "a szolgálót"
-    ],
-    "answer": 0
+    "answer": 2
    }
   ],
   "audio": {
@@ -816,7 +816,7 @@
     "assets/audio/tales/egig-ero-fa/w08.mp3"
    ],
    "whole": "assets/audio/tales/egig-ero-fa/whole.mp3",
-   "seconds": 23
+   "seconds": 21
   }
  },
  {
@@ -826,61 +826,51 @@
   "emoji": "🦌",
   "origin": "Hungarian folk tale",
   "level": "A1",
-  "summary_en": "A poor hunter follows a white stag with golden antlers to a golden spring and becomes rich.",
-  "moral_en": "Follow the wonder, for it may lead you to treasure.",
+  "summary_en": "Two brothers follow a fast white stag across a marsh to a rich new land where their people settle.",
+  "moral_en": "A great journey can lead to a good new home.",
   "sentences": [
    {
-    "hu": "Egy szegény vadász él a hegyen.",
-    "en": "A poor hunter lives on the mountain."
+    "hu": "Hunornak és Magornak két lova van.",
+    "en": "Hunor and Magor have two horses."
    },
    {
-    "hu": "Neki van egy íja.",
-    "en": "He has a bow."
+    "hu": "A két testvér egy fehér szarvast lát.",
+    "en": "The two brothers see a white stag."
    },
    {
-    "hu": "Egy szarvas áll a réten.",
-    "en": "A stag stands in the meadow."
+    "hu": "A szarvas nagyon gyors.",
+    "en": "The stag is very fast."
    },
    {
-    "hu": "A szarvas fehér.",
-    "en": "The stag is white."
+    "hu": "A ló a testvérekkel gyorsan fut.",
+    "en": "The horse runs fast with the brothers."
    },
    {
-    "hu": "A szarvasnak arany agancsa van.",
-    "en": "The stag has golden antlers."
+    "hu": "A szarvas átfut a mocsáron.",
+    "en": "The stag runs across the marsh."
    },
    {
-    "hu": "A vadász követi a szarvast.",
-    "en": "The hunter follows the stag."
+    "hu": "A szarvas egy új földre megy.",
+    "en": "The stag goes to a new land."
    },
    {
-    "hu": "Egy forrás van a hegy mögött.",
-    "en": "There is a spring behind the mountain."
+    "hu": "A földnek sok fűje van.",
+    "en": "The land has much grass."
    },
    {
-    "hu": "A víz arany.",
-    "en": "The water is gold."
+    "hu": "A föld nagyon gazdag.",
+    "en": "The land is very rich."
    },
    {
-    "hu": "A vadász aranyat visz haza.",
-    "en": "The hunter carries gold home."
+    "hu": "A nép eljön a két testvérrel.",
+    "en": "The people come with the two brothers."
    },
    {
-    "hu": "Most a vadász gazdag.",
-    "en": "Now the hunter is rich."
+    "hu": "A nép az új földön marad.",
+    "en": "The people stay on the new land."
    }
   ],
   "words": [
-   {
-    "hu": "szegény",
-    "en": "poor",
-    "emoji": "🥺"
-   },
-   {
-    "hu": "hegy",
-    "en": "mountain",
-    "emoji": "⛰️"
-   },
    {
     "hu": "szarvas",
     "en": "stag",
@@ -892,24 +882,34 @@
     "emoji": "⚪"
    },
    {
-    "hu": "arany",
-    "en": "gold",
-    "emoji": "🥇"
+    "hu": "ló",
+    "en": "horse",
+    "emoji": "🐴"
    },
    {
-    "hu": "forrás",
-    "en": "spring",
-    "emoji": "⛲"
+    "hu": "gyors",
+    "en": "fast",
+    "emoji": "⚡"
    },
    {
-    "hu": "víz",
-    "en": "water",
-    "emoji": "💧"
+    "hu": "mocsár",
+    "en": "marsh",
+    "emoji": "🌿"
+   },
+   {
+    "hu": "föld",
+    "en": "land",
+    "emoji": "🌍"
    },
    {
     "hu": "gazdag",
     "en": "rich",
     "emoji": "💰"
+   },
+   {
+    "hu": "testvér",
+    "en": "brother",
+    "emoji": "👬"
    }
   ],
   "pattern": {
@@ -920,40 +920,40 @@
   "pattern_id": "P1",
   "quiz": [
    {
-    "q": "What color is the stag?",
+    "q": "What animal do the brothers see?",
     "options": [
-     "A szarvas fehér.",
-     "A szarvas fekete.",
-     "A szarvas zöld."
+     "fehér szarvas",
+     "fekete ló",
+     "kis madár"
     ],
     "answer": 0
    },
    {
-    "q": "What is behind the mountain?",
+    "q": "What does the stag run across?",
     "options": [
-     "Egy ház van a hegy mögött.",
-     "Egy forrás van a hegy mögött.",
-     "Egy fa van a hegy mögött."
+     "mocsáron",
+     "hegyen",
+     "folyón"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is the new land like?",
+    "options": [
+     "szegény",
+     "gazdag",
+     "kicsi"
     ],
     "answer": 1
    },
    {
-    "q": "What does the stag have?",
+    "q": "Where do the people stay?",
     "options": [
-     "A szarvasnak ezüst agancsa van.",
-     "A szarvasnak arany lába van.",
-     "A szarvasnak arany agancsa van."
+     "a mocsárban",
+     "a régi földön",
+     "az új földön"
     ],
     "answer": 2
-   },
-   {
-    "q": "What does the hunter carry home?",
-    "options": [
-     "A vadász aranyat visz haza.",
-     "A vadász kenyeret visz haza.",
-     "A vadász vizet visz haza."
-    ],
-    "answer": 0
    }
   ],
   "audio": {
@@ -980,7 +980,7 @@
     "assets/audio/tales/csodaszarvas/w08.mp3"
    ],
    "whole": "assets/audio/tales/csodaszarvas/whole.mp3",
-   "seconds": 19
+   "seconds": 22
   }
  },
  {
@@ -1145,334 +1145,6 @@
    ],
    "whole": "assets/audio/tales/aranyhaju-ikrek/whole.mp3",
    "seconds": 20
-  }
- },
- {
-  "id": "molnar-fia",
-  "hu": "A molnár fia",
-  "en": "The miller's son",
-  "emoji": "🌾",
-  "origin": "Hungarian folk tale",
-  "level": "A1",
-  "summary_en": "A miller's son takes his beautiful horse and a sack of bread to the king, who gives him gold.",
-  "moral_en": "A good thing shown to the right person brings a rich reward.",
-  "sentences": [
-   {
-    "hu": "Az öreg molnár a malomban dolgozik.",
-    "en": "The old miller works in the mill."
-   },
-   {
-    "hu": "Van neki egy fia.",
-    "en": "He has a son."
-   },
-   {
-    "hu": "A fiúnak van egy lova.",
-    "en": "The son has a horse."
-   },
-   {
-    "hu": "A ló szép és erős.",
-    "en": "The horse is beautiful and strong."
-   },
-   {
-    "hu": "A zsák tele van kenyérrel.",
-    "en": "The sack is full of bread."
-   },
-   {
-    "hu": "A fiú elmegy a királyhoz.",
-    "en": "The boy goes to the king."
-   },
-   {
-    "hu": "A király látja a lovat.",
-    "en": "The king sees the horse."
-   },
-   {
-    "hu": "A király ad aranyat a fiúnak.",
-    "en": "The king gives gold to the boy."
-   },
-   {
-    "hu": "Az arany nehéz és fényes.",
-    "en": "The gold is heavy and shiny."
-   },
-   {
-    "hu": "A fiú boldogan hazamegy.",
-    "en": "The boy goes home happily."
-   }
-  ],
-  "words": [
-   {
-    "hu": "molnár",
-    "en": "miller",
-    "emoji": "🌾"
-   },
-   {
-    "hu": "öreg",
-    "en": "old",
-    "emoji": "👴"
-   },
-   {
-    "hu": "ló",
-    "en": "horse",
-    "emoji": "🐴"
-   },
-   {
-    "hu": "szép",
-    "en": "beautiful",
-    "emoji": "🌸"
-   },
-   {
-    "hu": "zsák",
-    "en": "sack",
-    "emoji": "🛍️"
-   },
-   {
-    "hu": "kenyér",
-    "en": "bread",
-    "emoji": "🍞"
-   },
-   {
-    "hu": "király",
-    "en": "king",
-    "emoji": "👑"
-   },
-   {
-    "hu": "arany",
-    "en": "gold",
-    "emoji": "🪙"
-   }
-  ],
-  "pattern": {
-   "hu": "Van neki egy lova.",
-   "en": "He has a horse.",
-   "body": "Possession uses van with a possessor in -nak or -nek (a rókának, to the fox) or the word neki (to him), and the owned noun takes a possessive ending: ház becomes háza, zsák becomes zsákja."
-  },
-  "pattern_id": "P1",
-  "quiz": [
-   {
-    "q": "What does the miller's son have?",
-    "options": [
-     "egy ló",
-     "egy kutya",
-     "egy macska"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "What is in the sack?",
-    "options": [
-     "alma",
-     "kenyér",
-     "só"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "Who gives gold to the boy?",
-    "options": [
-     "a molnár",
-     "a szomszéd",
-     "a király"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "What is the horse like?",
-    "options": [
-     "szép és erős",
-     "öreg és lassú",
-     "kicsi és gyenge"
-    ],
-    "answer": 0
-   }
-  ],
-  "audio": {
-   "sentences": [
-    "assets/audio/tales/molnar-fia/s01.mp3",
-    "assets/audio/tales/molnar-fia/s02.mp3",
-    "assets/audio/tales/molnar-fia/s03.mp3",
-    "assets/audio/tales/molnar-fia/s04.mp3",
-    "assets/audio/tales/molnar-fia/s05.mp3",
-    "assets/audio/tales/molnar-fia/s06.mp3",
-    "assets/audio/tales/molnar-fia/s07.mp3",
-    "assets/audio/tales/molnar-fia/s08.mp3",
-    "assets/audio/tales/molnar-fia/s09.mp3",
-    "assets/audio/tales/molnar-fia/s10.mp3"
-   ],
-   "words": [
-    "assets/audio/tales/molnar-fia/w01.mp3",
-    "assets/audio/tales/molnar-fia/w02.mp3",
-    "assets/audio/tales/molnar-fia/w03.mp3",
-    "assets/audio/tales/molnar-fia/w04.mp3",
-    "assets/audio/tales/molnar-fia/w05.mp3",
-    "assets/audio/tales/molnar-fia/w06.mp3",
-    "assets/audio/tales/molnar-fia/w07.mp3",
-    "assets/audio/tales/molnar-fia/w08.mp3"
-   ],
-   "whole": "assets/audio/tales/molnar-fia/whole.mp3",
-   "seconds": 20
-  }
- },
- {
-  "id": "beszelo-kut",
-  "hu": "A beszélő kút",
-  "en": "The speaking well",
-  "emoji": "🕳️",
-  "origin": "Hungarian folk tale",
-  "level": "A1",
-  "summary_en": "A thirsty poor man drinks from a speaking well and receives gold from it.",
-  "moral_en": "Clean water can be worth more than gold.",
-  "sentences": [
-   {
-    "hu": "Egy szegény ember megy a mezőn.",
-    "en": "A poor man walks in the field."
-   },
-   {
-    "hu": "A szegény ember nagyon szomjas.",
-    "en": "The poor man is very thirsty."
-   },
-   {
-    "hu": "Egy régi kút áll az út mellett.",
-    "en": "An old well stands next to the road."
-   },
-   {
-    "hu": "A kútban tiszta víz van.",
-    "en": "There is clean water in the well."
-   },
-   {
-    "hu": "Egy mély hang szól a kútból.",
-    "en": "A deep voice speaks from the well."
-   },
-   {
-    "hu": "A kút beszél az emberhez.",
-    "en": "The well speaks to the man."
-   },
-   {
-    "hu": "A kútban nincs arany, csak víz.",
-    "en": "There is no gold in the well, only water."
-   },
-   {
-    "hu": "A szegény ember iszik a tiszta vízből.",
-    "en": "The poor man drinks from the clean water."
-   },
-   {
-    "hu": "A jó kút aranyat ad az embernek.",
-    "en": "The good well gives gold to the man."
-   },
-   {
-    "hu": "A szegény ember most gazdag és boldog.",
-    "en": "The poor man is now rich and happy."
-   }
-  ],
-  "words": [
-   {
-    "hu": "kút",
-    "en": "well",
-    "emoji": "🕳️"
-   },
-   {
-    "hu": "víz",
-    "en": "water",
-    "emoji": "💧"
-   },
-   {
-    "hu": "szomjas",
-    "en": "thirsty",
-    "emoji": "🥵"
-   },
-   {
-    "hu": "arany",
-    "en": "gold",
-    "emoji": "🪙"
-   },
-   {
-    "hu": "szegény",
-    "en": "poor",
-    "emoji": "🩴"
-   },
-   {
-    "hu": "mély",
-    "en": "deep",
-    "emoji": "⬇️"
-   },
-   {
-    "hu": "hang",
-    "en": "voice",
-    "emoji": "🗣️"
-   },
-   {
-    "hu": "gazdag",
-    "en": "rich",
-    "emoji": "💰"
-   }
-  ],
-  "pattern": {
-   "hu": "A zsákban só van.",
-   "en": "There is salt in the sack.",
-   "body": "Places take -ban or -ben: ház becomes házban (in the house), zsák becomes zsákban (in the sack). Back vowels take -ban, front vowels take -ben."
-  },
-  "pattern_id": "P2",
-  "quiz": [
-   {
-    "q": "What is in the old well?",
-    "options": [
-     "arany",
-     "tiszta víz",
-     "bor"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "What speaks from the well?",
-    "options": [
-     "egy mély hang",
-     "egy gyerek",
-     "a király"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "What does the well give to the man?",
-    "options": [
-     "kenyeret",
-     "vizet",
-     "aranyat"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "How is the man at the end of the tale?",
-    "options": [
-     "gazdag és boldog",
-     "szomjas",
-     "szegény"
-    ],
-    "answer": 0
-   }
-  ],
-  "audio": {
-   "sentences": [
-    "assets/audio/tales/beszelo-kut/s01.mp3",
-    "assets/audio/tales/beszelo-kut/s02.mp3",
-    "assets/audio/tales/beszelo-kut/s03.mp3",
-    "assets/audio/tales/beszelo-kut/s04.mp3",
-    "assets/audio/tales/beszelo-kut/s05.mp3",
-    "assets/audio/tales/beszelo-kut/s06.mp3",
-    "assets/audio/tales/beszelo-kut/s07.mp3",
-    "assets/audio/tales/beszelo-kut/s08.mp3",
-    "assets/audio/tales/beszelo-kut/s09.mp3",
-    "assets/audio/tales/beszelo-kut/s10.mp3"
-   ],
-   "words": [
-    "assets/audio/tales/beszelo-kut/w01.mp3",
-    "assets/audio/tales/beszelo-kut/w02.mp3",
-    "assets/audio/tales/beszelo-kut/w03.mp3",
-    "assets/audio/tales/beszelo-kut/w04.mp3",
-    "assets/audio/tales/beszelo-kut/w05.mp3",
-    "assets/audio/tales/beszelo-kut/w06.mp3",
-    "assets/audio/tales/beszelo-kut/w07.mp3",
-    "assets/audio/tales/beszelo-kut/w08.mp3"
-   ],
-   "whole": "assets/audio/tales/beszelo-kut/whole.mp3",
-   "seconds": 24
   }
  },
  {
@@ -1646,60 +1318,55 @@
   "emoji": "🧠",
   "origin": "Hungarian folk tale",
   "level": "A1",
-  "summary_en": "A poor man's clever daughter solves the king's difficult questions and earns money for her family.",
-  "moral_en": "Cleverness and hard thinking can help a poor family find a better life.",
+  "summary_en": "A clever miller's daughter solves the king's hard tasks, so he marries her.",
+  "moral_en": "A clever mind opens every door.",
   "sentences": [
    {
-    "hu": "Egy szegény embernek van egy lánya.",
-    "en": "A poor man has a daughter."
+    "hu": "A molnárnak van egy lánya.",
+    "en": "The miller has a daughter."
    },
    {
-    "hu": "A lány nagyon okos.",
-    "en": "The girl is very clever."
+    "hu": "A molnár lánya nagyon okos.",
+    "en": "The miller's daughter is very clever."
    },
    {
-    "hu": "A királynak van egy nehéz feladata.",
-    "en": "The king has a difficult task."
+    "hu": "A király hall az okos lányról.",
+    "en": "The king hears about the clever girl."
    },
    {
-    "hu": "A király egy kérdést ad az embernek.",
-    "en": "The king gives the man a question."
+    "hu": "A királynak van egy nagy palotája.",
+    "en": "The king has a big palace."
    },
    {
-    "hu": "Az ember nem tudja a választ.",
-    "en": "The man does not know the answer."
+    "hu": "A lány a nagy palota elé megy.",
+    "en": "The girl goes to the big palace."
    },
    {
-    "hu": "A lány otthon megoldja a kérdést.",
-    "en": "At home the girl solves the question."
+    "hu": "A király nehéz feladatot ad.",
+    "en": "The king gives a hard task."
    },
    {
-    "hu": "A lány elküldi a választ a királynak.",
-    "en": "The girl sends the answer to the king."
+    "hu": "A lány okos választ ad.",
+    "en": "The girl gives a clever answer."
    },
    {
-    "hu": "A király új kérdést ad a lánynak.",
-    "en": "The king gives the girl a new question."
+    "hu": "A király új feladatot ad.",
+    "en": "The king gives a new task."
    },
    {
-    "hu": "A lány minden kérdést jól megold.",
-    "en": "The girl solves every question well."
+    "hu": "A lány megint okos választ ad.",
+    "en": "The girl again gives a clever answer."
    },
    {
-    "hu": "A király pénzt ad a szegény családnak.",
-    "en": "The king gives money to the poor family."
+    "hu": "A király feleségül veszi az okos lányt.",
+    "en": "The king takes the clever girl as his wife."
    }
   ],
   "words": [
    {
-    "hu": "szegény",
-    "en": "poor",
-    "emoji": "🥺"
-   },
-   {
-    "hu": "okos",
-    "en": "clever",
-    "emoji": "🧠"
+    "hu": "molnár",
+    "en": "miller",
+    "emoji": "👨‍🌾"
    },
    {
     "hu": "lány",
@@ -1707,29 +1374,34 @@
     "emoji": "👧"
    },
    {
+    "hu": "okos",
+    "en": "clever",
+    "emoji": "🧠"
+   },
+   {
     "hu": "király",
     "en": "king",
     "emoji": "👑"
    },
    {
+    "hu": "palota",
+    "en": "palace",
+    "emoji": "🏰"
+   },
+   {
+    "hu": "feladat",
+    "en": "task",
+    "emoji": "📝"
+   },
+   {
+    "hu": "válasz",
+    "en": "answer",
+    "emoji": "💬"
+   },
+   {
     "hu": "nehéz",
-    "en": "difficult",
-    "emoji": "😓"
-   },
-   {
-    "hu": "otthon",
-    "en": "at home",
-    "emoji": "🏠"
-   },
-   {
-    "hu": "új",
-    "en": "new",
-    "emoji": "✨"
-   },
-   {
-    "hu": "jól",
-    "en": "well",
-    "emoji": "👍"
+    "en": "hard",
+    "emoji": "💪"
    }
   ],
   "pattern": {
@@ -1742,38 +1414,38 @@
    {
     "q": "Who has a daughter?",
     "options": [
+     "a molnár",
      "a király",
-     "a szegény ember",
      "a lány"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "What is the girl like?",
-    "options": [
-     "szegény",
-     "okos",
-     "új"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "Where does the girl solve the question?",
-    "options": [
-     "otthon",
-     "a piacon",
-     "a királynál"
     ],
     "answer": 0
    },
    {
-    "q": "What does the king give to the poor family?",
+    "q": "Where does the girl go?",
     "options": [
-     "egy lovat",
-     "pénzt",
-     "egy kérdést"
+     "a piacra",
+     "a nagy palota elé",
+     "az erdőbe"
     ],
     "answer": 1
+   },
+   {
+    "q": "What does the king give the girl?",
+    "options": [
+     "egy lovat",
+     "egy választ",
+     "egy feladatot"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What does the girl give the king?",
+    "options": [
+     "okos választ",
+     "nehéz feladatot",
+     "nagy palotát"
+    ],
+    "answer": 0
    }
   ],
   "audio": {
@@ -1800,7 +1472,7 @@
     "assets/audio/tales/okos-lany/w08.mp3"
    ],
    "whole": "assets/audio/tales/okos-lany/whole.mp3",
-   "seconds": 24
+   "seconds": 22
   }
  },
  {
@@ -1965,334 +1637,6 @@
    ],
    "whole": "assets/audio/tales/hetfeju-sarkany/whole.mp3",
    "seconds": 22
-  }
- },
- {
-  "id": "tengerszem",
-  "hu": "A tengerszem",
-  "en": "The mountain lake",
-  "emoji": "🏞️",
-  "origin": "Hungarian folk tale",
-  "level": "A1",
-  "summary_en": "A shepherd lives by a deep blue mountain lake that holds a golden fish and is the mountain's eye.",
-  "moral_en": "Nature hides treasures that we must guard with care.",
-  "sentences": [
-   {
-    "hu": "Egy pásztor él a hegyen.",
-    "en": "A shepherd lives on the mountain."
-   },
-   {
-    "hu": "A hegyen egy tengerszem van.",
-    "en": "There is a mountain lake on the mountain."
-   },
-   {
-    "hu": "A víz tiszta és kék.",
-    "en": "The water is clean and blue."
-   },
-   {
-    "hu": "A tengerszem nagyon mély.",
-    "en": "The mountain lake is very deep."
-   },
-   {
-    "hu": "A vízben egy arany hal van.",
-    "en": "There is a golden fish in the water."
-   },
-   {
-    "hu": "A pásztor nézi a halat.",
-    "en": "The shepherd looks at the fish."
-   },
-   {
-    "hu": "A hal egy titkot mond.",
-    "en": "The fish tells a secret."
-   },
-   {
-    "hu": "A pásztor őrzi a tavat.",
-    "en": "The shepherd guards the lake."
-   },
-   {
-    "hu": "A tengerszem a hegy szeme.",
-    "en": "The mountain lake is the mountain's eye."
-   },
-   {
-    "hu": "Az emberek szeretik a tavat.",
-    "en": "People love the lake."
-   }
-  ],
-  "words": [
-   {
-    "hu": "tengerszem",
-    "en": "mountain lake",
-    "emoji": "🏞️"
-   },
-   {
-    "hu": "hegy",
-    "en": "mountain",
-    "emoji": "⛰️"
-   },
-   {
-    "hu": "pásztor",
-    "en": "shepherd",
-    "emoji": "🧑‍🌾"
-   },
-   {
-    "hu": "tiszta",
-    "en": "clean",
-    "emoji": "💧"
-   },
-   {
-    "hu": "kék",
-    "en": "blue",
-    "emoji": "🔵"
-   },
-   {
-    "hu": "mély",
-    "en": "deep",
-    "emoji": "🕳️"
-   },
-   {
-    "hu": "arany",
-    "en": "golden",
-    "emoji": "✨"
-   },
-   {
-    "hu": "hal",
-    "en": "fish",
-    "emoji": "🐟"
-   }
-  ],
-  "pattern": {
-   "hu": "Az asztalon alma van.",
-   "en": "There is an apple on the table.",
-   "body": "Surfaces take -on, -en or -ön: asztal becomes asztalon (on the table), szék becomes széken (on the chair)."
-  },
-  "pattern_id": "P5",
-  "quiz": [
-   {
-    "q": "Where does the shepherd live?",
-    "options": [
-     "A városban él.",
-     "A hegyen él.",
-     "A tengerparton él."
-    ],
-    "answer": 1
-   },
-   {
-    "q": "What is in the water?",
-    "options": [
-     "Egy kő van a vízben.",
-     "Egy madár van a vízben.",
-     "Egy arany hal van a vízben."
-    ],
-    "answer": 2
-   },
-   {
-    "q": "What is the mountain lake?",
-    "options": [
-     "A hegy szeme.",
-     "A hegy háza.",
-     "A hegy kapuja."
-    ],
-    "answer": 0
-   },
-   {
-    "q": "What does the fish do?",
-    "options": [
-     "Alszik.",
-     "Egy titkot mond.",
-     "Énekel."
-    ],
-    "answer": 1
-   }
-  ],
-  "audio": {
-   "sentences": [
-    "assets/audio/tales/tengerszem/s01.mp3",
-    "assets/audio/tales/tengerszem/s02.mp3",
-    "assets/audio/tales/tengerszem/s03.mp3",
-    "assets/audio/tales/tengerszem/s04.mp3",
-    "assets/audio/tales/tengerszem/s05.mp3",
-    "assets/audio/tales/tengerszem/s06.mp3",
-    "assets/audio/tales/tengerszem/s07.mp3",
-    "assets/audio/tales/tengerszem/s08.mp3",
-    "assets/audio/tales/tengerszem/s09.mp3",
-    "assets/audio/tales/tengerszem/s10.mp3"
-   ],
-   "words": [
-    "assets/audio/tales/tengerszem/w01.mp3",
-    "assets/audio/tales/tengerszem/w02.mp3",
-    "assets/audio/tales/tengerszem/w03.mp3",
-    "assets/audio/tales/tengerszem/w04.mp3",
-    "assets/audio/tales/tengerszem/w05.mp3",
-    "assets/audio/tales/tengerszem/w06.mp3",
-    "assets/audio/tales/tengerszem/w07.mp3",
-    "assets/audio/tales/tengerszem/w08.mp3"
-   ],
-   "whole": "assets/audio/tales/tengerszem/whole.mp3",
-   "seconds": 20
-  }
- },
- {
-  "id": "csodalatos-malom",
-  "hu": "A csodálatos malom",
-  "en": "The wonderful mill",
-  "emoji": "⚙️",
-  "origin": "Hungarian folk tale",
-  "level": "A1",
-  "summary_en": "A poor man's magic gold mill is stolen by his greedy brother, whose ship sinks, leaving the sea salty.",
-  "moral_en": "Greed destroys those who take what is not theirs.",
-  "sentences": [
-   {
-    "hu": "Egy szegény ember a hegyen lakik.",
-    "en": "A poor man lives on the mountain."
-   },
-   {
-    "hu": "Van neki egy öreg malma.",
-    "en": "He has an old mill."
-   },
-   {
-    "hu": "A malomban sok arany van.",
-    "en": "There is much gold in the mill."
-   },
-   {
-    "hu": "A gazdag testvér meglátja a malmot.",
-    "en": "The rich brother sees the mill."
-   },
-   {
-    "hu": "A testvér ellopja a malmot.",
-    "en": "The brother steals the mill."
-   },
-   {
-    "hu": "Van neki egy nagy hajója.",
-    "en": "He has a big ship."
-   },
-   {
-    "hu": "A malom a hajón sok sót ad.",
-    "en": "The mill gives much salt on the ship."
-   },
-   {
-    "hu": "A malom nem áll le.",
-    "en": "The mill does not stop."
-   },
-   {
-    "hu": "A tenger elnyeli a hajót és a malmot.",
-    "en": "The sea swallows the ship and the mill."
-   },
-   {
-    "hu": "A tenger ma is sós.",
-    "en": "The sea is salty even today."
-   }
-  ],
-  "words": [
-   {
-    "hu": "malom",
-    "en": "mill",
-    "emoji": "⚙️"
-   },
-   {
-    "hu": "szegény",
-    "en": "poor",
-    "emoji": "🥺"
-   },
-   {
-    "hu": "öreg",
-    "en": "old",
-    "emoji": "👴"
-   },
-   {
-    "hu": "arany",
-    "en": "gold",
-    "emoji": "🪙"
-   },
-   {
-    "hu": "gazdag",
-    "en": "rich",
-    "emoji": "💰"
-   },
-   {
-    "hu": "nagy",
-    "en": "big",
-    "emoji": "🐘"
-   },
-   {
-    "hu": "tenger",
-    "en": "sea",
-    "emoji": "🌊"
-   },
-   {
-    "hu": "sós",
-    "en": "salty",
-    "emoji": "🧂"
-   }
-  ],
-  "pattern": {
-   "hu": "Van neki egy lova.",
-   "en": "He has a horse.",
-   "body": "Possession uses van with a possessor in -nak or -nek (a rókának, to the fox) or the word neki (to him), and the owned noun takes a possessive ending: ház becomes háza, zsák becomes zsákja."
-  },
-  "pattern_id": "P1",
-  "quiz": [
-   {
-    "q": "What is in the poor man's mill?",
-    "options": [
-     "arany",
-     "só",
-     "kő"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "Who steals the mill?",
-    "options": [
-     "A király",
-     "A gazdag testvér",
-     "A szegény ember"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "Where does the ship go at the end?",
-    "options": [
-     "A hegyre",
-     "A tengerbe",
-     "Az erdőbe"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "How is the sea today?",
-    "options": [
-     "édes",
-     "tiszta",
-     "sós"
-    ],
-    "answer": 2
-   }
-  ],
-  "audio": {
-   "sentences": [
-    "assets/audio/tales/csodalatos-malom/s01.mp3",
-    "assets/audio/tales/csodalatos-malom/s02.mp3",
-    "assets/audio/tales/csodalatos-malom/s03.mp3",
-    "assets/audio/tales/csodalatos-malom/s04.mp3",
-    "assets/audio/tales/csodalatos-malom/s05.mp3",
-    "assets/audio/tales/csodalatos-malom/s06.mp3",
-    "assets/audio/tales/csodalatos-malom/s07.mp3",
-    "assets/audio/tales/csodalatos-malom/s08.mp3",
-    "assets/audio/tales/csodalatos-malom/s09.mp3",
-    "assets/audio/tales/csodalatos-malom/s10.mp3"
-   ],
-   "words": [
-    "assets/audio/tales/csodalatos-malom/w01.mp3",
-    "assets/audio/tales/csodalatos-malom/w02.mp3",
-    "assets/audio/tales/csodalatos-malom/w03.mp3",
-    "assets/audio/tales/csodalatos-malom/w04.mp3",
-    "assets/audio/tales/csodalatos-malom/w05.mp3",
-    "assets/audio/tales/csodalatos-malom/w06.mp3",
-    "assets/audio/tales/csodalatos-malom/w07.mp3",
-    "assets/audio/tales/csodalatos-malom/w08.mp3"
-   ],
-   "whole": "assets/audio/tales/csodalatos-malom/whole.mp3",
-   "seconds": 21
   }
  },
  {
@@ -2952,170 +2296,6 @@
   }
  },
  {
-  "id": "harom-testver-alma",
-  "hu": "A három testvér és az aranyalma",
-  "en": "The three brothers and the golden apple",
-  "emoji": "🍎",
-  "origin": "Hungarian folk tale",
-  "level": "A1",
-  "summary_en": "A bird steals the king's golden apple, and the oldest sibling rides his fast horse to bring it back.",
-  "moral_en": "Quick action and courage bring back what is lost.",
-  "sentences": [
-   {
-    "hu": "Három testvér él egy faluban.",
-    "en": "Three siblings live in a village."
-   },
-   {
-    "hu": "Van a királynak egy szép kertje.",
-    "en": "The king has a beautiful garden."
-   },
-   {
-    "hu": "A kertben van egy fényes aranyalma.",
-    "en": "In the garden there is a shiny golden apple."
-   },
-   {
-    "hu": "Éjszaka egy madár repül a kert fölé.",
-    "en": "At night a bird flies over the garden."
-   },
-   {
-    "hu": "A madár elviszi az aranyalmát.",
-    "en": "The bird takes the golden apple."
-   },
-   {
-    "hu": "A király nagyon szomorú.",
-    "en": "The king is very sad."
-   },
-   {
-    "hu": "Van a legidősebb testvérnek egy lova.",
-    "en": "The oldest sibling has a horse."
-   },
-   {
-    "hu": "A ló nagyon gyors.",
-    "en": "The horse is very fast."
-   },
-   {
-    "hu": "A testvér a lóval megy az erdő felé.",
-    "en": "The sibling goes on the horse toward the forest."
-   },
-   {
-    "hu": "A testvér visszahozza az aranyalmát.",
-    "en": "The sibling brings back the golden apple."
-   }
-  ],
-  "words": [
-   {
-    "hu": "testvér",
-    "en": "sibling",
-    "emoji": "👬"
-   },
-   {
-    "hu": "kert",
-    "en": "garden",
-    "emoji": "🌳"
-   },
-   {
-    "hu": "aranyalma",
-    "en": "golden apple",
-    "emoji": "🍎"
-   },
-   {
-    "hu": "fényes",
-    "en": "shiny",
-    "emoji": "✨"
-   },
-   {
-    "hu": "éjszaka",
-    "en": "night",
-    "emoji": "🌙"
-   },
-   {
-    "hu": "madár",
-    "en": "bird",
-    "emoji": "🐦"
-   },
-   {
-    "hu": "ló",
-    "en": "horse",
-    "emoji": "🐴"
-   },
-   {
-    "hu": "erdő",
-    "en": "forest",
-    "emoji": "🌲"
-   }
-  ],
-  "pattern": {
-   "hu": "Van neki egy lova.",
-   "en": "He has a horse.",
-   "body": "Possession uses van with a possessor in -nak or -nek (a rókának, to the fox) or the word neki (to him), and the owned noun takes a possessive ending: ház becomes háza, zsák becomes zsákja."
-  },
-  "pattern_id": "P1",
-  "quiz": [
-   {
-    "q": "What is in the king's garden?",
-    "options": [
-     "Egy fényes aranyalma.",
-     "Egy nagy ló.",
-     "Egy szép ház."
-    ],
-    "answer": 0
-   },
-   {
-    "q": "Who takes the golden apple?",
-    "options": [
-     "A király.",
-     "Egy madár.",
-     "A testvér."
-    ],
-    "answer": 1
-   },
-   {
-    "q": "When does the bird fly over the garden?",
-    "options": [
-     "Reggel.",
-     "Éjszaka.",
-     "Délben."
-    ],
-    "answer": 1
-   },
-   {
-    "q": "Where does the sibling go with the horse?",
-    "options": [
-     "Az erdő felé.",
-     "A faluba.",
-     "A kertbe."
-    ],
-    "answer": 0
-   }
-  ],
-  "audio": {
-   "sentences": [
-    "assets/audio/tales/harom-testver-alma/s01.mp3",
-    "assets/audio/tales/harom-testver-alma/s02.mp3",
-    "assets/audio/tales/harom-testver-alma/s03.mp3",
-    "assets/audio/tales/harom-testver-alma/s04.mp3",
-    "assets/audio/tales/harom-testver-alma/s05.mp3",
-    "assets/audio/tales/harom-testver-alma/s06.mp3",
-    "assets/audio/tales/harom-testver-alma/s07.mp3",
-    "assets/audio/tales/harom-testver-alma/s08.mp3",
-    "assets/audio/tales/harom-testver-alma/s09.mp3",
-    "assets/audio/tales/harom-testver-alma/s10.mp3"
-   ],
-   "words": [
-    "assets/audio/tales/harom-testver-alma/w01.mp3",
-    "assets/audio/tales/harom-testver-alma/w02.mp3",
-    "assets/audio/tales/harom-testver-alma/w03.mp3",
-    "assets/audio/tales/harom-testver-alma/w04.mp3",
-    "assets/audio/tales/harom-testver-alma/w05.mp3",
-    "assets/audio/tales/harom-testver-alma/w06.mp3",
-    "assets/audio/tales/harom-testver-alma/w07.mp3",
-    "assets/audio/tales/harom-testver-alma/w08.mp3"
-   ],
-   "whole": "assets/audio/tales/harom-testver-alma/whole.mp3",
-   "seconds": 22
-  }
- },
- {
   "id": "kiraly-kertje",
   "hu": "A király kertje",
   "en": "The king's garden",
@@ -3441,334 +2621,6 @@
    ],
    "whole": "assets/audio/tales/beka-kiraly/whole.mp3",
    "seconds": 23
-  }
- },
- {
-  "id": "kincses-lada",
-  "hu": "A kincses láda",
-  "en": "The treasure chest",
-  "emoji": "💰",
-  "origin": "Hungarian folk tale",
-  "level": "A1",
-  "summary_en": "A poor old man finds a heavy chest full of gold in the forest and becomes rich.",
-  "moral_en": "One lucky find can change a poor man's whole life.",
-  "sentences": [
-   {
-    "hu": "Egy öreg ember az erdőben él.",
-    "en": "An old man lives in the forest."
-   },
-   {
-    "hu": "Az ember nagyon szegény.",
-    "en": "The man is very poor."
-   },
-   {
-    "hu": "Egy nap egy nagy ládát talál.",
-    "en": "One day he finds a big chest."
-   },
-   {
-    "hu": "A láda nagyon nehéz.",
-    "en": "The chest is very heavy."
-   },
-   {
-    "hu": "A ládában sok arany van.",
-    "en": "There is a lot of gold in the chest."
-   },
-   {
-    "hu": "Az arany alatt egy kulcs van.",
-    "en": "There is a key under the gold."
-   },
-   {
-    "hu": "Az ember hazaviszi a ládát.",
-    "en": "The man carries the chest home."
-   },
-   {
-    "hu": "A felesége nagyon boldog.",
-    "en": "His wife is very happy."
-   },
-   {
-    "hu": "Most már nem szegények.",
-    "en": "Now they are not poor anymore."
-   },
-   {
-    "hu": "Az aranyból nagy házat vesznek.",
-    "en": "They buy a big house with the gold."
-   }
-  ],
-  "words": [
-   {
-    "hu": "öreg",
-    "en": "old",
-    "emoji": "👴"
-   },
-   {
-    "hu": "erdő",
-    "en": "forest",
-    "emoji": "🌲"
-   },
-   {
-    "hu": "szegény",
-    "en": "poor",
-    "emoji": "😞"
-   },
-   {
-    "hu": "láda",
-    "en": "chest",
-    "emoji": "📦"
-   },
-   {
-    "hu": "nehéz",
-    "en": "heavy",
-    "emoji": "🏋️"
-   },
-   {
-    "hu": "arany",
-    "en": "gold",
-    "emoji": "🪙"
-   },
-   {
-    "hu": "kulcs",
-    "en": "key",
-    "emoji": "🔑"
-   },
-   {
-    "hu": "boldog",
-    "en": "happy",
-    "emoji": "😊"
-   }
-  ],
-  "pattern": {
-   "hu": "A zsákban só van.",
-   "en": "There is salt in the sack.",
-   "body": "Places take -ban or -ben: ház becomes házban (in the house), zsák becomes zsákban (in the sack). Back vowels take -ban, front vowels take -ben."
-  },
-  "pattern_id": "P2",
-  "quiz": [
-   {
-    "q": "Where does the old man live?",
-    "options": [
-     "a városban",
-     "az erdőben",
-     "a tengeren"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "What is in the chest?",
-    "options": [
-     "sok arany",
-     "só",
-     "kenyér"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "What is under the gold?",
-    "options": [
-     "egy cipő",
-     "egy könyv",
-     "egy kulcs"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "How does the wife feel?",
-    "options": [
-     "szomorú",
-     "boldog",
-     "beteg"
-    ],
-    "answer": 1
-   }
-  ],
-  "audio": {
-   "sentences": [
-    "assets/audio/tales/kincses-lada/s01.mp3",
-    "assets/audio/tales/kincses-lada/s02.mp3",
-    "assets/audio/tales/kincses-lada/s03.mp3",
-    "assets/audio/tales/kincses-lada/s04.mp3",
-    "assets/audio/tales/kincses-lada/s05.mp3",
-    "assets/audio/tales/kincses-lada/s06.mp3",
-    "assets/audio/tales/kincses-lada/s07.mp3",
-    "assets/audio/tales/kincses-lada/s08.mp3",
-    "assets/audio/tales/kincses-lada/s09.mp3",
-    "assets/audio/tales/kincses-lada/s10.mp3"
-   ],
-   "words": [
-    "assets/audio/tales/kincses-lada/w01.mp3",
-    "assets/audio/tales/kincses-lada/w02.mp3",
-    "assets/audio/tales/kincses-lada/w03.mp3",
-    "assets/audio/tales/kincses-lada/w04.mp3",
-    "assets/audio/tales/kincses-lada/w05.mp3",
-    "assets/audio/tales/kincses-lada/w06.mp3",
-    "assets/audio/tales/kincses-lada/w07.mp3",
-    "assets/audio/tales/kincses-lada/w08.mp3"
-   ],
-   "whole": "assets/audio/tales/kincses-lada/whole.mp3",
-   "seconds": 20
-  }
- },
- {
-  "id": "buvos-vadasz",
-  "hu": "A bűvös vadász",
-  "en": "The magic hunter",
-  "emoji": "🏹",
-  "origin": "Hungarian folk tale",
-  "level": "A1",
-  "summary_en": "A poor hunter with a magic bow shoots a deer in the forest and gets gold for it.",
-  "moral_en": "A small magic gift can change a poor man's whole life.",
-  "sentences": [
-   {
-    "hu": "Egy szegény vadász a faluban él.",
-    "en": "A poor hunter lives in the village."
-   },
-   {
-    "hu": "Van neki egy bűvös íj.",
-    "en": "He has a magic bow."
-   },
-   {
-    "hu": "Van neki egy ló is.",
-    "en": "He also has a horse."
-   },
-   {
-    "hu": "A vadász az erdőbe megy.",
-    "en": "The hunter goes into the forest."
-   },
-   {
-    "hu": "Ott lát egy nagy szarvast.",
-    "en": "There he sees a big deer."
-   },
-   {
-    "hu": "A vadász a bűvös íjjal lő.",
-    "en": "The hunter shoots with the magic bow."
-   },
-   {
-    "hu": "A nyíl a szarvasba repül.",
-    "en": "The arrow flies into the deer."
-   },
-   {
-    "hu": "A szarvas a földre esik.",
-    "en": "The deer falls to the ground."
-   },
-   {
-    "hu": "A vadász aranyat kap a szarvasért.",
-    "en": "The hunter gets gold for the deer."
-   },
-   {
-    "hu": "Most a vadász boldog és gazdag.",
-    "en": "Now the hunter is happy and rich."
-   }
-  ],
-  "words": [
-   {
-    "hu": "bűvös",
-    "en": "magic",
-    "emoji": "✨"
-   },
-   {
-    "hu": "vadász",
-    "en": "hunter",
-    "emoji": "🏹"
-   },
-   {
-    "hu": "íj",
-    "en": "bow",
-    "emoji": "🎯"
-   },
-   {
-    "hu": "nyíl",
-    "en": "arrow",
-    "emoji": "🪶"
-   },
-   {
-    "hu": "erdő",
-    "en": "forest",
-    "emoji": "🌲"
-   },
-   {
-    "hu": "szarvas",
-    "en": "deer",
-    "emoji": "🦌"
-   },
-   {
-    "hu": "arany",
-    "en": "gold",
-    "emoji": "🪙"
-   },
-   {
-    "hu": "szegény",
-    "en": "poor",
-    "emoji": "🥺"
-   }
-  ],
-  "pattern": {
-   "hu": "Van neki egy lova.",
-   "en": "He has a horse.",
-   "body": "Possession uses van with a possessor in -nak or -nek (a rókának, to the fox) or the word neki (to him), and the owned noun takes a possessive ending: ház becomes háza, zsák becomes zsákja."
-  },
-  "pattern_id": "P1",
-  "quiz": [
-   {
-    "q": "What does the hunter have?",
-    "options": [
-     "bűvös íj",
-     "arany",
-     "szarvas"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "Where does the hunter go?",
-    "options": [
-     "az erdőbe",
-     "a faluba",
-     "a piacra"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "What animal does the hunter see in the forest?",
-    "options": [
-     "ló",
-     "szarvas",
-     "malac"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "What does the hunter get for the deer?",
-    "options": [
-     "ezüstöt",
-     "aranyat",
-     "kenyeret"
-    ],
-    "answer": 1
-   }
-  ],
-  "audio": {
-   "sentences": [
-    "assets/audio/tales/buvos-vadasz/s01.mp3",
-    "assets/audio/tales/buvos-vadasz/s02.mp3",
-    "assets/audio/tales/buvos-vadasz/s03.mp3",
-    "assets/audio/tales/buvos-vadasz/s04.mp3",
-    "assets/audio/tales/buvos-vadasz/s05.mp3",
-    "assets/audio/tales/buvos-vadasz/s06.mp3",
-    "assets/audio/tales/buvos-vadasz/s07.mp3",
-    "assets/audio/tales/buvos-vadasz/s08.mp3",
-    "assets/audio/tales/buvos-vadasz/s09.mp3",
-    "assets/audio/tales/buvos-vadasz/s10.mp3"
-   ],
-   "words": [
-    "assets/audio/tales/buvos-vadasz/w01.mp3",
-    "assets/audio/tales/buvos-vadasz/w02.mp3",
-    "assets/audio/tales/buvos-vadasz/w03.mp3",
-    "assets/audio/tales/buvos-vadasz/w04.mp3",
-    "assets/audio/tales/buvos-vadasz/w05.mp3",
-    "assets/audio/tales/buvos-vadasz/w06.mp3",
-    "assets/audio/tales/buvos-vadasz/w07.mp3",
-    "assets/audio/tales/buvos-vadasz/w08.mp3"
-   ],
-   "whole": "assets/audio/tales/buvos-vadasz/whole.mp3",
-   "seconds": 21
   }
  },
  {
@@ -7048,170 +5900,6 @@
   }
  },
  {
-  "id": "ordog-molnar",
-  "hu": "Az ördög és a molnár",
-  "en": "The devil and the miller",
-  "emoji": "😈",
-  "origin": "Hungarian folk tale",
-  "level": "A1",
-  "summary_en": "A poor miller refuses to give his mill to the devil, and the angry devil runs away.",
-  "moral_en": "A clever no is worth more than the devil's gold.",
-  "sentences": [
-   {
-    "hu": "Egy szegény molnár él egy faluban.",
-    "en": "A poor miller lives in a village."
-   },
-   {
-    "hu": "Van neki egy régi malma.",
-    "en": "He has an old mill."
-   },
-   {
-    "hu": "A malom a folyó mellett áll.",
-    "en": "The mill stands by the river."
-   },
-   {
-    "hu": "Egy nap az ördög jön a malomba.",
-    "en": "One day the devil comes into the mill."
-   },
-   {
-    "hu": "Az ördögnek van egy zsákja.",
-    "en": "The devil has a sack."
-   },
-   {
-    "hu": "A zsákban arany van.",
-    "en": "There is gold in the sack."
-   },
-   {
-    "hu": "Az ördög akarja a malmot.",
-    "en": "The devil wants the mill."
-   },
-   {
-    "hu": "Az okos molnár nemet mond.",
-    "en": "The clever miller says no."
-   },
-   {
-    "hu": "Az ördög dühösen elszalad.",
-    "en": "The devil runs away angrily."
-   },
-   {
-    "hu": "A molnár boldog marad a malomban.",
-    "en": "The miller stays happy in the mill."
-   }
-  ],
-  "words": [
-   {
-    "hu": "ördög",
-    "en": "devil",
-    "emoji": "😈"
-   },
-   {
-    "hu": "molnár",
-    "en": "miller",
-    "emoji": "👨‍🌾"
-   },
-   {
-    "hu": "malom",
-    "en": "mill",
-    "emoji": "🏚️"
-   },
-   {
-    "hu": "folyó",
-    "en": "river",
-    "emoji": "🏞️"
-   },
-   {
-    "hu": "zsák",
-    "en": "sack",
-    "emoji": "🛍️"
-   },
-   {
-    "hu": "arany",
-    "en": "gold",
-    "emoji": "🪙"
-   },
-   {
-    "hu": "szegény",
-    "en": "poor",
-    "emoji": "😔"
-   },
-   {
-    "hu": "okos",
-    "en": "clever",
-    "emoji": "🧠"
-   }
-  ],
-  "pattern": {
-   "hu": "Van neki egy lova.",
-   "en": "He has a horse.",
-   "body": "Possession uses van with a possessor in -nak or -nek (a rókának, to the fox) or the word neki (to him), and the owned noun takes a possessive ending: ház becomes háza, zsák becomes zsákja."
-  },
-  "pattern_id": "P1",
-  "quiz": [
-   {
-    "q": "Who comes to the mill one day?",
-    "options": [
-     "az ördög",
-     "a molnár",
-     "a király"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "What is in the sack?",
-    "options": [
-     "víz",
-     "arany",
-     "liszt"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "What does the devil want?",
-    "options": [
-     "a zsákot",
-     "a folyót",
-     "a malmot"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "How does the devil run away?",
-    "options": [
-     "dühösen",
-     "boldogan",
-     "büszkén"
-    ],
-    "answer": 0
-   }
-  ],
-  "audio": {
-   "sentences": [
-    "assets/audio/tales/ordog-molnar/s01.mp3",
-    "assets/audio/tales/ordog-molnar/s02.mp3",
-    "assets/audio/tales/ordog-molnar/s03.mp3",
-    "assets/audio/tales/ordog-molnar/s04.mp3",
-    "assets/audio/tales/ordog-molnar/s05.mp3",
-    "assets/audio/tales/ordog-molnar/s06.mp3",
-    "assets/audio/tales/ordog-molnar/s07.mp3",
-    "assets/audio/tales/ordog-molnar/s08.mp3",
-    "assets/audio/tales/ordog-molnar/s09.mp3",
-    "assets/audio/tales/ordog-molnar/s10.mp3"
-   ],
-   "words": [
-    "assets/audio/tales/ordog-molnar/w01.mp3",
-    "assets/audio/tales/ordog-molnar/w02.mp3",
-    "assets/audio/tales/ordog-molnar/w03.mp3",
-    "assets/audio/tales/ordog-molnar/w04.mp3",
-    "assets/audio/tales/ordog-molnar/w05.mp3",
-    "assets/audio/tales/ordog-molnar/w06.mp3",
-    "assets/audio/tales/ordog-molnar/w07.mp3",
-    "assets/audio/tales/ordog-molnar/w08.mp3"
-   ],
-   "whole": "assets/audio/tales/ordog-molnar/whole.mp3",
-   "seconds": 20
-  }
- },
- {
   "id": "oroszlan-eger",
   "hu": "Az oroszlán és az egér",
   "en": "The lion and the mouse",
@@ -7373,170 +6061,6 @@
    ],
    "whole": "assets/audio/tales/oroszlan-eger/whole.mp3",
    "seconds": 21
-  }
- },
- {
-  "id": "huseges-madar",
-  "hu": "A hűséges madár",
-  "en": "The faithful bird",
-  "emoji": "🦜",
-  "origin": "Hungarian folk tale",
-  "level": "A1",
-  "summary_en": "A faithful bird saves the king by throwing away a poisoned apple from a snake and receives gold.",
-  "moral_en": "Faithful friends protect us from hidden danger.",
-  "sentences": [
-   {
-    "hu": "A királynak van egy madara.",
-    "en": "The king has a bird."
-   },
-   {
-    "hu": "A madár nagyon hűséges.",
-    "en": "The bird is very faithful."
-   },
-   {
-    "hu": "A királynak van egy szép kertje.",
-    "en": "The king has a beautiful garden."
-   },
-   {
-    "hu": "A kertben egy kígyó alszik.",
-    "en": "A snake sleeps in the garden."
-   },
-   {
-    "hu": "A kígyó hoz egy almát.",
-    "en": "The snake brings an apple."
-   },
-   {
-    "hu": "Az almán méreg van.",
-    "en": "There is poison on the apple."
-   },
-   {
-    "hu": "A hűséges madár látja a kígyót.",
-    "en": "The faithful bird sees the snake."
-   },
-   {
-    "hu": "A madár eldobja az almát.",
-    "en": "The bird throws the apple away."
-   },
-   {
-    "hu": "A király jutalma arany.",
-    "en": "The king's reward is gold."
-   },
-   {
-    "hu": "A madár nagyon boldog.",
-    "en": "The bird is very happy."
-   }
-  ],
-  "words": [
-   {
-    "hu": "madár",
-    "en": "bird",
-    "emoji": "🦜"
-   },
-   {
-    "hu": "hűséges",
-    "en": "faithful",
-    "emoji": "🤝"
-   },
-   {
-    "hu": "király",
-    "en": "king",
-    "emoji": "👑"
-   },
-   {
-    "hu": "kert",
-    "en": "garden",
-    "emoji": "🌳"
-   },
-   {
-    "hu": "kígyó",
-    "en": "snake",
-    "emoji": "🐍"
-   },
-   {
-    "hu": "méreg",
-    "en": "poison",
-    "emoji": "☠️"
-   },
-   {
-    "hu": "arany",
-    "en": "gold",
-    "emoji": "🪙"
-   },
-   {
-    "hu": "boldog",
-    "en": "happy",
-    "emoji": "😊"
-   }
-  ],
-  "pattern": {
-   "hu": "Van neki egy lova.",
-   "en": "He has a horse.",
-   "body": "Possession uses van with a possessor in -nak or -nek (a rókának, to the fox) or the word neki (to him), and the owned noun takes a possessive ending: ház becomes háza, zsák becomes zsákja."
-  },
-  "pattern_id": "P1",
-  "quiz": [
-   {
-    "q": "Who has a bird?",
-    "options": [
-     "a király",
-     "a kígyó",
-     "a kert"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "What is on the apple?",
-    "options": [
-     "víz",
-     "méreg",
-     "arany"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "Where does the snake sleep?",
-    "options": [
-     "a kertben",
-     "a házban",
-     "az asztalon"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "What is the bird's reward?",
-    "options": [
-     "alma",
-     "arany",
-     "kígyó"
-    ],
-    "answer": 1
-   }
-  ],
-  "audio": {
-   "sentences": [
-    "assets/audio/tales/huseges-madar/s01.mp3",
-    "assets/audio/tales/huseges-madar/s02.mp3",
-    "assets/audio/tales/huseges-madar/s03.mp3",
-    "assets/audio/tales/huseges-madar/s04.mp3",
-    "assets/audio/tales/huseges-madar/s05.mp3",
-    "assets/audio/tales/huseges-madar/s06.mp3",
-    "assets/audio/tales/huseges-madar/s07.mp3",
-    "assets/audio/tales/huseges-madar/s08.mp3",
-    "assets/audio/tales/huseges-madar/s09.mp3",
-    "assets/audio/tales/huseges-madar/s10.mp3"
-   ],
-   "words": [
-    "assets/audio/tales/huseges-madar/w01.mp3",
-    "assets/audio/tales/huseges-madar/w02.mp3",
-    "assets/audio/tales/huseges-madar/w03.mp3",
-    "assets/audio/tales/huseges-madar/w04.mp3",
-    "assets/audio/tales/huseges-madar/w05.mp3",
-    "assets/audio/tales/huseges-madar/w06.mp3",
-    "assets/audio/tales/huseges-madar/w07.mp3",
-    "assets/audio/tales/huseges-madar/w08.mp3"
-   ],
-   "whole": "assets/audio/tales/huseges-madar/whole.mp3",
-   "seconds": 20
   }
  },
  {
@@ -8193,6 +6717,1482 @@
    ],
    "whole": "assets/audio/tales/szegeny-ember-szoloje/whole.mp3",
    "seconds": 23
+  }
+ },
+ {
+  "id": "somalom",
+  "hu": "A sómalom",
+  "en": "The salt mill",
+  "emoji": "⛵",
+  "origin": "Hungarian folk tale",
+  "level": "A1",
+  "summary_en": "A greedy man steals a magic salt mill, and his sunken boat makes the sea salty.",
+  "moral_en": "Greed brings loss to everyone.",
+  "sentences": [
+   {
+    "hu": "A szegény embernek van egy malma.",
+    "en": "The poor man has a mill."
+   },
+   {
+    "hu": "A malom sok sót őröl.",
+    "en": "The mill grinds a lot of salt."
+   },
+   {
+    "hu": "A mohó testvér ellopja a malomot.",
+    "en": "The greedy brother steals the mill."
+   },
+   {
+    "hu": "A mohó testvérnek is van egy malma.",
+    "en": "The greedy brother also has a mill."
+   },
+   {
+    "hu": "Hajóra száll a malommal.",
+    "en": "He boards a boat with the mill."
+   },
+   {
+    "hu": "A mély tengeren hajózik.",
+    "en": "He sails on the deep sea."
+   },
+   {
+    "hu": "A malom egyre több sót őröl.",
+    "en": "The mill grinds more and more salt."
+   },
+   {
+    "hu": "A hajó tele van sóval.",
+    "en": "The boat is full of salt."
+   },
+   {
+    "hu": "A hajó elsüllyed a mély tengerbe.",
+    "en": "The boat sinks into the deep sea."
+   },
+   {
+    "hu": "Ma is só van a tengerben.",
+    "en": "Even today there is salt in the sea."
+   }
+  ],
+  "words": [
+   {
+    "hu": "szegény",
+    "en": "poor",
+    "emoji": "🥺"
+   },
+   {
+    "hu": "malom",
+    "en": "mill",
+    "emoji": "🏭"
+   },
+   {
+    "hu": "só",
+    "en": "salt",
+    "emoji": "🧂"
+   },
+   {
+    "hu": "mohó",
+    "en": "greedy",
+    "emoji": "😠"
+   },
+   {
+    "hu": "hajó",
+    "en": "boat",
+    "emoji": "⛵"
+   },
+   {
+    "hu": "mély",
+    "en": "deep",
+    "emoji": "⬇️"
+   },
+   {
+    "hu": "tenger",
+    "en": "sea",
+    "emoji": "🌊"
+   },
+   {
+    "hu": "tele",
+    "en": "full",
+    "emoji": "📦"
+   }
+  ],
+  "pattern": {
+   "hu": "Van neki egy lova.",
+   "en": "He has a horse.",
+   "body": "Possession uses van with a possessor in -nak or -nek (a rókának, to the fox) or the word neki (to him), and the owned noun takes a possessive ending: ház becomes háza, zsák becomes zsákja."
+  },
+  "pattern_id": "P1",
+  "quiz": [
+   {
+    "q": "What does the mill grind?",
+    "options": [
+     "kenyeret",
+     "sót",
+     "aranyat"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who steals the mill?",
+    "options": [
+     "a szegény ember",
+     "a mohó testvér",
+     "a király"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Where does the greedy brother sail with the mill?",
+    "options": [
+     "a tengerre",
+     "a hegyre",
+     "a piacra"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What happens to the boat?",
+    "options": [
+     "elrepül",
+     "elsüllyed",
+     "nő"
+    ],
+    "answer": 1
+   }
+  ],
+  "audio": {
+   "sentences": [
+    "assets/audio/tales/somalom/s01.mp3",
+    "assets/audio/tales/somalom/s02.mp3",
+    "assets/audio/tales/somalom/s03.mp3",
+    "assets/audio/tales/somalom/s04.mp3",
+    "assets/audio/tales/somalom/s05.mp3",
+    "assets/audio/tales/somalom/s06.mp3",
+    "assets/audio/tales/somalom/s07.mp3",
+    "assets/audio/tales/somalom/s08.mp3",
+    "assets/audio/tales/somalom/s09.mp3",
+    "assets/audio/tales/somalom/s10.mp3"
+   ],
+   "words": [
+    "assets/audio/tales/somalom/w01.mp3",
+    "assets/audio/tales/somalom/w02.mp3",
+    "assets/audio/tales/somalom/w03.mp3",
+    "assets/audio/tales/somalom/w04.mp3",
+    "assets/audio/tales/somalom/w05.mp3",
+    "assets/audio/tales/somalom/w06.mp3",
+    "assets/audio/tales/somalom/w07.mp3",
+    "assets/audio/tales/somalom/w08.mp3"
+   ],
+   "whole": "assets/audio/tales/somalom/whole.mp3",
+   "seconds": 21
+  }
+ },
+ {
+  "id": "aranymadar",
+  "hu": "Az aranymadár",
+  "en": "The golden bird",
+  "emoji": "🐦",
+  "origin": "Hungarian folk tale",
+  "level": "A1",
+  "summary_en": "A king's youngest son watches a golden bird stealing apples and brings back a golden feather.",
+  "moral_en": "Patience and quiet watching bring the reward.",
+  "sentences": [
+   {
+    "hu": "A királynak van egy szép kertje.",
+    "en": "The king has a beautiful garden."
+   },
+   {
+    "hu": "A kertben áll egy nagy fa.",
+    "en": "A big tree stands in the garden."
+   },
+   {
+    "hu": "A fa arany almát ad.",
+    "en": "The tree gives golden apples."
+   },
+   {
+    "hu": "Minden éjszaka eltűnik egy alma.",
+    "en": "Every night an apple disappears."
+   },
+   {
+    "hu": "A legkisebb fiú figyel éjjel.",
+    "en": "The youngest son watches at night."
+   },
+   {
+    "hu": "Egy madár repül a fához.",
+    "en": "A bird flies to the tree."
+   },
+   {
+    "hu": "A madár elvesz egy almát.",
+    "en": "The bird takes an apple."
+   },
+   {
+    "hu": "A fiú követi a madarat.",
+    "en": "The boy follows the bird."
+   },
+   {
+    "hu": "A fiúnak van egy arany tolla.",
+    "en": "The boy has a golden feather."
+   },
+   {
+    "hu": "A király büszke a fiúra.",
+    "en": "The king is proud of the boy."
+   }
+  ],
+  "words": [
+   {
+    "hu": "arany",
+    "en": "gold, golden",
+    "emoji": "✨"
+   },
+   {
+    "hu": "fa",
+    "en": "tree",
+    "emoji": "🌳"
+   },
+   {
+    "hu": "alma",
+    "en": "apple",
+    "emoji": "🍎"
+   },
+   {
+    "hu": "éjszaka",
+    "en": "night",
+    "emoji": "🌙"
+   },
+   {
+    "hu": "fiú",
+    "en": "boy",
+    "emoji": "👦"
+   },
+   {
+    "hu": "madár",
+    "en": "bird",
+    "emoji": "🐦"
+   },
+   {
+    "hu": "toll",
+    "en": "feather",
+    "emoji": "🪶"
+   },
+   {
+    "hu": "király",
+    "en": "king",
+    "emoji": "👑"
+   }
+  ],
+  "pattern": {
+   "hu": "Van neki egy lova.",
+   "en": "He has a horse.",
+   "body": "Possession uses van with a possessor in -nak or -nek (a rókának, to the fox) or the word neki (to him), and the owned noun takes a possessive ending: ház becomes háza, zsák becomes zsákja."
+  },
+  "pattern_id": "P1",
+  "quiz": [
+   {
+    "q": "What disappears every night?",
+    "options": [
+     "egy alma",
+     "egy fa",
+     "egy toll"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who watches at night?",
+    "options": [
+     "a király",
+     "a legkisebb fiú",
+     "a madár"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What color is the bird?",
+    "options": [
+     "fehér",
+     "arany",
+     "fekete"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does the boy have at the end?",
+    "options": [
+     "egy arany toll",
+     "egy arany alma",
+     "egy nagy fa"
+    ],
+    "answer": 0
+   }
+  ],
+  "audio": {
+   "sentences": [
+    "assets/audio/tales/aranymadar/s01.mp3",
+    "assets/audio/tales/aranymadar/s02.mp3",
+    "assets/audio/tales/aranymadar/s03.mp3",
+    "assets/audio/tales/aranymadar/s04.mp3",
+    "assets/audio/tales/aranymadar/s05.mp3",
+    "assets/audio/tales/aranymadar/s06.mp3",
+    "assets/audio/tales/aranymadar/s07.mp3",
+    "assets/audio/tales/aranymadar/s08.mp3",
+    "assets/audio/tales/aranymadar/s09.mp3",
+    "assets/audio/tales/aranymadar/s10.mp3"
+   ],
+   "words": [
+    "assets/audio/tales/aranymadar/w01.mp3",
+    "assets/audio/tales/aranymadar/w02.mp3",
+    "assets/audio/tales/aranymadar/w03.mp3",
+    "assets/audio/tales/aranymadar/w04.mp3",
+    "assets/audio/tales/aranymadar/w05.mp3",
+    "assets/audio/tales/aranymadar/w06.mp3",
+    "assets/audio/tales/aranymadar/w07.mp3",
+    "assets/audio/tales/aranymadar/w08.mp3"
+   ],
+   "whole": "assets/audio/tales/aranymadar/whole.mp3",
+   "seconds": 21
+  }
+ },
+ {
+  "id": "arany-szoru-barany",
+  "hu": "Az aranyszőrű bárány",
+  "en": "The golden-fleeced lamb",
+  "emoji": "🐑",
+  "origin": "Hungarian folk tale",
+  "level": "A1",
+  "summary_en": "A foreign king bets he can make an honest shepherd lie, but the shepherd stays truthful and wins the bet.",
+  "moral_en": "Honesty is worth more than gold.",
+  "sentences": [
+   {
+    "hu": "Mátyás királynak van egy arany báránya.",
+    "en": "King Matthias has a golden lamb."
+   },
+   {
+    "hu": "Van neki egy igaz pásztora is.",
+    "en": "He also has an honest shepherd."
+   },
+   {
+    "hu": "A pásztor soha nem hazudik.",
+    "en": "The shepherd never lies."
+   },
+   {
+    "hu": "Egy idegen király idejön.",
+    "en": "A foreign king comes here."
+   },
+   {
+    "hu": "A király fogadást ajánl.",
+    "en": "The king offers a bet."
+   },
+   {
+    "hu": "A nyeremény a bárány.",
+    "en": "The prize is the lamb."
+   },
+   {
+    "hu": "A király sok pénzt ígér.",
+    "en": "The king promises a lot of money."
+   },
+   {
+    "hu": "A pásztor mindig igaz marad.",
+    "en": "The shepherd always stays honest."
+   },
+   {
+    "hu": "A pásztor megtartja a bárányt.",
+    "en": "The shepherd keeps the lamb."
+   },
+   {
+    "hu": "A pásztor megnyeri a fogadást.",
+    "en": "The shepherd wins the bet."
+   }
+  ],
+  "words": [
+   {
+    "hu": "bárány",
+    "en": "lamb",
+    "emoji": "🐑"
+   },
+   {
+    "hu": "pásztor",
+    "en": "shepherd",
+    "emoji": "🧑‍🌾"
+   },
+   {
+    "hu": "király",
+    "en": "king",
+    "emoji": "👑"
+   },
+   {
+    "hu": "arany",
+    "en": "golden",
+    "emoji": "✨"
+   },
+   {
+    "hu": "igaz",
+    "en": "honest",
+    "emoji": "✅"
+   },
+   {
+    "hu": "idegen",
+    "en": "foreign",
+    "emoji": "🌍"
+   },
+   {
+    "hu": "fogadás",
+    "en": "bet",
+    "emoji": "🤝"
+   },
+   {
+    "hu": "soha",
+    "en": "never",
+    "emoji": "🚫"
+   }
+  ],
+  "pattern": {
+   "hu": "Van neki egy lova.",
+   "en": "He has a horse.",
+   "body": "Possession uses van with a possessor in -nak or -nek (a rókának, to the fox) or the word neki (to him), and the owned noun takes a possessive ending: ház becomes háza, zsák becomes zsákja."
+  },
+  "pattern_id": "P1",
+  "quiz": [
+   {
+    "q": "What does King Matthias have?",
+    "options": [
+     "Egy arany báránya van.",
+     "Egy arany lova van.",
+     "Egy arany tyúkja van."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who never lies?",
+    "options": [
+     "A király",
+     "A pásztor",
+     "Az idegen király"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does the foreign king promise?",
+    "options": [
+     "Sok kenyeret ígér.",
+     "Sok lovat ígér.",
+     "Sok pénzt ígér."
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who wins the bet?",
+    "options": [
+     "Az idegen király",
+     "Mátyás király",
+     "A pásztor"
+    ],
+    "answer": 2
+   }
+  ],
+  "audio": {
+   "sentences": [
+    "assets/audio/tales/arany-szoru-barany/s01.mp3",
+    "assets/audio/tales/arany-szoru-barany/s02.mp3",
+    "assets/audio/tales/arany-szoru-barany/s03.mp3",
+    "assets/audio/tales/arany-szoru-barany/s04.mp3",
+    "assets/audio/tales/arany-szoru-barany/s05.mp3",
+    "assets/audio/tales/arany-szoru-barany/s06.mp3",
+    "assets/audio/tales/arany-szoru-barany/s07.mp3",
+    "assets/audio/tales/arany-szoru-barany/s08.mp3",
+    "assets/audio/tales/arany-szoru-barany/s09.mp3",
+    "assets/audio/tales/arany-szoru-barany/s10.mp3"
+   ],
+   "words": [
+    "assets/audio/tales/arany-szoru-barany/w01.mp3",
+    "assets/audio/tales/arany-szoru-barany/w02.mp3",
+    "assets/audio/tales/arany-szoru-barany/w03.mp3",
+    "assets/audio/tales/arany-szoru-barany/w04.mp3",
+    "assets/audio/tales/arany-szoru-barany/w05.mp3",
+    "assets/audio/tales/arany-szoru-barany/w06.mp3",
+    "assets/audio/tales/arany-szoru-barany/w07.mp3",
+    "assets/audio/tales/arany-szoru-barany/w08.mp3"
+   ],
+   "whole": "assets/audio/tales/arany-szoru-barany/whole.mp3",
+   "seconds": 21
+  }
+ },
+ {
+  "id": "farkas-daru",
+  "hu": "A farkas és a daru",
+  "en": "The wolf and the crane",
+  "emoji": "🦢",
+  "origin": "Aesop's fable",
+  "level": "A1",
+  "summary_en": "A crane pulls a bone from a hungry wolf's throat, and the wolf's only thanks is not eating her.",
+  "moral_en": "Expect no real reward when you help the wicked.",
+  "sentences": [
+   {
+    "hu": "A farkas éhes.",
+    "en": "The wolf is hungry."
+   },
+   {
+    "hu": "A farkas húst eszik.",
+    "en": "The wolf eats meat."
+   },
+   {
+    "hu": "Egy nagy csont van a húsban.",
+    "en": "There is a big bone in the meat."
+   },
+   {
+    "hu": "A csont a farkas torkában van.",
+    "en": "The bone is in the wolf's throat."
+   },
+   {
+    "hu": "A farkasnak fáj a torok.",
+    "en": "The wolf's throat hurts."
+   },
+   {
+    "hu": "Egy daru repül oda.",
+    "en": "A crane flies there."
+   },
+   {
+    "hu": "A csőr hosszú és vékony.",
+    "en": "The beak is long and thin."
+   },
+   {
+    "hu": "A daru kiveszi a csontot.",
+    "en": "The crane takes out the bone."
+   },
+   {
+    "hu": "A farkas nem eszi meg a darut.",
+    "en": "The wolf does not eat the crane."
+   },
+   {
+    "hu": "„Ez a köszönetem” – mondja a farkas.",
+    "en": "\"This is my thanks,\" says the wolf."
+   }
+  ],
+  "words": [
+   {
+    "hu": "farkas",
+    "en": "wolf",
+    "emoji": "🐺"
+   },
+   {
+    "hu": "daru",
+    "en": "crane",
+    "emoji": "🦢"
+   },
+   {
+    "hu": "csont",
+    "en": "bone",
+    "emoji": "🦴"
+   },
+   {
+    "hu": "torok",
+    "en": "throat",
+    "emoji": "😷"
+   },
+   {
+    "hu": "csőr",
+    "en": "beak",
+    "emoji": "🦆"
+   },
+   {
+    "hu": "hosszú",
+    "en": "long",
+    "emoji": "📏"
+   },
+   {
+    "hu": "éhes",
+    "en": "hungry",
+    "emoji": "🍽️"
+   },
+   {
+    "hu": "nagy",
+    "en": "big",
+    "emoji": "🐘"
+   }
+  ],
+  "pattern": {
+   "hu": "A zsákban só van.",
+   "en": "There is salt in the sack.",
+   "body": "Places take -ban or -ben: ház becomes házban (in the house), zsák becomes zsákban (in the sack). Back vowels take -ban, front vowels take -ben."
+  },
+  "pattern_id": "P2",
+  "quiz": [
+   {
+    "q": "Where is the big bone at first?",
+    "options": [
+     "a húsban",
+     "a torkában",
+     "a zsebében"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What hurts on the wolf?",
+    "options": [
+     "a láb",
+     "a torok",
+     "a fej"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who helps the wolf?",
+    "options": [
+     "a medve",
+     "a róka",
+     "a daru"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What does the wolf do at the end?",
+    "options": [
+     "nem eszi meg a darut",
+     "megeszi a darut",
+     "ad pénzt a darunak"
+    ],
+    "answer": 0
+   }
+  ],
+  "audio": {
+   "sentences": [
+    "assets/audio/tales/farkas-daru/s01.mp3",
+    "assets/audio/tales/farkas-daru/s02.mp3",
+    "assets/audio/tales/farkas-daru/s03.mp3",
+    "assets/audio/tales/farkas-daru/s04.mp3",
+    "assets/audio/tales/farkas-daru/s05.mp3",
+    "assets/audio/tales/farkas-daru/s06.mp3",
+    "assets/audio/tales/farkas-daru/s07.mp3",
+    "assets/audio/tales/farkas-daru/s08.mp3",
+    "assets/audio/tales/farkas-daru/s09.mp3",
+    "assets/audio/tales/farkas-daru/s10.mp3"
+   ],
+   "words": [
+    "assets/audio/tales/farkas-daru/w01.mp3",
+    "assets/audio/tales/farkas-daru/w02.mp3",
+    "assets/audio/tales/farkas-daru/w03.mp3",
+    "assets/audio/tales/farkas-daru/w04.mp3",
+    "assets/audio/tales/farkas-daru/w05.mp3",
+    "assets/audio/tales/farkas-daru/w06.mp3",
+    "assets/audio/tales/farkas-daru/w07.mp3",
+    "assets/audio/tales/farkas-daru/w08.mp3"
+   ],
+   "whole": "assets/audio/tales/farkas-daru/whole.mp3",
+   "seconds": 20
+  }
+ },
+ {
+  "id": "favago-fejsze",
+  "hu": "A favágó és a fejsze",
+  "en": "The woodcutter and the axe",
+  "emoji": "🪓",
+  "origin": "Aesop's fable",
+  "level": "A1",
+  "summary_en": "A poor woodcutter honestly refuses golden and silver axes, so a fairy gives him all three.",
+  "moral_en": "Honesty brings its own reward.",
+  "sentences": [
+   {
+    "hu": "Szegény favágó él a folyó mellett.",
+    "en": "A poor woodcutter lives by the river."
+   },
+   {
+    "hu": "Van neki egy vas fejszéje.",
+    "en": "He has an iron axe."
+   },
+   {
+    "hu": "A fejsze a folyóba esik.",
+    "en": "The axe falls into the river."
+   },
+   {
+    "hu": "Egy jó tündér jön a vízből.",
+    "en": "A good fairy comes from the water."
+   },
+   {
+    "hu": "A tündér egy arany fejszét mutat.",
+    "en": "The fairy shows a golden axe."
+   },
+   {
+    "hu": "A favágó mondja: ez nem az enyém.",
+    "en": "The woodcutter says: this is not mine."
+   },
+   {
+    "hu": "A tündér egy ezüst fejszét mutat.",
+    "en": "The fairy shows a silver axe."
+   },
+   {
+    "hu": "A favágó mondja: nekem vas fejszém van.",
+    "en": "The woodcutter says: I have an iron axe."
+   },
+   {
+    "hu": "A tündér örül az igaz szónak.",
+    "en": "The fairy is glad about the true word."
+   },
+   {
+    "hu": "A tündér mind a három fejszét adja.",
+    "en": "The fairy gives all three axes."
+   }
+  ],
+  "words": [
+   {
+    "hu": "favágó",
+    "en": "woodcutter",
+    "emoji": "🪓"
+   },
+   {
+    "hu": "fejsze",
+    "en": "axe",
+    "emoji": "🪓"
+   },
+   {
+    "hu": "folyó",
+    "en": "river",
+    "emoji": "🏞️"
+   },
+   {
+    "hu": "vas",
+    "en": "iron",
+    "emoji": "🔩"
+   },
+   {
+    "hu": "arany",
+    "en": "gold, golden",
+    "emoji": "🥇"
+   },
+   {
+    "hu": "ezüst",
+    "en": "silver",
+    "emoji": "🥈"
+   },
+   {
+    "hu": "tündér",
+    "en": "fairy",
+    "emoji": "🧚"
+   },
+   {
+    "hu": "szegény",
+    "en": "poor",
+    "emoji": "🪙"
+   }
+  ],
+  "pattern": {
+   "hu": "Van neki egy lova.",
+   "en": "He has a horse.",
+   "body": "Possession uses van with a possessor in -nak or -nek (a rókának, to the fox) or the word neki (to him), and the owned noun takes a possessive ending: ház becomes háza, zsák becomes zsákja."
+  },
+  "pattern_id": "P1",
+  "quiz": [
+   {
+    "q": "What kind of axe does the woodcutter have?",
+    "options": [
+     "egy vas fejszéje",
+     "egy arany fejszéje",
+     "egy ezüst fejszéje"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Where does the axe fall?",
+    "options": [
+     "a házba",
+     "a folyóba",
+     "az erdőbe"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who comes from the water?",
+    "options": [
+     "egy tündér",
+     "egy király",
+     "egy halász"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How many axes does the fairy give?",
+    "options": [
+     "kettő",
+     "három",
+     "egy"
+    ],
+    "answer": 1
+   }
+  ],
+  "audio": {
+   "sentences": [
+    "assets/audio/tales/favago-fejsze/s01.mp3",
+    "assets/audio/tales/favago-fejsze/s02.mp3",
+    "assets/audio/tales/favago-fejsze/s03.mp3",
+    "assets/audio/tales/favago-fejsze/s04.mp3",
+    "assets/audio/tales/favago-fejsze/s05.mp3",
+    "assets/audio/tales/favago-fejsze/s06.mp3",
+    "assets/audio/tales/favago-fejsze/s07.mp3",
+    "assets/audio/tales/favago-fejsze/s08.mp3",
+    "assets/audio/tales/favago-fejsze/s09.mp3",
+    "assets/audio/tales/favago-fejsze/s10.mp3"
+   ],
+   "words": [
+    "assets/audio/tales/favago-fejsze/w01.mp3",
+    "assets/audio/tales/favago-fejsze/w02.mp3",
+    "assets/audio/tales/favago-fejsze/w03.mp3",
+    "assets/audio/tales/favago-fejsze/w04.mp3",
+    "assets/audio/tales/favago-fejsze/w05.mp3",
+    "assets/audio/tales/favago-fejsze/w06.mp3",
+    "assets/audio/tales/favago-fejsze/w07.mp3",
+    "assets/audio/tales/favago-fejsze/w08.mp3"
+   ],
+   "whole": "assets/audio/tales/favago-fejsze/whole.mp3",
+   "seconds": 24
+  }
+ },
+ {
+  "id": "aranytollu-madar",
+  "hu": "Az aranytollú madár",
+  "en": "The golden-feathered bird",
+  "emoji": "🕊️",
+  "origin": "Hungarian folk tale",
+  "level": "A1",
+  "summary_en": "A sick king recovers when his youngest son travels far and brings home the golden-feathered bird.",
+  "moral_en": "Brave persistence and love can heal what seems impossible.",
+  "sentences": [
+   {
+    "hu": "Egy király nagyon beteg.",
+    "en": "A king is very ill."
+   },
+   {
+    "hu": "Csak egy madár gyógyítja meg a királyt.",
+    "en": "Only a bird cures the king."
+   },
+   {
+    "hu": "A királynak van egy fia.",
+    "en": "The king has a son."
+   },
+   {
+    "hu": "A madárnak szép tollja van.",
+    "en": "The bird has a beautiful feather."
+   },
+   {
+    "hu": "Az arany toll nagyon szép.",
+    "en": "The golden feather is very beautiful."
+   },
+   {
+    "hu": "A fiú messze megy az erdőbe.",
+    "en": "The son goes far into the forest."
+   },
+   {
+    "hu": "A fiú megtalálja a madarat egy fán.",
+    "en": "The son finds the bird on a tree."
+   },
+   {
+    "hu": "A fiú szépen megfogja a madarat.",
+    "en": "The son gently catches the bird."
+   },
+   {
+    "hu": "A fiú hazaviszi a madarat.",
+    "en": "The son takes the bird home."
+   },
+   {
+    "hu": "A király meggyógyul.",
+    "en": "The king gets well."
+   }
+  ],
+  "words": [
+   {
+    "hu": "király",
+    "en": "king",
+    "emoji": "👑"
+   },
+   {
+    "hu": "beteg",
+    "en": "ill",
+    "emoji": "🤒"
+   },
+   {
+    "hu": "madár",
+    "en": "bird",
+    "emoji": "🐦"
+   },
+   {
+    "hu": "fiú",
+    "en": "son",
+    "emoji": "👦"
+   },
+   {
+    "hu": "arany",
+    "en": "gold, golden",
+    "emoji": "🥇"
+   },
+   {
+    "hu": "toll",
+    "en": "feather",
+    "emoji": "🪶"
+   },
+   {
+    "hu": "messze",
+    "en": "far",
+    "emoji": "🛣️"
+   },
+   {
+    "hu": "erdő",
+    "en": "forest",
+    "emoji": "🌲"
+   }
+  ],
+  "pattern": {
+   "hu": "Van neki egy lova.",
+   "en": "He has a horse.",
+   "body": "Possession uses van with a possessor in -nak or -nek (a rókának, to the fox) or the word neki (to him), and the owned noun takes a possessive ending: ház becomes háza, zsák becomes zsákja."
+  },
+  "pattern_id": "P1",
+  "quiz": [
+   {
+    "q": "Who is very ill?",
+    "options": [
+     "a király",
+     "a fiú",
+     "a madár"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What color is the bird's feather?",
+    "options": [
+     "fehér",
+     "arany",
+     "zöld"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Where does the son find the bird?",
+    "options": [
+     "a házban",
+     "a fán",
+     "a folyóban"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Where does the son take the bird?",
+    "options": [
+     "az erdőbe",
+     "a házba",
+     "a piacra"
+    ],
+    "answer": 1
+   }
+  ],
+  "audio": {
+   "sentences": [
+    "assets/audio/tales/aranytollu-madar/s01.mp3",
+    "assets/audio/tales/aranytollu-madar/s02.mp3",
+    "assets/audio/tales/aranytollu-madar/s03.mp3",
+    "assets/audio/tales/aranytollu-madar/s04.mp3",
+    "assets/audio/tales/aranytollu-madar/s05.mp3",
+    "assets/audio/tales/aranytollu-madar/s06.mp3",
+    "assets/audio/tales/aranytollu-madar/s07.mp3",
+    "assets/audio/tales/aranytollu-madar/s08.mp3",
+    "assets/audio/tales/aranytollu-madar/s09.mp3",
+    "assets/audio/tales/aranytollu-madar/s10.mp3"
+   ],
+   "words": [
+    "assets/audio/tales/aranytollu-madar/w01.mp3",
+    "assets/audio/tales/aranytollu-madar/w02.mp3",
+    "assets/audio/tales/aranytollu-madar/w03.mp3",
+    "assets/audio/tales/aranytollu-madar/w04.mp3",
+    "assets/audio/tales/aranytollu-madar/w05.mp3",
+    "assets/audio/tales/aranytollu-madar/w06.mp3",
+    "assets/audio/tales/aranytollu-madar/w07.mp3",
+    "assets/audio/tales/aranytollu-madar/w08.mp3"
+   ],
+   "whole": "assets/audio/tales/aranytollu-madar/whole.mp3",
+   "seconds": 21
+  }
+ },
+ {
+  "id": "tyuk-aranytojas",
+  "hu": "A tyúk és az aranytojás",
+  "en": "The hen and the golden egg",
+  "emoji": "🥚",
+  "origin": "Aesop's fable",
+  "level": "A1",
+  "summary_en": "A greedy farmer kills his hen that lays golden eggs and loses everything.",
+  "moral_en": "Greed destroys the very source of your good fortune.",
+  "sentences": [
+   {
+    "hu": "Van a gazdának egy tyúk.",
+    "en": "The farmer has a hen."
+   },
+   {
+    "hu": "A tyúk minden reggel tojást tojik.",
+    "en": "The hen lays an egg every morning."
+   },
+   {
+    "hu": "A tojás arany.",
+    "en": "The egg is gold."
+   },
+   {
+    "hu": "A gazda lassan gazdag lesz.",
+    "en": "The farmer slowly becomes rich."
+   },
+   {
+    "hu": "A gazda egyszerre akarja az összes aranyat.",
+    "en": "The farmer wants all the gold at once."
+   },
+   {
+    "hu": "A kés a gazda kezében van.",
+    "en": "The knife is in the farmer's hand."
+   },
+   {
+    "hu": "A gazda felvágja a tyúkot.",
+    "en": "The farmer cuts the hen open."
+   },
+   {
+    "hu": "A has üres.",
+    "en": "The belly is empty."
+   },
+   {
+    "hu": "Most nincs a gazdának tyúkja.",
+    "en": "Now the farmer has no hen."
+   },
+   {
+    "hu": "Nincs tojás és nincs arany.",
+    "en": "There is no egg and no gold."
+   }
+  ],
+  "words": [
+   {
+    "hu": "gazda",
+    "en": "farmer",
+    "emoji": "👨‍🌾"
+   },
+   {
+    "hu": "tyúk",
+    "en": "hen",
+    "emoji": "🐔"
+   },
+   {
+    "hu": "tojás",
+    "en": "egg",
+    "emoji": "🥚"
+   },
+   {
+    "hu": "arany",
+    "en": "gold",
+    "emoji": "🟡"
+   },
+   {
+    "hu": "reggel",
+    "en": "morning",
+    "emoji": "🌅"
+   },
+   {
+    "hu": "gazdag",
+    "en": "rich",
+    "emoji": "💰"
+   },
+   {
+    "hu": "kés",
+    "en": "knife",
+    "emoji": "🔪"
+   },
+   {
+    "hu": "has",
+    "en": "belly",
+    "emoji": "🫃"
+   }
+  ],
+  "pattern": {
+   "hu": "Van neki egy lova.",
+   "en": "He has a horse.",
+   "body": "Possession uses van with a possessor in -nak or -nek (a rókának, to the fox) or the word neki (to him), and the owned noun takes a possessive ending: ház becomes háza, zsák becomes zsákja."
+  },
+  "pattern_id": "P1",
+  "quiz": [
+   {
+    "q": "What does the hen lay every morning?",
+    "options": [
+     "tojást",
+     "almát",
+     "kenyeret"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is the egg made of?",
+    "options": [
+     "ezüst",
+     "vas",
+     "arany"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is in the farmer's hand?",
+    "options": [
+     "kard",
+     "kés",
+     "kanál"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does the farmer have at the end?",
+    "options": [
+     "semmi",
+     "sok aranyat",
+     "új tyúkot"
+    ],
+    "answer": 0
+   }
+  ],
+  "audio": {
+   "sentences": [
+    "assets/audio/tales/tyuk-aranytojas/s01.mp3",
+    "assets/audio/tales/tyuk-aranytojas/s02.mp3",
+    "assets/audio/tales/tyuk-aranytojas/s03.mp3",
+    "assets/audio/tales/tyuk-aranytojas/s04.mp3",
+    "assets/audio/tales/tyuk-aranytojas/s05.mp3",
+    "assets/audio/tales/tyuk-aranytojas/s06.mp3",
+    "assets/audio/tales/tyuk-aranytojas/s07.mp3",
+    "assets/audio/tales/tyuk-aranytojas/s08.mp3",
+    "assets/audio/tales/tyuk-aranytojas/s09.mp3",
+    "assets/audio/tales/tyuk-aranytojas/s10.mp3"
+   ],
+   "words": [
+    "assets/audio/tales/tyuk-aranytojas/w01.mp3",
+    "assets/audio/tales/tyuk-aranytojas/w02.mp3",
+    "assets/audio/tales/tyuk-aranytojas/w03.mp3",
+    "assets/audio/tales/tyuk-aranytojas/w04.mp3",
+    "assets/audio/tales/tyuk-aranytojas/w05.mp3",
+    "assets/audio/tales/tyuk-aranytojas/w06.mp3",
+    "assets/audio/tales/tyuk-aranytojas/w07.mp3",
+    "assets/audio/tales/tyuk-aranytojas/w08.mp3"
+   ],
+   "whole": "assets/audio/tales/tyuk-aranytojas/whole.mp3",
+   "seconds": 21
+  }
+ },
+ {
+  "id": "teknos-sas",
+  "hu": "A teknős és a sas",
+  "en": "The tortoise and the eagle",
+  "emoji": "🐢",
+  "origin": "Aesop's fable",
+  "level": "A1",
+  "summary_en": "A tortoise asks an eagle to teach him to fly, but falls hard to the ground.",
+  "moral_en": "Know your own nature; what suits one does not suit all.",
+  "sentences": [
+   {
+    "hu": "A teknős egy tó mellett él.",
+    "en": "The tortoise lives next to a pond."
+   },
+   {
+    "hu": "A sasnak van két szárnya.",
+    "en": "The eagle has two wings."
+   },
+   {
+    "hu": "A teknősnek nincs szárnya.",
+    "en": "The tortoise has no wings."
+   },
+   {
+    "hu": "A teknős a sashoz megy.",
+    "en": "The tortoise goes to the eagle."
+   },
+   {
+    "hu": "A teknős gyors repülést kér.",
+    "en": "The tortoise asks for fast flight."
+   },
+   {
+    "hu": "A sas a teknőst az ég felé viszi.",
+    "en": "The eagle carries the tortoise toward the sky."
+   },
+   {
+    "hu": "A sas elengedi a teknőst.",
+    "en": "The eagle lets the tortoise go."
+   },
+   {
+    "hu": "A teknős leesik a magas égből.",
+    "en": "The tortoise falls from the high sky."
+   },
+   {
+    "hu": "A teknős a föld felé esik.",
+    "en": "The tortoise falls toward the ground."
+   },
+   {
+    "hu": "A repülés nem való a teknősnek.",
+    "en": "Flying is not for tortoises."
+   }
+  ],
+  "words": [
+   {
+    "hu": "teknős",
+    "en": "tortoise",
+    "emoji": "🐢"
+   },
+   {
+    "hu": "sas",
+    "en": "eagle",
+    "emoji": "🦅"
+   },
+   {
+    "hu": "szárny",
+    "en": "wing",
+    "emoji": "🪽"
+   },
+   {
+    "hu": "ég",
+    "en": "sky",
+    "emoji": "☁️"
+   },
+   {
+    "hu": "föld",
+    "en": "ground",
+    "emoji": "🌍"
+   },
+   {
+    "hu": "repülés",
+    "en": "flight",
+    "emoji": "✈️"
+   },
+   {
+    "hu": "gyors",
+    "en": "fast",
+    "emoji": "⚡"
+   },
+   {
+    "hu": "magas",
+    "en": "high",
+    "emoji": "⬆️"
+   }
+  ],
+  "pattern": {
+   "hu": "Van neki egy lova.",
+   "en": "He has a horse.",
+   "body": "Possession uses van with a possessor in -nak or -nek (a rókának, to the fox) or the word neki (to him), and the owned noun takes a possessive ending: ház becomes háza, zsák becomes zsákja."
+  },
+  "pattern_id": "P1",
+  "quiz": [
+   {
+    "q": "Who has two wings?",
+    "options": [
+     "A teknős",
+     "A sas",
+     "A tó"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Where does the eagle carry the tortoise?",
+    "options": [
+     "az ég felé",
+     "a tóba",
+     "a házba"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does the tortoise ask for?",
+    "options": [
+     "lassú repülést",
+     "új szárnyat",
+     "gyors repülést"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What happens at the end?",
+    "options": [
+     "A teknős repül.",
+     "A teknős a föld felé esik.",
+     "A sas a földön él."
+    ],
+    "answer": 1
+   }
+  ],
+  "audio": {
+   "sentences": [
+    "assets/audio/tales/teknos-sas/s01.mp3",
+    "assets/audio/tales/teknos-sas/s02.mp3",
+    "assets/audio/tales/teknos-sas/s03.mp3",
+    "assets/audio/tales/teknos-sas/s04.mp3",
+    "assets/audio/tales/teknos-sas/s05.mp3",
+    "assets/audio/tales/teknos-sas/s06.mp3",
+    "assets/audio/tales/teknos-sas/s07.mp3",
+    "assets/audio/tales/teknos-sas/s08.mp3",
+    "assets/audio/tales/teknos-sas/s09.mp3",
+    "assets/audio/tales/teknos-sas/s10.mp3"
+   ],
+   "words": [
+    "assets/audio/tales/teknos-sas/w01.mp3",
+    "assets/audio/tales/teknos-sas/w02.mp3",
+    "assets/audio/tales/teknos-sas/w03.mp3",
+    "assets/audio/tales/teknos-sas/w04.mp3",
+    "assets/audio/tales/teknos-sas/w05.mp3",
+    "assets/audio/tales/teknos-sas/w06.mp3",
+    "assets/audio/tales/teknos-sas/w07.mp3",
+    "assets/audio/tales/teknos-sas/w08.mp3"
+   ],
+   "whole": "assets/audio/tales/teknos-sas/whole.mp3",
+   "seconds": 21
+  }
+ },
+ {
+  "id": "beka-okor",
+  "hu": "A béka és az ökör",
+  "en": "The frog and the ox",
+  "emoji": "🐸",
+  "origin": "Aesop's fable",
+  "level": "A1",
+  "summary_en": "A little frog puffs himself up to be as big as an ox and bursts.",
+  "moral_en": "Do not try to be something you are not.",
+  "sentences": [
+   {
+    "hu": "Egy kicsi béka él egy tóban.",
+    "en": "A little frog lives in a pond."
+   },
+   {
+    "hu": "Neki van egy szép tava.",
+    "en": "He has a nice pond."
+   },
+   {
+    "hu": "A tó mellett van a mező.",
+    "en": "The field is next to the pond."
+   },
+   {
+    "hu": "Egy nagy ökör áll a mezőn.",
+    "en": "A big ox stands in the field."
+   },
+   {
+    "hu": "A béka nézi az ökröt.",
+    "en": "The frog looks at the ox."
+   },
+   {
+    "hu": "A béka nagy akar lenni.",
+    "en": "The frog wants to be big."
+   },
+   {
+    "hu": "Felfújja a hasát.",
+    "en": "He puffs up his belly."
+   },
+   {
+    "hu": "Most neki van egy nagy hasa.",
+    "en": "Now he has a big belly."
+   },
+   {
+    "hu": "A hasában túl sok a levegő.",
+    "en": "There is too much air in his belly."
+   },
+   {
+    "hu": "A béka szétpattan.",
+    "en": "The frog bursts."
+   }
+  ],
+  "words": [
+   {
+    "hu": "béka",
+    "en": "frog",
+    "emoji": "🐸"
+   },
+   {
+    "hu": "ökör",
+    "en": "ox",
+    "emoji": "🐂"
+   },
+   {
+    "hu": "tó",
+    "en": "pond",
+    "emoji": "🏞️"
+   },
+   {
+    "hu": "mező",
+    "en": "field",
+    "emoji": "🌾"
+   },
+   {
+    "hu": "nagy",
+    "en": "big",
+    "emoji": "🐘"
+   },
+   {
+    "hu": "kicsi",
+    "en": "small",
+    "emoji": "🐜"
+   },
+   {
+    "hu": "levegő",
+    "en": "air",
+    "emoji": "🌬️"
+   },
+   {
+    "hu": "szép",
+    "en": "nice",
+    "emoji": "✨"
+   }
+  ],
+  "pattern": {
+   "hu": "Van neki egy lova.",
+   "en": "He has a horse.",
+   "body": "Possession uses van with a possessor in -nak or -nek (a rókának, to the fox) or the word neki (to him), and the owned noun takes a possessive ending: ház becomes háza, zsák becomes zsákja."
+  },
+  "pattern_id": "P1",
+  "quiz": [
+   {
+    "q": "Where does the little frog live?",
+    "options": [
+     "a tóban",
+     "a mezőn",
+     "az erdőben"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What stands in the field?",
+    "options": [
+     "egy kis béka",
+     "egy nagy ökör",
+     "egy ló"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does the frog want to be?",
+    "options": [
+     "kicsi",
+     "szép",
+     "nagy"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What happens to the frog at the end?",
+    "options": [
+     "szétpattan",
+     "alszik",
+     "úszik"
+    ],
+    "answer": 0
+   }
+  ],
+  "audio": {
+   "sentences": [
+    "assets/audio/tales/beka-okor/s01.mp3",
+    "assets/audio/tales/beka-okor/s02.mp3",
+    "assets/audio/tales/beka-okor/s03.mp3",
+    "assets/audio/tales/beka-okor/s04.mp3",
+    "assets/audio/tales/beka-okor/s05.mp3",
+    "assets/audio/tales/beka-okor/s06.mp3",
+    "assets/audio/tales/beka-okor/s07.mp3",
+    "assets/audio/tales/beka-okor/s08.mp3",
+    "assets/audio/tales/beka-okor/s09.mp3",
+    "assets/audio/tales/beka-okor/s10.mp3"
+   ],
+   "words": [
+    "assets/audio/tales/beka-okor/w01.mp3",
+    "assets/audio/tales/beka-okor/w02.mp3",
+    "assets/audio/tales/beka-okor/w03.mp3",
+    "assets/audio/tales/beka-okor/w04.mp3",
+    "assets/audio/tales/beka-okor/w05.mp3",
+    "assets/audio/tales/beka-okor/w06.mp3",
+    "assets/audio/tales/beka-okor/w07.mp3",
+    "assets/audio/tales/beka-okor/w08.mp3"
+   ],
+   "whole": "assets/audio/tales/beka-okor/whole.mp3",
+   "seconds": 19
   }
  }
 ]

@@ -4,8 +4,8 @@ Date: 2026-12-13. Level: A1. Grader: Hungarian teacher persona (strict 1-5 rubri
 
 ## Summary
 
-- Tales: 50 (40 Hungarian folk tales, 10 fables)
-- Sentences: 499, target words: 196 unique
+- Tales: 50 (35 Hungarian folk tales, 15 fables)
+- Sentences: 499, target words: 209 unique
 - Graded pass: 50 of 50
 - Mean teacher score: 4.65 of 5
 - Lowest criterion on any tale: 3 of 5
@@ -20,27 +20,20 @@ Each tale is generated as 8 to 10 sentences of at most 10 words, present tense, 
 | --- | --- | --- | --- | --- | --- |
 | 🪶 A holló és a korsó | The crow and the pitcher | Fable | 4.8 | pass | 0 |
 | 🧂 A só | Salt | Folk tale | 5 | pass | 0 |
-| 🐓 A kiskakas gyémánt félkrajcárja | The little rooster's diamond farthing | Folk tale | 4.4 | pass | 1 |
+| 🐓 A kiskakas gyémánt félkrajcárja | The little rooster's diamond farthing | Folk tale | 5 | pass | 0 |
 | 🐎 Fehérlófia | Fehérlófia, the white mare's son | Folk tale | 4.6 | pass | 1 |
-| 🌳 Az égig érő fa | The tree that reaches the sky | Folk tale | 4.6 | pass | 2 |
-| 🦌 A csodaszarvas | The wonder stag | Folk tale | 4.8 | pass | 1 |
+| 🌳 Az égig érő fa | The tree that reaches the sky | Folk tale | 5 | pass | 0 |
+| 🦌 A csodaszarvas | The wonder stag | Folk tale | 4.6 | pass | 1 |
 | 👧 Az aranyhajú ikrek | The golden-haired twins | Folk tale | 4.6 | pass | 1 |
-| 🌾 A molnár fia | The miller's son | Folk tale | 4.6 | pass | 1 |
-| 🕳️ A beszélő kút | The speaking well | Folk tale | 4.8 | pass | 0 |
 | ⭐ A csillagszemű juhász | The star-eyed shepherd | Folk tale | 4.8 | pass | 0 |
 | 🧠 Az okos lány | The clever girl | Folk tale | 4.8 | pass | 0 |
 | 🐉 A hétfejű sárkány | The seven-headed dragon | Folk tale | 4.4 | pass | 2 |
-| 🏞️ A tengerszem | The mountain lake | Folk tale | 4.8 | pass | 0 |
-| ⚙️ A csodálatos malom | The wonderful mill | Folk tale | 4.4 | pass | 1 |
 | 🏔️ Az üveghegy | The glass mountain | Folk tale | 4.6 | pass | 2 |
 | 🐰 A bátor nyúl | The brave rabbit | Folk tale | 4.8 | pass | 1 |
 | 🦊 A ravasz róka | The cunning fox | Folk tale | 4.4 | pass | 1 |
 | 🐻 A medve és a méhek | The bear and the bees | Folk tale | 4.2 | pass | 1 |
-| 🍎 A három testvér és az aranyalma | The three brothers and the golden apple | Folk tale | 4.6 | pass | 2 |
 | 🌷 A király kertje | The king's garden | Folk tale | 4.8 | pass | 2 |
 | 🐸 A béka király | The frog king | Folk tale | 5 | pass | 0 |
-| 💰 A kincses láda | The treasure chest | Folk tale | 5 | pass | 0 |
-| 🏹 A bűvös vadász | The magic hunter | Folk tale | 5 | pass | 0 |
 | 🐷 A kismalac és a farkas | The little pig and the wolf | Folk tale | 4.8 | pass | 0 |
 | 🐍 A kígyó és a paraszt | The snake and the peasant | Folk tale | 4.2 | pass | 1 |
 | 🕊️ A szárnyas királyfi | The winged prince | Folk tale | 4.4 | pass | 1 |
@@ -61,13 +54,20 @@ Each tale is generated as 8 to 10 sentences of at most 10 words, present tense, 
 | 🧙 A varázsló kertje | The wizard's garden | Folk tale | 4.4 | pass | 3 |
 | 🐦 A hét holló | The seven ravens | Folk tale | 4.4 | pass | 3 |
 | 🐑 A pásztor és a királylány | The shepherd and the king's daughter | Folk tale | 4.4 | pass | 2 |
-| 😈 Az ördög és a molnár | The devil and the miller | Folk tale | 4.6 | pass | 0 |
 | 🦁 Az oroszlán és az egér | The lion and the mouse | Fable | 4.8 | pass | 2 |
-| 🦜 A hűséges madár | The faithful bird | Folk tale | 4.8 | pass | 1 |
 | 👬 A két testvér | The two brothers | Folk tale | 4.6 | pass | 1 |
 | ✂️ A vitéz szabólegény | The valiant tailor | Folk tale | 4.4 | pass | 0 |
 | 🕊️ A hangya és a galamb | The ant and the dove | Fable | 4.2 | pass | 1 |
 | 🍇 A szegény ember szőlője | The poor man's vineyard | Folk tale | 4.8 | pass | 0 |
+| ⛵ A sómalom | The salt mill | Folk tale | 4.6 | pass | 2 |
+| 🐦 Az aranymadár | The golden bird | Folk tale | 4.2 | pass | 2 |
+| 🐑 Az aranyszőrű bárány | The golden-fleeced lamb | Folk tale | 4.8 | pass | 0 |
+| 🦢 A farkas és a daru | The wolf and the crane | Fable | 4.8 | pass | 1 |
+| 🪓 A favágó és a fejsze | The woodcutter and the axe | Fable | 5 | pass | 0 |
+| 🕊️ Az aranytollú madár | The golden-feathered bird | Folk tale | 4.4 | pass | 1 |
+| 🥚 A tyúk és az aranytojás | The hen and the golden egg | Fable | 4.8 | pass | 0 |
+| 🐢 A teknős és a sas | The tortoise and the eagle | Fable | 4.4 | pass | 3 |
+| 🐸 A béka és az ökör | The frog and the ox | Fable | 4.6 | pass | 1 |
 
 ## Tales that need a human look
 
@@ -89,11 +89,12 @@ Teacher note: A simple, vivid story that lets beginners practice possession, bas
 
 Teacher note: A szöveg egyszerű, de egy apró nyelvtani hiba miatt érdemes javítani a mondatot a természetesebb A1 szintű nyelvhasználatért.
 
-### 🐓 A kiskakas gyémánt félkrajcárja (4.4)
+### 🐦 Az aranymadár (4.2)
 
-- "Van neki egy zsákja." – helytelen szerkezet, a „egy” és a birtokos -ja nem állhat együtt; helyesen: "Van neki egy zsák." vagy "Van neki zsákja."
+- "A fiúnak van egy arany tolla." – spelling error: "tolla" should be "toll".
+- "A legkisebb fiú figyel éjjel." – unnatural word order; more natural: "A legkisebb fiú éjszaka figyel."
 
-Teacher note: A rövid történet jó gyakorló szöveg egyszerű jelen időben, de figyelj a helyes birtokos szerkezetre.
+Teacher note: A simple, present‑tense story with concrete nouns – perfect for beginners to practice possession and basic verbs.
 
 ### 🐉 A hétfejű sárkány (4.4)
 
@@ -102,11 +103,11 @@ Teacher note: A rövid történet jó gyakorló szöveg egyszerű jelen időben,
 
 Teacher note: A szöveg egyszerű, jól illusztrálja a birtokos szerkezetet és a számnevekkel való egyeztetést, de javítsd a két apró hibát.
 
-### ⚙️ A csodálatos malom (4.4)
+### 🦊 A ravasz róka (4.4)
 
-- "Van neki egy nagy hajója." – double possessive; correct form is either "Van neki egy nagy hajó." or "Nagy hajója van."
+- "A farka a jéghez fagy." – ez a szerkezet nem természetes; helyes: "A farka a jégen befagy."
 
-Teacher note: A simple, repetitive story is great for A1 learners, but watch out for double‑possessive constructions like the one above.
+Teacher note: Ez a rövid mesébe bevezető szókincset és egyszerű jelen idejű szerkezeteket ad, de figyelj a helyes igék használatára.
 
 ## Known limits
 
