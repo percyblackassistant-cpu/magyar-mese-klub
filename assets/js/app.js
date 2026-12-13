@@ -715,7 +715,7 @@ async function renderLesson() {
         <h2 class="step-kicker" tabindex="-1">Step 1: Prep</h2>
         <p class="step-note">All eight of these words are spoken between ${timeLabel(scene.start)} and ${timeLabel(scene.end)} of the story.</p>
         <div class="word-grid lesson-words">${cards}</div>
-        <p class="heard-count" aria-live="polite">Heard 0 of ${words.length}</p>
+        <p class="heard-count" aria-live="polite">Heard 0 of ${words.length} words, listen to each one.</p>
         ${patternHtml}
         <div class="step-actions">
           <button class="btn primary" type="button" id="start-games">Start the games</button>
@@ -730,7 +730,9 @@ async function renderLesson() {
       if (!watched.has(hu)) {
         watched.add(hu);
         card.classList.add('heard');
-        count.textContent = `Heard ${watched.size} of ${words.length}`;
+        count.textContent = watched.size === words.length
+          ? `Heard ${watched.size} of ${words.length} words.`
+          : `Heard ${watched.size} of ${words.length} words, listen to each one.`;
       }
     }));
 
