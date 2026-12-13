@@ -34,7 +34,7 @@ The design follows what the research on learning a second language from video ac
 
 1. Captions were pulled with `yt-dlp --js-runtimes node --write-auto-subs --sub-langs hu`, and where the upload had no captions, `faster-whisper` (small, `language="hu"`, word timestamps) transcribed the audio.
 2. Candidate words were matched against the transcript, then **hand-picked**: frequent in the story *and* worth knowing at a family dinner table. Raw frequency counts were never shipped, because Hungarian ASR mangles words (`lött` for `lett`, `évött` for `evett`) and a naive list teaches transcription errors.
-3. Each word's exact timestamp came from the word-level transcript, and the clip was cut with ffmpeg (`-ss`, audio re-encode, 64 kbps mono). Every clip is the film's own voice: no TTS anywhere.
+3. Each word's exact timestamp came from the word-level transcript, and the clip was cut with ffmpeg (`-ss`, audio re-encode, 64 kbps mono). Every film-lesson clip is the film's own voice: no TTS anywhere in the lessons. (The tale library is a separate content type whose audio is read by a synthetic Hungarian voice and was produced outside this repo.)
 4. Every clip was re-transcribed as a check that the target word is actually audible in it. Two placements were wrong on the first pass and were moved.
 
 ## Running it locally

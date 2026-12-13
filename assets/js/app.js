@@ -545,6 +545,174 @@ async function renderStory() {
   }
 }
 
+/* ---------------- tales ---------------- */
+async function loadTales() {
+  const res = await fetch('assets/data/tales.json', { cache: 'no-store' });
+  if (!res.ok) throw new Error('404');
+  const tales = await res.json();
+  if (!Array.isArray(tales) || !tales.length) throw new Error('empty');
+  return tales;
+}
+
+const isFolkTale = t => (t.origin || '').toLowerCase().includes('folk');
+
+function taleCard(t) {
+  return `
+    <a class="card" href="tale.html?id=${encodeURIComponent(t.id)}">
+      <span class="card-emoji" aria-hidden="true">${esc(t.emoji || '📖')}</span>
+      <h3 lang="hu">${esc(t.hu)}</h3>
+      <p class="en">${esc(t.en)}</p>
+      <div class="meta">
+        <span class="chip red">${esc(t.level || 'A1')}</span>
+        <span class="chip">8 words · 1 min listen</span>
+      </div>
+    </a>`;
+}
+
+async function renderTales() {
+  const lib = $('#tales');
+  const home = $('#tale-cards');
+  if (!lib && !home) return;
+  let tales = null;
+  try { tales = await loadTales(); } catch (e) { tales = null; }
+  if (!tales) {
+    if (lib) lib.innerHTML = '<p class="loading">The tales did not load. Reload the page.</p>';
+    if (home) home.innerHTML = '';
+    return;
+  }
+  if (home) home.innerHTML = tales.slice(0, 6).map(taleCard).join('');
+  if (lib) {
+    const group = (title, list) => list.length ? `
+      <h2 class="section">${esc(title)}</h2>
+      <div class="story-grid">${list.map(taleCard).join('')}</div>` : '';
+    lib.innerHTML =
+      group('Hungarian folk tales', tales.filter(isFolkTale)) +
+      group('Fables', tales.filter(t => !isFolkTale(t)));
+  }
+}
+
+async function renderTale() {
+  const host = $('#tale');
+  if (!host) return;
+  const id = new URLSearchParams(location.search).get('id');
+  let tales;
+  try { tales = await loadTales(); }
+  catch (e) {
+    host.innerHTML = '<p class="loading">The tale did not load. <a href="tales.html">All tales</a></p>';
+    return;
+  }
+  const idx = tales.findIndex(t => t.id === id);
+  if (idx === -1) {
+    host.innerHTML = '<p class="loading">Tale not found. <a href="tales.html">All tales</a></p>';
+    return;
+  }
+  const t = tales[idx];
+  const next = tales[(idx + 1) % tales.length];
+  const a = t.audio || {};
+  document.title = `${t.hu} · Magyar Mese Klub`;
+
+  const sentences = (t.sentences || []).map((s, i) => `
+    <div class="sentence">
+      <button class="play tale-play" type="button" data-clip="${esc(a.sentences[i] || '')}"
+              aria-label="Play line ${i + 1}" ${a.sentences[i] ? '' : 'disabled'}>▶</button>
+      <div class="hu" lang="hu">${esc(s.hu)}<span class="en">${esc(s.en)}</span></div>
+    </div>`).join('');
+
+  const words = (t.words || []).map((w, i) => `
+    <article class="word tale-word">
+      <span class="emoji" aria-hidden="true">${esc(w.emoji || '•')}</span>
+      <div class="hu" lang="hu">${esc(w.hu)}</div>
+      <div class="en">${esc(w.en)}</div>
+      <button class="play tale-play" type="button" data-clip="${esc(a.words[i] || '')}"
+              aria-label="Play the word ${esc(w.hu)}" ${a.words[i] ? '' : 'disabled'}>▶ Play</button>
+    </article>`).join('');
+
+  const p = t.pattern || {};
+  const patternHtml = p.hu ? `
+    <aside class="pattern-card" aria-labelledby="tale-pattern-title">
+      <h3 id="tale-pattern-title">The pattern in this tale</h3>
+      <p class="pattern-form">
+        <span class="pattern-hu" lang="hu">${esc(p.hu)}</span>
+        <span class="pattern-en">(${esc(p.en || '')})</span>
+      </p>
+      ${p.body ? `<p class="pattern-body">${esc(p.body)}</p>` : ''}
+    </aside>` : '';
+
+  const quizHtml = (t.quiz || []).map((q, qi) => `
+    <div class="quiz tale-q" data-q="${qi}">
+      <p class="quiz-q">${qi + 1}. ${esc(q.q)}</p>
+      <div class="tale-opts">
+        ${(q.options || []).map((o, oi) => `
+          <button class="choice tale-opt" type="button" data-oi="${oi}">
+            <span class="choice-label" lang="hu">${esc(o)}</span>
+          </button>`).join('')}
+      </div>
+      <p class="quiz-feedback" aria-live="polite"></p>
+    </div>`).join('');
+
+  host.innerHTML = `
+    <header class="story-head tale-head">
+      <a class="backlink" href="tales.html">← all tales</a>
+      <span class="tale-emoji" aria-hidden="true">${esc(t.emoji || '📖')}</span>
+      <h1 class="story-title" lang="hu">${esc(t.hu)}</h1>
+      <p class="story-sub">${esc(t.en)}</p>
+      <div class="meta tale-meta">
+        <span class="chip red">${esc(t.level || 'A1')}</span>
+        <span class="chip">${esc(t.origin || '')}</span>
+      </div>
+      <div class="tale-actions">
+        <button class="btn primary tale-play" type="button" data-clip="${esc(a.whole || '')}" ${a.whole ? '' : 'disabled'}>▶ Listen</button>
+      </div>
+    </header>
+
+    <h2 class="section">Read and listen</h2>
+    <div class="tale-sentences">${sentences}</div>
+
+    <h2 class="section">The eight words</h2>
+    <div class="word-grid">${words}</div>
+
+    ${patternHtml}
+
+    <h2 class="section">Check yourself</h2>
+    <p class="section-note">Pick one answer for each question. There is no time limit.</p>
+    <div class="tale-quiz">${quizHtml}</div>
+    <p class="tale-score" aria-live="polite"></p>
+
+    <p class="tale-next"><a class="btn primary" href="tale.html?id=${encodeURIComponent(next.id)}">Next tale: <span lang="hu">${esc(next.hu)}</span></a></p>`;
+
+  const total = (t.quiz || []).length;
+  const score = { correct: 0, answered: 0 };
+  function scoreLine() {
+    const line = $('.tale-score', host);
+    if (!line) return;
+    line.textContent = score.answered === total
+      ? `Score: ${score.correct} of ${total}`
+      : `Answered ${score.answered} of ${total}, ${score.correct} correct.`;
+  }
+
+  host.addEventListener('click', e => {
+    const play = e.target.closest('[data-clip]');
+    if (play) { playClip(play.dataset.clip, 1, play); return; }
+    const opt = e.target.closest('.tale-opt');
+    if (!opt) return;
+    const qBox = opt.closest('.tale-q');
+    if (!qBox || qBox.dataset.done) return;
+    const q = t.quiz[Number(qBox.dataset.q)];
+    const ok = Number(opt.dataset.oi) === q.answer;
+    qBox.dataset.done = '1';
+    $$('.tale-opt', qBox).forEach(b => { b.disabled = true; });
+    opt.classList.add(ok ? 'correct' : 'wrong');
+    if (!ok) $(`.tale-opt[data-oi="${q.answer}"]`, qBox).classList.add('correct');
+    const fb = $('.quiz-feedback', qBox);
+    fb.textContent = ok ? 'Correct.' : 'The correct answer is marked.';
+    fb.classList.toggle('bad', !ok);
+    score.answered++;
+    if (ok) score.correct++;
+    scoreLine();
+  });
+  scoreLine();
+}
+
 /* ---------------- lessons ---------------- */
 const lessonKey = id => `mmk:lesson:${id}`;
 
@@ -952,4 +1120,6 @@ document.addEventListener('DOMContentLoaded', () => {
   renderStory();
   renderLevels();
   renderLesson();
+  renderTales();
+  renderTale();
 });
