@@ -109,6 +109,35 @@ Teacher note: A szöveg egyszerű, jól illusztrálja a birtokos szerkezetet és
 
 Teacher note: Ez a rövid mesébe bevezető szókincset és egyszerű jelen idejű szerkezeteket ad, de figyelj a helyes igék használatára.
 
+## Sources checked for the best-known titles
+
+Plot beats for the titles with a documented canonical version were checked against these pages before the A1 rewrite; the retellings are original simplifications, not transcriptions.
+
+- A csodaszarvas: https://hu.wikipedia.org/wiki/Csodaszarvas
+- Az okos lány: https://nepmese.hu/index.php/mesetar/forras-helye/magyar/az-okos-leany
+- A kiskakas gyémánt félkrajcárja: https://mek.oszk.hu/02100/02115/html/3-521.html
+- Az aranymadár: https://nepmese.hu/index.php/mesetar/mesek/az-aranymadar
+- Az aranytollú madár: https://meselekneked.hu/nepmesek/magyar-nepmesek/az-aranytollu-madar-magyar-nepmese
+- Az aranyszőrű bárány: https://nepmese.hu/index.php/mesetar/mesek/varazs-mesek/az-aranyszoru-barany
+- A sómalom: https://hu.wikipedia.org/wiki/S%C3%B3malom
+- Az égig érő fa: https://mek.oszk.hu/02100/02115/html/2-1148.html
+- A farkas és a daru: https://hu.wikipedia.org/wiki/Aisz%C3%B3posz
+- A favágó és a fejsze: https://hu.wikipedia.org/wiki/Aisz%C3%B3posz
+- A tyúk és az aranytojás: https://hu.wikipedia.org/wiki/Aisz%C3%B3posz
+- A teknős és a sas: https://hu.wikipedia.org/wiki/Aisz%C3%B3posz
+- A béka és az ökör: https://hu.wikipedia.org/wiki/Aisz%C3%B3posz
+
+## Review of the six flags still in the table
+
+Three flags are grader over-corrections, not errors in the text, so the text stays as written. One was a real spelling error and is fixed. Two are style preferences and were left alone.
+
+- A medve és a méhek: "Van neki egy nagy fája." is correct Hungarian; the possessive suffix already carries "his", and "neki" is optional emphasis.
+- A kígyó és a paraszt: "A kígyó a parasztba harap." is grammatical; "harap" regularly takes -ba/-be (a kutyába harap). "Megharapja a parasztot" is more common, so this is a style call.
+- A hangya és a galamb: "Most van egy barátja." is correct; the possessed form makes "neki" unnecessary.
+- Az aranymadár: real error, fixed. The line is now "Egy arany toll esik a földre." and the clip was re-recorded.
+- A hétfejű sárkány: "A hét fej nagyon nagy." is correct; a numeral subject takes a singular predicate in Hungarian. The grader applied English agreement.
+- A ravasz róka: "A farka a jéghez fagy." passes; "odafagy a jéghez" is more idiomatic, kept as is for A1 brevity.
+
 ## Known limits
 
 - The grader is a model, not a person. Scores are consistent but not a substitute for a native review of the final set.
