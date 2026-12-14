@@ -153,6 +153,8 @@ h2.section{font-size:24px;font-weight:600;margin:30px 0 6px}
 /* quiz */
 .quiz{background:var(--paper-2);border:1px solid var(--line);border-radius:var(--radius);padding:22px;box-shadow:var(--shadow)}
 .quiz-q{font-weight:600;margin:0 0 14px}
+.quiz-q-hu{display:block}
+.quiz-q-en{display:block;margin-top:2px;font-size:13px;line-height:1.35;color:#6f6247;font-style:italic}
 .quiz-q .hint{font-weight:400;color:var(--ink-soft);font-size:16px;display:block;margin-top:4px}
 .options{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:12px}
 .option{

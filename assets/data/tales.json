@@ -101,6 +101,8 @@
   "quiz": [
    {
     "q": "Where does the wind carry the king's daughter?",
+    "q_hu": "Hová repíti a szél a leányt?",
+    "q_en": "Where does the wind carry the girl?",
     "options": [
      "a fa tetejére",
      "a király udvarába",
@@ -110,6 +112,8 @@
    },
    {
     "q": "Who waits at the top of the tree?",
+    "q_hu": "Ki vár a fa tetején?",
+    "q_en": "Who waits at the top of the tree?",
     "options": [
      "egy vitéz",
      "egy király",
@@ -119,6 +123,8 @@
    },
    {
     "q": "What does the brave boy have?",
+    "q_hu": "Mije van a fiúnak?",
+    "q_en": "What does the boy have?",
     "options": [
      "egy gyors lova",
      "egy nagy kardja",
@@ -128,12 +134,15 @@
    },
    {
     "q": "Who defeats the dragon?",
+    "q_hu": "Ki legyőzi a sárkányt?",
+    "q_en": "Who defeats the dragon?",
     "options": [
      "a király",
      "a kondáslegény",
      "a vitéz"
     ],
-    "answer": 1
+    "answer": 1,
+    "note": "Correct answer not among options."
    }
   ],
   "video": {
@@ -271,6 +280,8 @@
   "quiz": [
    {
     "q": "What is the young shepherd's eye like?",
+    "q_hu": "Milyen a juhász szeme?",
+    "q_en": "What is the shepherd's eye like?",
     "options": [
      "olyan, mint egy csillag",
      "olyan, mint a nap",
@@ -280,6 +291,8 @@
    },
    {
     "q": "Who says „Adj Isten egészségére",
+    "q_hu": "Ki mondja: „Adj Isten egészséget!”?",
+    "q_en": "Who says “Adj Isten egészséget!”?",
     "options": [
      "a juhász",
      "az egész ország",
@@ -289,6 +302,8 @@
    },
    {
     "q": "What does the shepherd ask for as a reward?",
+    "q_hu": "Mit kér a juhász jutalomként?",
+    "q_en": "What does the shepherd ask for as a reward?",
     "options": [
      "egy lovat",
      "aranyat",
@@ -298,6 +313,8 @@
    },
    {
     "q": "Where does the shepherd go?",
+    "q_hu": "Hova megy a juhász?",
+    "q_en": "Where does the shepherd go?",
     "options": [
      "a királyhoz",
      "a piacra",
@@ -441,6 +458,8 @@
   "quiz": [
    {
     "q": "What does the little daughter love her father like?",
+    "q_hu": "Mihez hasonlítja a lány a szeretetét?",
+    "q_en": "What does the girl compare her love to?",
     "options": [
      "mint a só",
      "mint a cukor",
@@ -450,6 +469,8 @@
    },
    {
     "q": "Where does the girl run?",
+    "q_hu": "Hová fut a lány?",
+    "q_en": "Where does the girl run?",
     "options": [
      "a palotába",
      "a tengerhez",
@@ -459,6 +480,8 @@
    },
    {
     "q": "Who finds the girl during the hunt?",
+    "q_hu": "Ki találja meg a lányt a vadászat közben?",
+    "q_en": "Who finds the girl during the hunt?",
     "options": [
      "Az öreg király",
      "Az ifjú király",
@@ -468,6 +491,8 @@
    },
    {
     "q": "Why is the food bad at the wedding?",
+    "q_hu": "Miért rossz az étel?",
+    "q_en": "Why is the food bad?",
     "options": [
      "Mert nincs benne cukor.",
      "Mert nincs benne só.",
@@ -611,6 +636,8 @@
   "quiz": [
    {
     "q": "What does the soldier put into the pot?",
+    "q_hu": "Mi kerül a fazékba?",
+    "q_en": "What goes into the pot?",
     "options": [
      "egy kő",
      "egy alma",
@@ -620,6 +647,8 @@
    },
    {
     "q": "Who gives the pot and the water?",
+    "q_hu": "Ki adja a fazekat és a vizet?",
+    "q_en": "Who gives the pot and the water?",
     "options": [
      "egy király",
      "egy öregasszony",
@@ -629,6 +658,8 @@
    },
    {
     "q": "What does the soldier ask for at the end?",
+    "q_hu": "Mit kér a katona a végén?",
+    "q_en": "What does the soldier ask for at the end?",
     "options": [
      "aranyat",
      "kenyeret",
@@ -638,6 +669,8 @@
    },
    {
     "q": "What is in the pot at the end?",
+    "q_hu": "Mi van a fazékban a végén?",
+    "q_en": "What is in the pot at the end?",
     "options": [
      "sok jó étel",
      "csak kő",
@@ -781,6 +814,8 @@
   "quiz": [
    {
     "q": "What does the shepherd have?",
+    "q_hu": "Mi van a pásztornak?",
+    "q_en": "What does the shepherd have?",
     "options": [
      "egy bárány",
      "egy ló",
@@ -790,6 +825,8 @@
    },
    {
     "q": "What is the city like?",
+    "q_hu": "Milyen színű a város?",
+    "q_en": "What colour is the city?",
     "options": [
      "fehér",
      "zöld",
@@ -799,6 +836,8 @@
    },
    {
     "q": "Who cries in the black city?",
+    "q_hu": "Ki nevet?",
+    "q_en": "Who laughs?",
     "options": [
      "a pásztor",
      "a királylány",
@@ -808,6 +847,8 @@
    },
    {
     "q": "What does the princess do at the end?",
+    "q_hu": "Mit csinál a királylány a végén?",
+    "q_en": "What does the princess do at the end?",
     "options": [
      "nevet",
      "sír",
@@ -951,15 +992,20 @@
   "quiz": [
    {
     "q": "What does the smallest son give to the frog?",
+    "q_hu": "Mit ad a legkisebb fiú a békának?",
+    "q_en": "What does the youngest son give to the frog?",
     "options": [
      "ételt",
      "aranyat",
      "vizet"
     ],
-    "answer": 0
+    "answer": 0,
+    "note": "English question uses ‘smallest’ instead of ‘youngest’"
    },
    {
     "q": "How many horses does the grateful frog give?",
+    "q_hu": "Hány lovat ad a hálás béka?",
+    "q_en": "How many horses does the grateful frog give?",
     "options": [
      "kettőt",
      "hármat",
@@ -969,15 +1015,20 @@
    },
    {
     "q": "What color is one of the horses?",
+    "q_hu": "Milyen színű a fehér ló?",
+    "q_en": "What color is the white horse?",
     "options": [
      "fehér",
      "kék",
      "zöld"
     ],
-    "answer": 0
+    "answer": 0,
+    "note": "Question ambiguous; not uniquely answered by given option"
    },
    {
     "q": "Who marries the son?",
+    "q_hu": "Ki veszi feleségül a fiút?",
+    "q_en": "Who marries the son?",
     "options": [
      "a béka",
      "a királykisasszony",
@@ -1121,6 +1172,8 @@
   "quiz": [
    {
     "q": "Where does the piglet live?",
+    "q_hu": "Hol él a kismalac?",
+    "q_en": "Where does the piglet live?",
     "options": [
      "egyedül az erdőben",
      "a városban",
@@ -1130,6 +1183,8 @@
    },
    {
     "q": "What does the piglet pour on the wolf?",
+    "q_hu": "Mit önt a kismalac a farkasra?",
+    "q_en": "What does the piglet pour on the wolf?",
     "options": [
      "hideg vizet",
      "forró vizet",
@@ -1139,6 +1194,8 @@
    },
    {
     "q": "Who does the burned wolf call?",
+    "q_hu": "Kit hív a megégett farkas?",
+    "q_en": "Who does the burned wolf call?",
     "options": [
      "a társait",
      "a kismalacot",
@@ -1148,6 +1205,8 @@
    },
    {
     "q": "What is the wolf like in the story?",
+    "q_hu": "Milyen a farkas a történet végén?",
+    "q_en": "What is the wolf like at the end of the story?",
     "options": [
      "gyáva",
      "bátor",
@@ -1291,6 +1350,8 @@
   "quiz": [
    {
     "q": "What does the poor man find in the forest?",
+    "q_hu": "Mit talál a szegény ember az erdőben?",
+    "q_en": "What does the poor man find in the forest?",
     "options": [
      "egy varjút",
      "egy kenyeret",
@@ -1300,6 +1361,8 @@
    },
    {
     "q": "Where is the mysterious writing?",
+    "q_hu": "Hol van a titokzatos írás?",
+    "q_en": "Where is the mysterious writing?",
     "options": [
      "a fa alatt",
      "a varjú szárnyai alatt",
@@ -1309,6 +1372,8 @@
    },
    {
     "q": "Who reads the mysterious writing?",
+    "q_hu": "Ki olvassa el az írást?",
+    "q_en": "Who reads the mysterious writing?",
     "options": [
      "a király",
      "a gyerekek",
@@ -1318,6 +1383,8 @@
    },
    {
     "q": "What do the hungry children take from the pan?",
+    "q_hu": "Mit vesznek ki a gyerekek?",
+    "q_en": "What do the hungry children take out?",
     "options": [
      "a pénzt",
      "a szívet és a májat",
@@ -1461,6 +1528,8 @@
   "quiz": [
    {
     "q": "What does the poor man have at the start?",
+    "q_hu": "Mi van a szegény embernek?",
+    "q_en": "What does the poor man have?",
     "options": [
      "két kicsi ökör",
      "egy ló",
@@ -1470,6 +1539,8 @@
    },
    {
     "q": "What does the prince give him?",
+    "q_hu": "Mit ad a királyfi a szegény embernek?",
+    "q_en": "What does the prince give the poor man?",
     "options": [
      "egy botot",
      "egy kalapot",
@@ -1479,6 +1550,8 @@
    },
    {
     "q": "What comes from the mill?",
+    "q_hu": "Mi jön a malomból?",
+    "q_en": "What comes from the mill?",
     "options": [
      "sok víz",
      "sok arany",
@@ -1488,6 +1561,8 @@
    },
    {
     "q": "Who saves the country?",
+    "q_hu": "Mi menti meg az országot?",
+    "q_en": "What saves the country?",
     "options": [
      "a királyúrfi",
      "a malom, a bot és a kalap",
@@ -1631,6 +1706,8 @@
   "quiz": [
    {
     "q": "What does the broom give?",
+    "q_hu": "Mit ad a seprű?",
+    "q_en": "What does the broom give?",
     "options": [
      "arany fonalat",
      "ezüst fonalat",
@@ -1640,6 +1717,8 @@
    },
    {
     "q": "Who helps the girl?",
+    "q_hu": "Ki segít a lánynak?",
+    "q_en": "Who helps the girl?",
     "options": [
      "a király",
      "a királyné",
@@ -1649,6 +1728,8 @@
    },
    {
     "q": "How does the queen feel?",
+    "q_hu": "Hogyan érzi magát a királyné?",
+    "q_en": "How does the queen feel?",
     "options": [
      "boldog",
      "szomorú",
@@ -1658,12 +1739,15 @@
    },
    {
     "q": "What are the devil and the queen at the end?",
+    "q_hu": "Mi lesznek az ördög és a királyné?",
+    "q_en": "What will the devil and the queen become?",
     "options": [
      "szurok",
      "kő",
      "víz"
     ],
-    "answer": 0
+    "answer": 0,
+    "note": "Incorrect interrogative form (Mik → Mi)"
    }
   ],
   "video": {
@@ -1801,6 +1885,8 @@
   "quiz": [
    {
     "q": "What is wrong with the king's daughter?",
+    "q_hu": "Milyen a király leánya?",
+    "q_en": "What is the king's daughter like?",
     "options": [
      "A lány sánta.",
      "A lány óriás.",
@@ -1810,6 +1896,8 @@
    },
    {
     "q": "Who guards the golden bell?",
+    "q_hu": "Ki őrzi a csengőt?",
+    "q_en": "Who guards the bell?",
     "options": [
      "A király",
      "Egy óriás",
@@ -1819,6 +1907,8 @@
    },
    {
     "q": "What is Bakarász's strength?",
+    "q_hu": "Mi Bakarász ereje?",
+    "q_en": "What is Bakarász's strength?",
     "options": [
      "Az arany",
      "A szakáll",
@@ -1828,6 +1918,8 @@
    },
    {
     "q": "What heals the girl in the end?",
+    "q_hu": "Mi gyógyítja a lányt?",
+    "q_en": "What heals the girl?",
     "options": [
      "Az óriás",
      "Bakarasz",
@@ -1971,6 +2063,8 @@
   "quiz": [
    {
     "q": "How many flies land on the tailor's table?",
+    "q_hu": "Hány légy száll az asztalára?",
+    "q_en": "How many flies land on the tailor's table?",
     "options": [
      "hat",
      "nyolc",
@@ -1980,6 +2074,8 @@
    },
    {
     "q": "What is on the belt?",
+    "q_hu": "Mi van az övön?",
+    "q_en": "What is on the belt?",
     "options": [
      "arany",
      "felirat",
@@ -1989,6 +2085,8 @@
    },
    {
     "q": "Who is in the forest?",
+    "q_hu": "Ki van az erdőben?",
+    "q_en": "Who is in the forest?",
     "options": [
      "ördög",
      "király",
@@ -1998,6 +2096,8 @@
    },
    {
     "q": "What does the devil give the tailor?",
+    "q_hu": "Mit ad az ördög a szabónak?",
+    "q_en": "What does the devil give the tailor?",
     "options": [
      "egy lovat",
      "egy házat",
@@ -2141,6 +2241,8 @@
   "quiz": [
    {
     "q": "What does the father ask his sons to bring?",
+    "q_hu": "Mit kér az apa a fiaitól?",
+    "q_en": "What does the father ask his sons for?",
     "options": [
      "szép virágot és kendőt",
      "aranyat és lovat",
@@ -2150,6 +2252,8 @@
    },
    {
     "q": "Who helps the youngest son?",
+    "q_hu": "Ki segít a legkisebb fiúnak?",
+    "q_en": "Who helps the youngest son?",
     "options": [
      "a király",
      "a vén banya",
@@ -2159,6 +2263,8 @@
    },
    {
     "q": "What does the witch turn into?",
+    "q_hu": "Mi lesz a banya a végén?",
+    "q_en": "What does the witch become in the end?",
     "options": [
      "macskát",
      "virágot",
@@ -2168,6 +2274,8 @@
    },
    {
     "q": "How many sons does the poor man have?",
+    "q_hu": "Hány fia van a szegény embernek?",
+    "q_en": "How many sons does the poor man have?",
     "options": [
      "kettő",
      "négy",
@@ -2311,6 +2419,8 @@
   "quiz": [
    {
     "q": "What does the king eat every day?",
+    "q_hu": "Mit eszik a király minden nap?",
+    "q_en": "What does the king eat every day?",
     "options": [
      "kenyeret",
      "csirkét",
@@ -2320,6 +2430,8 @@
    },
    {
     "q": "Who runs away?",
+    "q_hu": "Ki szökik meg?",
+    "q_en": "Who runs away?",
     "options": [
      "a király",
      "a szakács",
@@ -2329,6 +2441,8 @@
    },
    {
     "q": "Who has bread?",
+    "q_hu": "Kinek van kenyere?",
+    "q_en": "Who has bread?",
     "options": [
      "a szakács",
      "a király",
@@ -2338,6 +2452,8 @@
    },
    {
     "q": "Where is the bread always?",
+    "q_hu": "Hol van mindig a kenyér?",
+    "q_en": "Where is the bread always?",
     "options": [
      "az asztalon",
      "a zsákban",
@@ -2481,6 +2597,8 @@
   "quiz": [
    {
     "q": "What does the water bring one night?",
+    "q_hu": "Mit hoz a víz egy éjszakán?",
+    "q_en": "What does the water bring one night?",
     "options": [
      "egy kis koporsót",
      "egy nagy halat",
@@ -2490,6 +2608,8 @@
    },
    {
     "q": "What is inside the coffin?",
+    "q_hu": "Mi van a koporsóban?",
+    "q_en": "What is inside the coffin?",
     "options": [
      "egy csecsemő",
      "egy király",
@@ -2499,6 +2619,8 @@
    },
    {
     "q": "What is the foal really?",
+    "q_hu": "Mi a csikó valójában?",
+    "q_en": "What really is the foal?",
     "options": [
      "egyszerű ló",
      "táltos",
@@ -2508,6 +2630,8 @@
    },
    {
     "q": "Who does Jancsi save with the táltos?",
+    "q_hu": "Kit ment meg Jancsi a táltossal?",
+    "q_en": "Who does Jancsi save with the táltos?",
     "options": [
      "az anyját",
      "a királyt",
@@ -2651,6 +2775,8 @@
   "quiz": [
    {
     "q": "Where does the green king live?",
+    "q_hu": "Hol lakik a zöld király?",
+    "q_en": "Where does the green king live?",
     "options": [
      "A réten.",
      "A városban.",
@@ -2660,6 +2786,8 @@
    },
    {
     "q": "What does the witch send to the meadow?",
+    "q_hu": "Mit küld a boszorkány a rétre?",
+    "q_en": "What does the witch send to the meadow?",
     "options": [
      "A barátait.",
      "A seregét.",
@@ -2669,6 +2797,8 @@
    },
    {
     "q": "Who guards the tent?",
+    "q_hu": "Ki őrzi a sátrat?",
+    "q_en": "Who guards the tent?",
     "options": [
      "Egy pásztor.",
      "Egy barát.",
@@ -2678,6 +2808,8 @@
    },
    {
     "q": "What defeats the soldiers and the witch?",
+    "q_hu": "Mi legyőzi a katonákat és a boszorkányt?",
+    "q_en": "What defeats the soldiers and the witch?",
     "options": [
      "A kard.",
      "A ló.",
@@ -2821,6 +2953,8 @@
   "quiz": [
    {
     "q": "What does the old woman have?",
+    "q_hu": "Mi van az öregasszonynál?",
+    "q_en": "What does the old woman have?",
     "options": [
      "egy ló",
      "egy csodasíp",
@@ -2830,6 +2964,8 @@
    },
    {
     "q": "Who wins the competition?",
+    "q_hu": "Ki nyeri a versenyt?",
+    "q_en": "Who wins the competition?",
     "options": [
      "az öregasszony",
      "a király",
@@ -2839,6 +2975,8 @@
    },
    {
     "q": "What does the boy become?",
+    "q_hu": "Mi lesz a fiú?",
+    "q_en": "What does the boy become?",
     "options": [
      "nyúlpásztor",
      "pék",
@@ -2848,6 +2986,8 @@
    },
    {
     "q": "How is the princess at the end?",
+    "q_hu": "Hogyan érzi magát a királylány a végén?",
+    "q_en": "How does the princess feel at the end?",
     "options": [
      "mérges",
      "szomorú",
@@ -2991,15 +3131,20 @@
   "quiz": [
    {
     "q": "What does the cat do to every pot?",
+    "q_hu": "Mit tesz a macska minden edénybe?",
+    "q_en": "What does the cat do to every pot?",
     "options": [
      "beleüti az orrát",
      "elmosogatja",
      "összetöri"
     ],
-    "answer": 0
+    "answer": 0,
+    "note": "preposition should be 'edénybe'"
    },
    {
     "q": "Whom does the cat meet on the road?",
+    "q_hu": "Kit talál a macska az úton?",
+    "q_en": "Whom does the cat meet on the road?",
     "options": [
      "egy kutyát",
      "egy rókát",
@@ -3009,6 +3154,8 @@
    },
    {
     "q": "What is the cat's new name?",
+    "q_hu": "Mi a macska új neve?",
+    "q_en": "What is the cat's new name?",
     "options": [
      "Kacor király",
      "Vackor király",
@@ -3018,6 +3165,8 @@
    },
    {
     "q": "How is every dinner?",
+    "q_hu": "Milyen a vacsora?",
+    "q_en": "How is every dinner?",
     "options": [
      "kicsi",
      "bőséges",
@@ -3161,6 +3310,8 @@
   "quiz": [
    {
     "q": "What color is the pig?",
+    "q_hu": "Milyen színű a malac?",
+    "q_en": "What colour is the pig?",
     "options": [
      "fehér",
      "piros",
@@ -3170,6 +3321,8 @@
    },
    {
     "q": "Where does Pirosmalac go like a child?",
+    "q_hu": "Hová jár Pirosmalac, mint egy gyerek?",
+    "q_en": "Where does Pirosmalac go like a child?",
     "options": [
      "munkába",
      "piacra",
@@ -3179,6 +3332,8 @@
    },
    {
     "q": "Who burns the skin?",
+    "q_hu": "Ki égeti el a bőrt?",
+    "q_en": "Who burns the skin?",
     "options": [
      "az anyós",
      "a fiú",
@@ -3188,6 +3343,8 @@
    },
    {
     "q": "What does the pig become?",
+    "q_hu": "Mi lesz a malacból?",
+    "q_en": "What does the pig become?",
     "options": [
      "egy kutya",
      "egy madár",
@@ -3331,6 +3488,8 @@
   "quiz": [
    {
     "q": "What heals the sick prince?",
+    "q_hu": "Mi gyógyítja a királyfit?",
+    "q_en": "What heals the sick prince?",
     "options": [
      "A levél és a víz",
      "Az aranybornyú",
@@ -3340,6 +3499,8 @@
    },
    {
     "q": "Who has a golden calf?",
+    "q_hu": "Kinek van aranybornyúja?",
+    "q_en": "Who has a golden calf?",
     "options": [
      "A király",
      "A kovács",
@@ -3349,6 +3510,8 @@
    },
    {
     "q": "Who does the princess marry?",
+    "q_hu": "A királylány kivel házasodik?",
+    "q_en": "Who does the princess marry?",
     "options": [
      "A kovácsot",
      "A szomszéd ország királyfit",
@@ -3358,6 +3521,8 @@
    },
    {
     "q": "What does the boy see in the golden calf?",
+    "q_hu": "A fiú mit lát az aranybornyúban?",
+    "q_en": "What does the boy see in the golden calf?",
     "options": [
      "egy szép lányt",
      "egy kincset",
@@ -3501,6 +3666,8 @@
   "quiz": [
    {
     "q": "Who goes to the old shepherd?",
+    "q_hu": "Ki megy az öreg pásztorhoz?",
+    "q_en": "Who goes to the old shepherd?",
     "options": [
      "A király",
      "A hajdúk",
@@ -3510,6 +3677,8 @@
    },
    {
     "q": "What is missing from the table?",
+    "q_hu": "Mi hiányzik az asztalon?",
+    "q_en": "What is missing from the table?",
     "options": [
      "leves",
      "ajándék",
@@ -3519,6 +3688,8 @@
    },
    {
     "q": "What does the shepherd use instead of a spoon?",
+    "q_hu": "Mit használ a pásztor kanál helyett?",
+    "q_en": "What does the shepherd use instead of a spoon?",
     "options": [
      "A kenyér héja",
      "A palota",
@@ -3528,6 +3699,8 @@
    },
    {
     "q": "Who does not eat the spoon?",
+    "q_hu": "Ki nem eszi meg a kanalat?",
+    "q_en": "Who does not eat the spoon?",
     "options": [
      "A pásztor",
      "A vendégek",
@@ -3671,6 +3844,8 @@
   "quiz": [
    {
     "q": "Where does the woodcutter find the fiddle?",
+    "q_hu": "Hol találja a favágó a hegedűt?",
+    "q_en": "Where does the woodcutter find the fiddle?",
     "options": [
      "az erdőben",
      "a városban",
@@ -3680,6 +3855,8 @@
    },
    {
     "q": "How many daughters does the king have?",
+    "q_hu": "Hány lánya van a királynak?",
+    "q_en": "How many daughters does the king have?",
     "options": [
      "kettő",
      "három",
@@ -3689,6 +3866,8 @@
    },
    {
     "q": "What does the fiddle sing?",
+    "q_hu": "Mit énekel a hegedű?",
+    "q_en": "What does the fiddle sing?",
     "options": [
      "vidám éneket",
      "szomorú éneket",
@@ -3698,6 +3877,8 @@
    },
    {
     "q": "Who hides the little girl in the fiddle?",
+    "q_hu": "Ki rejti el a kicsi lányt a hegedűbe?",
+    "q_en": "Who hides the little girl in the fiddle?",
     "options": [
      "a rossz lányok",
      "a favágó",
@@ -3841,6 +4022,8 @@
   "quiz": [
    {
     "q": "What does the devil give Matthias?",
+    "q_hu": "Mit ad az ördög Mátyásnak?",
+    "q_en": "What does the devil give Matthias?",
     "options": [
      "sok aranyat",
      "sok kenyeret",
@@ -3850,6 +4033,8 @@
    },
    {
     "q": "Where does Matthias meet the devil?",
+    "q_hu": "Hol találkozik Mátyás az ördöggel?",
+    "q_en": "Where does Matthias meet the devil?",
     "options": [
      "a házban",
      "az erdőben",
@@ -3859,6 +4044,8 @@
    },
    {
     "q": "Where does Matthias sit at the end?",
+    "q_hu": "Hol ül Mátyás?",
+    "q_en": "Where does Matthias sit?",
     "options": [
      "a pokolban",
      "az erdőben",
@@ -3868,6 +4055,8 @@
    },
    {
     "q": "What is Matthias like at the start of the story?",
+    "q_hu": "Milyen Mátyás?",
+    "q_en": "What is Matthias like at the start?",
     "options": [
      "gazdag",
      "éhes",
@@ -4011,6 +4200,8 @@
   "quiz": [
    {
     "q": "Who dies in the tale?",
+    "q_hu": "Ki hal meg a mesében?",
+    "q_en": "Who dies in the story?",
     "options": [
      "Az özvegyasszony",
      "A király",
@@ -4020,6 +4211,8 @@
    },
    {
     "q": "What is the girl like?",
+    "q_hu": "Milyen két tulajdonsága van a lánynak?",
+    "q_en": "What two qualities does the girl have?",
     "options": [
      "A lány rest és ravasz",
      "A lány szorgalmas",
@@ -4029,6 +4222,8 @@
    },
    {
     "q": "Who sells the castle?",
+    "q_hu": "Ki adja el a kastélyt?",
+    "q_en": "Who sells the castle?",
     "options": [
      "A király",
      "A lány",
@@ -4038,6 +4233,8 @@
    },
    {
     "q": "How many windows does the castle have?",
+    "q_hu": "Melyik mondat említi a napot?",
+    "q_en": "Which sentence mentions the day?",
     "options": [
      "Annyi ablaka van, ahány nap",
      "Annyi ablaka van, ahány hét",
@@ -4181,6 +4378,8 @@
   "quiz": [
    {
     "q": "What animal does King Matthias have?",
+    "q_hu": "Minek van a Mátyás királynak?",
+    "q_en": "What does King Matthias have?",
     "options": [
      "egy bárány",
      "egy kutya",
@@ -4190,6 +4389,8 @@
    },
    {
     "q": "What is the lamb like?",
+    "q_hu": "Milyen színű a bárány?",
+    "q_en": "What colour is the lamb?",
     "options": [
      "fehér",
      "arany",
@@ -4199,6 +4400,8 @@
    },
    {
     "q": "Who takes the skin from the shepherd?",
+    "q_hu": "Ki kap egy bőrt?",
+    "q_en": "Who receives a skin?",
     "options": [
      "a juhász",
      "Mátyás király",
@@ -4208,6 +4411,8 @@
    },
    {
     "q": "What does the shepherd do at the end?",
+    "q_hu": "Mit tesz a juhász a végén?",
+    "q_en": "What does the shepherd do at the end?",
     "options": [
      "igazat mond",
      "hazudik",
@@ -4351,6 +4556,8 @@
   "quiz": [
    {
     "q": "Who is afraid of the dragon?",
+    "q_hu": "Ki fél a sárkánytól?",
+    "q_en": "Who is afraid of the dragon?",
     "options": [
      "A birka és a juhász",
      "A király fia",
@@ -4360,6 +4567,8 @@
    },
    {
     "q": "How many sons does the poor man have?",
+    "q_hu": "Hány fia van a szegény embernek?",
+    "q_en": "How many sons does the poor man have?",
     "options": [
      "kettő",
      "három",
@@ -4369,21 +4578,27 @@
    },
    {
     "q": "Which son goes to the king?",
+    "q_hu": "Melyik fiú hoz áldozatot a királynak?",
+    "q_en": "Which son brings a sacrifice to the king?",
     "options": [
      "Az apa",
      "A legnagyobb fiú",
      "A legkisebb fiú"
     ],
-    "answer": 2
+    "answer": 2,
+    "note": "multiple sons could be correct"
    },
    {
     "q": "What does the youngest son give to the king?",
+    "q_hu": "Mit ígér a legkisebb fiú a királynak?",
+    "q_en": "What does the youngest son promise the king?",
     "options": [
      "egy lovat",
      "egy ígéretet",
      "egy birkát"
     ],
-    "answer": 1
+    "answer": 1,
+    "note": "options did not match original question"
    }
   ],
   "video": {
@@ -4521,6 +4736,8 @@
   "quiz": [
    {
     "q": "Who gives the lamb to the bootmaker?",
+    "q_hu": "Ki adja a bárányt a csizmadiának?",
+    "q_en": "Who gives the lamb to the bootmaker?",
     "options": [
      "A Szélkirály",
      "A barátja",
@@ -4530,6 +4747,8 @@
    },
    {
     "q": "What does the lamb give?",
+    "q_hu": "Mit ad a bárány?",
+    "q_en": "What does the lamb give?",
     "options": [
      "vizet",
      "kenyeret",
@@ -4539,15 +4758,20 @@
    },
    {
     "q": "What does the friend do with the lamb?",
+    "q_hu": "Mit csinál a barátja a báránnyal?",
+    "q_en": "What does the friend do with the lamb?",
     "options": [
      "eladja a bárányt",
      "elcseréli a bárányt",
      "megfogja a bárányt"
     ],
-    "answer": 1
+    "answer": 1,
+    "note": "awkward phrasing \"a bárány helyett\""
    },
    {
     "q": "What does the Wind King give the second time?",
+    "q_hu": "Mit ad a Szélkirály másodszor?",
+    "q_en": "What does the Wind King give the second time?",
     "options": [
      "egy abroszt és egy botot",
      "egy arany bárányt",
@@ -4691,15 +4915,20 @@
   "quiz": [
    {
     "q": "Who walks the country in beggar clothes?",
+    "q_hu": "Ki járja az országot koldusruhában?",
+    "q_en": "Who travels around the country in beggar clothes?",
     "options": [
      "Jézus és Péter",
      "A szolgáló",
      "A pulikutya"
     ],
-    "answer": 0
+    "answer": 0,
+    "note": "Unnatural English phrasing"
    },
    {
     "q": "What does the child get?",
+    "q_hu": "Mit kap a gyerek?",
+    "q_en": "What does the child get?",
     "options": [
      "Semmit nem kap.",
      "Csak kenyeret kap.",
@@ -4709,6 +4938,8 @@
    },
    {
     "q": "What does the puli dog do?",
+    "q_hu": "Mit tesz a pulikutya?",
+    "q_en": "What does the puli dog do?",
     "options": [
      "Elviszi a gyereket.",
      "Mindenhova követi a fiút.",
@@ -4718,10 +4949,12 @@
    },
    {
     "q": "What happens at the end?",
+    "q_hu": "Mit talál meg a fiú?",
+    "q_en": "What does the boy find?",
     "options": [
-     "A fiú megtalálja az igazi szüleit.",
-     "A szolgáló visszaviszi a gyereket.",
-     "A gazda eladja a házat."
+     "az igazi szüleit",
+     "a pulikutyáját",
+     "az aranyát"
     ],
     "answer": 0
    }
@@ -4861,6 +5094,8 @@
   "quiz": [
    {
     "q": "What is in the fire?",
+    "q_hu": "Mi van a tűzben?",
+    "q_en": "What is in the fire?",
     "options": [
      "egy kis kígyó",
      "egy madár",
@@ -4870,6 +5105,8 @@
    },
    {
     "q": "What is one gift?",
+    "q_hu": "Mi az egyik ajándék?",
+    "q_en": "What is one of the gifts?",
     "options": [
      "a Kígyókirály",
      "egy tarisznya pénz",
@@ -4879,6 +5116,8 @@
    },
    {
     "q": "What does the boy choose?",
+    "q_hu": "Mit választ a legény?",
+    "q_en": "What does the boy choose?",
     "options": [
      "a pénzt",
      "a tarisznyát",
@@ -4888,6 +5127,8 @@
    },
    {
     "q": "What does the boy find?",
+    "q_hu": "Mit talál a legény?",
+    "q_en": "What does the boy find?",
     "options": [
      "a Kígyókirályt",
      "két madarat",
@@ -5031,6 +5272,8 @@
   "quiz": [
    {
     "q": "How many sons does the rich man have?",
+    "q_hu": "Hány fia van a gazdag embernek?",
+    "q_en": "How many sons does the rich man have?",
     "options": [
      "három",
      "kettő",
@@ -5040,6 +5283,8 @@
    },
    {
     "q": "Who says hell waits for the rich man?",
+    "q_hu": "Ki mondja, hogy a pokol vár rá?",
+    "q_en": "Who says that hell waits for him?",
     "options": [
      "a fia",
      "a pap",
@@ -5049,15 +5294,20 @@
    },
    {
     "q": "What does the father give away?",
+    "q_hu": "Mit ad az apa?",
+    "q_en": "What does the father give away?",
     "options": [
      "a házat",
      "a munkáját",
      "minden pénzét"
     ],
-    "answer": 2
+    "answer": 2,
+    "note": "Awkward phrasing"
    },
    {
     "q": "Who becomes rich at the end?",
+    "q_hu": "Ki lesz gazdag a végén?",
+    "q_en": "Who becomes rich at the end?",
     "options": [
      "a fiúk",
      "a pap",
@@ -5201,6 +5451,8 @@
   "quiz": [
    {
     "q": "What is the princess's shoe made of?",
+    "q_hu": "Miből készült a cipő?",
+    "q_en": "What is the shoe made of?",
     "options": [
      "bolha bőréből",
      "macska szőréből",
@@ -5210,15 +5462,20 @@
    },
    {
     "q": "Who finds out the secret, dressed as a beggar?",
+    "q_hu": "Ki fedezi fel a titkot koldusként?",
+    "q_en": "Who discovers the secret while dressed as a beggar?",
     "options": [
      "egy szolga",
      "egy herceg",
      "a király"
     ],
-    "answer": 1
+    "answer": 1,
+    "note": "Awkward phrasing; use 'koldusként'"
    },
    {
     "q": "How does the prince dress?",
+    "q_hu": "Hogyan öltözik a herceg?",
+    "q_en": "How does the prince dress?",
     "options": [
      "papként",
      "lovagként",
@@ -5228,6 +5485,8 @@
    },
    {
     "q": "How does the princess live after the wedding?",
+    "q_hu": "Hogyan él a lány a házasság után?",
+    "q_en": "How does the girl live after the marriage?",
     "options": [
      "királynőként él",
      "szegény asszonyként dolgozik",
@@ -5371,6 +5630,8 @@
   "quiz": [
    {
     "q": "What animals does the poor man have?",
+    "q_hu": "Milyen állatai vannak a szegény embernek?",
+    "q_en": "What animals does the poor man have?",
     "options": [
      "egy lova, egy báránya és egy disznója",
      "egy kutyája és egy macskája",
@@ -5380,6 +5641,8 @@
    },
    {
     "q": "When do the animals go out to the forest?",
+    "q_hu": "Mikor mennek ki az állatok az erdőbe?",
+    "q_en": "When do the animals go out to the forest?",
     "options": [
      "Tavasszal",
      "Télen",
@@ -5389,15 +5652,20 @@
    },
    {
     "q": "When will the animals be fat?",
+    "q_hu": "Mikor lesz kövér a ló, a bárány és a disznó?",
+    "q_en": "When will the horse, sheep and pig be fat?",
     "options": [
      "Nyáron",
      "Ősszel",
      "Tavasszal"
     ],
-    "answer": 1
+    "answer": 1,
+    "note": "Missing articles, unnatural phrasing"
    },
    {
     "q": "What does the man kill the wolf with?",
+    "q_hu": "Mivel üti meg az ember a farkast?",
+    "q_en": "What does the man kill the wolf with?",
     "options": [
      "kés",
      "fejsze",
@@ -5541,15 +5809,20 @@
   "quiz": [
    {
     "q": "What does the little rooster do at the hedge?",
+    "q_hu": "Mit csinál a kis kakas a sövény mellett?",
+    "q_en": "What does the little rooster do by the hedge?",
     "options": [
      "alszik",
      "kapirgál",
      "énekel"
     ],
-    "answer": 1
+    "answer": 1,
+    "note": "Unnatural preposition \"at\" replaced"
    },
    {
     "q": "What is in the well?",
+    "q_hu": "Mi van a kútban?",
+    "q_en": "What is in the well?",
     "options": [
      "víz",
      "vér",
@@ -5559,6 +5832,8 @@
    },
    {
     "q": "Who cuts off his beautiful beard?",
+    "q_hu": "Ki vágja le a szép szakállát?",
+    "q_en": "Who cuts off his beautiful beard?",
     "options": [
      "Az apa",
      "A katona",
@@ -5568,12 +5843,15 @@
    },
    {
     "q": "Who stops the young man at the oxen?",
+    "q_hu": "Ki állítja meg a legényt?",
+    "q_en": "Who stops the young man by the oxen?",
     "options": [
      "A szolgálólány",
      "A katona",
      "Az őz"
     ],
-    "answer": 1
+    "answer": 1,
+    "note": "Unnatural preposition \"at\" replaced"
    }
   ],
   "video": {
@@ -5711,6 +5989,8 @@
   "quiz": [
    {
     "q": "What is suddenly in the pot?",
+    "q_hu": "Mi van hirtelen a fazékban?",
+    "q_en": "What is suddenly in the pot?",
     "options": [
      "arany",
      "kenyér",
@@ -5720,6 +6000,8 @@
    },
    {
     "q": "Who becomes greedy?",
+    "q_hu": "Ki lesz hamar kapzsi?",
+    "q_en": "Who becomes greedy quickly?",
     "options": [
      "a fazék",
      "a bot",
@@ -5729,6 +6011,8 @@
    },
    {
     "q": "What does the greedy stick take away?",
+    "q_hu": "Mit visz el a kapzsi bot?",
+    "q_en": "What does the greedy stick take away?",
     "options": [
      "a kenyeret",
      "a fazekat",
@@ -5738,6 +6022,8 @@
    },
    {
     "q": "What does the stick get at the end?",
+    "q_hu": "Mit kap a bot a végén?",
+    "q_en": "What does the stick receive at the end?",
     "options": [
      "ajándékot",
      "büntetést",
@@ -5881,6 +6167,8 @@
   "quiz": [
    {
     "q": "How many kids does the goat have?",
+    "q_hu": "Hány gidája van a kecskének?",
+    "q_en": "How many kids does the goat have?",
     "options": [
      "hét",
      "három",
@@ -5890,6 +6178,8 @@
    },
    {
     "q": "Who eats the kids?",
+    "q_hu": "Ki eszi meg a gidákat?",
+    "q_en": "Who eats the kids?",
     "options": [
      "a kecske",
      "a farkas",
@@ -5899,6 +6189,8 @@
    },
    {
     "q": "What does the mother free the kids from?",
+    "q_hu": "Az anya honnan szabadítja ki a gidákat?",
+    "q_en": "From where does the mother free the kids?",
     "options": [
      "a házból",
      "a hasból",
@@ -5908,6 +6200,8 @@
    },
    {
     "q": "Where does the wolf drown?",
+    "q_hu": "Hol fullad meg a farkas?",
+    "q_en": "Where does the wolf drown?",
     "options": [
      "a házban",
      "a hasban",
@@ -6051,6 +6345,8 @@
   "quiz": [
    {
     "q": "Who wakes up in the morning?",
+    "q_hu": "Mi kel fel reggel?",
+    "q_en": "What wakes up in the morning?",
     "options": [
      "a hold",
      "a nap",
@@ -6060,6 +6356,8 @@
    },
    {
     "q": "What holds the boy captive?",
+    "q_hu": "Mi tartja fogva a fiút?",
+    "q_en": "What holds the boy captive?",
     "options": [
      "a sötétség",
      "a fény",
@@ -6069,6 +6367,8 @@
    },
    {
     "q": "How many golden oxen does the boy have?",
+    "q_hu": "Hány aranyökör van neki?",
+    "q_en": "How many golden oxen does the boy have?",
     "options": [
      "három",
      "egy",
@@ -6078,6 +6378,8 @@
    },
    {
     "q": "What does the boy do even today?",
+    "q_hu": "Mit csinál a fiú ma is?",
+    "q_en": "What does the boy do even today?",
     "options": [
      "alszik",
      "uralkodik",
@@ -6221,6 +6523,8 @@
   "quiz": [
    {
     "q": "What does the devil give to the man?",
+    "q_hu": "Mit ad az ördög a fiúért?",
+    "q_en": "What does the devil give for the boy?",
     "options": [
      "egy diót",
      "egy lovat",
@@ -6230,6 +6534,8 @@
    },
    {
     "q": "Who helps the man?",
+    "q_hu": "Ki segít az embernek?",
+    "q_en": "Who helps the man?",
     "options": [
      "Szent Péter és Szent Pál",
      "az ördög",
@@ -6239,6 +6545,8 @@
    },
    {
     "q": "How is the nut described in the text?",
+    "q_hu": "Hogyan jellemzik a diót?",
+    "q_en": "How is the nut described in the text?",
     "options": [
      "A dió nagy.",
      "A dió kicsi.",
@@ -6248,6 +6556,8 @@
    },
    {
     "q": "How is the family at the end?",
+    "q_hu": "Milyen a család a végén?",
+    "q_en": "How is the family at the end?",
     "options": [
      "A család szomorú.",
      "A család éhes.",
@@ -6391,6 +6701,8 @@
   "quiz": [
    {
     "q": "What is the wife like?",
+    "q_hu": "Milyen a feleség?",
+    "q_en": "What is the wife like?",
     "options": [
      "buta és lusta",
      "okos és szorgalmas",
@@ -6400,6 +6712,8 @@
    },
    {
     "q": "Where is the mirror?",
+    "q_hu": "Hol van a tükör?",
+    "q_en": "Where is the mirror?",
     "options": [
      "az asztalon",
      "a szék alatt",
@@ -6409,6 +6723,8 @@
    },
    {
     "q": "What does the wife see in the mirror?",
+    "q_hu": "Mit lát a feleség a tükörben?",
+    "q_en": "What does the wife see in the mirror?",
     "options": [
      "egy lovat",
      "egy idegen nőt",
@@ -6418,6 +6734,8 @@
    },
    {
     "q": "Where does the wife go at the end?",
+    "q_hu": "Hová megy a feleség?",
+    "q_en": "Where does the wife go?",
     "options": [
      "a piac felé",
      "a házba",
@@ -6561,6 +6879,8 @@
   "quiz": [
    {
     "q": "What does the peasant find in the grass?",
+    "q_hu": "Mit talál a paraszt a fűben?",
+    "q_en": "What does the peasant find in the grass?",
     "options": [
      "egy nagy tök",
      "egy kis csikó",
@@ -6570,6 +6890,8 @@
    },
    {
     "q": "What does the judge say the object is?",
+    "q_hu": "Mit mond a bíró?",
+    "q_en": "What does the judge say?",
     "options": [
      "ez egy kutya",
      "ez egy ház",
@@ -6579,6 +6901,8 @@
    },
    {
     "q": "Who sits on the egg?",
+    "q_hu": "Ki ül a tojáson?",
+    "q_en": "Who sits on the egg?",
     "options": [
      "a bíró",
      "az egész város",
@@ -6588,6 +6912,8 @@
    },
    {
     "q": "What runs away from the broken egg?",
+    "q_hu": "Mi fut el a törött tojásból?",
+    "q_en": "What runs away from the broken egg?",
     "options": [
      "egy kiscsikó",
      "egy tyúk",
@@ -6731,6 +7057,8 @@
   "quiz": [
    {
     "q": "How many girls does the mother have?",
+    "q_hu": "Hány lánya van az anyának?",
+    "q_en": "How many daughters does the mother have?",
     "options": [
      "tizenkét lány",
      "tíz lány",
@@ -6740,6 +7068,8 @@
    },
    {
     "q": "What do the girls become?",
+    "q_hu": "Mivé válnak a lányok?",
+    "q_en": "What do the girls become?",
     "options": [
      "macska",
      "liba",
@@ -6749,6 +7079,8 @@
    },
    {
     "q": "Who is born later?",
+    "q_hu": "Ki születik később?",
+    "q_en": "Who is born later?",
     "options": [
      "egy lány",
      "egy fiú",
@@ -6758,6 +7090,8 @@
    },
    {
     "q": "How is the house at the end?",
+    "q_hu": "Milyen a ház a végén?",
+    "q_en": "How is the house at the end?",
     "options": [
      "A ház boldog.",
      "A ház dühös.",
@@ -6901,6 +7235,8 @@
   "quiz": [
    {
     "q": "What is in the fox's sack at first?",
+    "q_hu": "Mi van a róka zsákjában eleinte?",
+    "q_en": "What is in the fox's sack at first?",
     "options": [
      "egy kakas",
      "egy ló",
@@ -6910,6 +7246,8 @@
    },
    {
     "q": "What does the fox do during the night?",
+    "q_hu": "Mit csinál a róka az éjszaka alatt?",
+    "q_en": "What does the fox do during the night?",
     "options": [
      "alszik",
      "megeszi a kakast",
@@ -6919,6 +7257,8 @@
    },
    {
     "q": "What is in the sack in the morning?",
+    "q_hu": "Mi van a zsákban reggel?",
+    "q_en": "What is in the sack in the morning?",
     "options": [
      "csak toll",
      "egy kakas",
@@ -6928,12 +7268,14 @@
    },
    {
     "q": "Who gives a new rooster to the fox?",
+    "q_hu": "Ki ad a rókának új kakast?",
+    "q_en": "Who gives the fox a new rooster?",
     "options": [
-     "a feleség",
+     "a gazda és a felesége",
      "a szomszéd",
-     "a gazda"
+     "a király"
     ],
-    "answer": 2
+    "answer": 0
    }
   ],
   "video": {
@@ -7071,6 +7413,8 @@
   "quiz": [
    {
     "q": "Where does the little roly-poly hang?",
+    "q_hu": "Hol lóg a kis gömböc?",
+    "q_en": "Where does the little roly‑poly hang?",
     "options": [
      "a padlás gerendáján",
      "az utcán",
@@ -7080,6 +7424,8 @@
    },
    {
     "q": "Who does the roly-poly swallow first?",
+    "q_hu": "Kit nyel el először a gömböc?",
+    "q_en": "Who does the roly‑poly swallow first?",
     "options": [
      "a kutyát",
      "a gazdát",
@@ -7089,15 +7435,19 @@
    },
    {
     "q": "What does the swineherd have?",
+    "q_hu": "Kié a bicska?",
+    "q_en": "Whose knife is it?",
     "options": [
-     "egy nagy kutya",
-     "egy erős szalag",
-     "egy éles bicska"
+     "a kondásé",
+     "a gazdáé",
+     "a tyúké"
     ],
-    "answer": 2
+    "answer": 0
    },
    {
     "q": "What does the knife do at the end?",
+    "q_hu": "Mit tesz a bicska a végén?",
+    "q_en": "What does the knife do at the end?",
     "options": [
      "kiszabadít mindenkit a gömböcből",
      "bekapja a kondást",
@@ -7241,6 +7591,8 @@
   "quiz": [
    {
     "q": "What does the little daughter ask for?",
+    "q_hu": "Mit kér a kicsi lány?",
+    "q_en": "What does the little girl ask for?",
     "options": [
      "szóló szőlőt",
      "fehér lovat",
@@ -7250,6 +7602,8 @@
    },
    {
     "q": "Who helps the king?",
+    "q_hu": "Ki segít a királynak?",
+    "q_en": "Who helps the king?",
     "options": [
      "Egy öreg királyfi",
      "Egy nagy fehér disznó",
@@ -7259,6 +7613,8 @@
    },
    {
     "q": "Where does the pig take the daughter?",
+    "q_hu": "Hová viszi a disznó a lányt?",
+    "q_en": "Where does the pig take the girl?",
     "options": [
      "A kastélyba",
      "Az erdőbe",
@@ -7268,10 +7624,12 @@
    },
    {
     "q": "Who is the pig really?",
+    "q_hu": "Mi a disznó valójában?",
+    "q_en": "What is the pig really?",
     "options": [
      "Egy szép királyfi",
-     "Egy nagy disznó",
-     "Egy öreg király"
+     "Egy öreg király",
+     "Egy szolgáló"
     ],
     "answer": 0
    }
@@ -7411,6 +7769,8 @@
   "quiz": [
    {
     "q": "Where do the girls go at night?",
+    "q_hu": "Hová mennek a lányok éjjel?",
+    "q_en": "Where do the girls go at night?",
     "options": [
      "a palotába",
      "a pokolba",
@@ -7420,6 +7780,8 @@
    },
    {
     "q": "Who solves the mystery?",
+    "q_hu": "Ki deríti fel a lányok titkát?",
+    "q_en": "Who uncovers the girls' secret?",
     "options": [
      "a juhász",
      "a király",
@@ -7429,6 +7791,8 @@
    },
    {
     "q": "What does the shepherd take to the king?",
+    "q_hu": "Mit visz a juhász a királynak?",
+    "q_en": "What does the shepherd bring to the king?",
     "options": [
      "aranyat",
      "papucsot",
@@ -7438,6 +7802,8 @@
    },
    {
     "q": "Whom does the shepherd marry?",
+    "q_hu": "Kit vesz feleségül a juhász?",
+    "q_en": "Whom does the shepherd marry?",
     "options": [
      "a legkisebb lányt",
      "a királyt",
@@ -7581,6 +7947,8 @@
   "quiz": [
    {
     "q": "What does the wife give birth to?",
+    "q_hu": "Mit szül a feleség?",
+    "q_en": "What does the wife give birth to?",
     "options": [
      "két aranyhajú babát",
      "két kutyát",
@@ -7590,6 +7958,8 @@
    },
    {
     "q": "Who steals the babies?",
+    "q_hu": "Ki rabolja el a babákat?",
+    "q_en": "Who kidnaps the babies?",
     "options": [
      "a herceg",
      "a boszorkány",
@@ -7599,6 +7969,8 @@
    },
    {
     "q": "What is in the crib after the theft?",
+    "q_hu": "Mi van a bölcsőben?",
+    "q_en": "What is in the crib after the theft?",
     "options": [
      "két baba",
      "arany",
@@ -7608,6 +7980,8 @@
    },
    {
     "q": "Who stays alive at the end?",
+    "q_hu": "Ki marad életben a végén?",
+    "q_en": "Who stays alive at the end?",
     "options": [
      "a babák és az anya",
      "a boszorkány lánya",
@@ -7751,6 +8125,8 @@
   "quiz": [
    {
     "q": "Where does the prince travel?",
+    "q_hu": "Hová utazik a királyfi?",
+    "q_en": "Where does the prince travel?",
     "options": [
      "egy távoli országba",
      "a piacra",
@@ -7760,6 +8136,8 @@
    },
    {
     "q": "Who suddenly stands there?",
+    "q_hu": "Ki áll hirtelen ott?",
+    "q_en": "Who suddenly stands there?",
     "options": [
      "a királyné",
      "a szülő",
@@ -7769,21 +8147,27 @@
    },
    {
     "q": "How many years pass?",
+    "q_hu": "Hány év után már nincs a szülő?",
+    "q_en": "How many years later is the parent gone?",
     "options": [
      "három év",
      "háromezer év",
      "háromszáz év"
     ],
-    "answer": 1
+    "answer": 1,
+    "note": "Awkward Hungarian phrasing"
    },
    {
     "q": "What does the shoe do?",
+    "q_hu": "Mit csinál a cipő a királyfival?",
+    "q_en": "What does the shoe do to the prince?",
     "options": [
      "eladja a cipőt",
      "visszaviszi a királyfit",
      "megöli a királyfit"
     ],
-    "answer": 1
+    "answer": 1,
+    "note": "Unnatural Hungarian question"
    }
   ],
   "video": {
@@ -7921,6 +8305,8 @@
   "quiz": [
    {
     "q": "Who lives by the river at the start?",
+    "q_hu": "Ki él a folyó mellett?",
+    "q_en": "Who lives by the river?",
     "options": [
      "A szegény molnár",
      "A víz tündére",
@@ -7930,15 +8316,20 @@
    },
    {
     "q": "What does the water fairy give gold for?",
+    "q_hu": "A tündér aranyat ad egy ___-ért?",
+    "q_en": "The fairy gives gold for a ___?",
     "options": [
      "Egy lovat",
      "Egy élő állatot",
      "Egy malmot"
     ],
-    "answer": 1
+    "answer": 1,
+    "note": "Hungarian question missing -ért, unclear meaning"
    },
    {
     "q": "Who helps the mother?",
+    "q_hu": "Ki segít az anyának?",
+    "q_en": "Who helps the mother?",
     "options": [
      "A molnár",
      "A tündér",
@@ -7948,6 +8339,8 @@
    },
    {
     "q": "How do they live at the end?",
+    "q_hu": "Végül ___?",
+    "q_en": "In the end, ___?",
     "options": [
      "Egyedül élnek",
      "Együtt élnek sok gyermekkel",
@@ -8091,6 +8484,8 @@
   "quiz": [
    {
     "q": "What does every animal give to Jankó?",
+    "q_hu": "Milyen ajándékot kap Jankó?",
+    "q_en": "What gift does Jankó receive?",
     "options": [
      "egy arany",
      "egy síp",
@@ -8100,6 +8495,8 @@
    },
    {
     "q": "Who gives Jankó a hard task?",
+    "q_hu": "Ki ad Jankónak nehéz feladatot?",
+    "q_en": "Who gives Jankó a hard task?",
     "options": [
      "a király",
      "a hangya",
@@ -8109,6 +8506,8 @@
    },
    {
     "q": "Where does Jankó help the ant?",
+    "q_hu": "Hol segít Jankó a hangyának?",
+    "q_en": "Where does Jankó help the ant?",
     "options": [
      "a fán",
      "a házban",
@@ -8118,6 +8517,8 @@
    },
    {
     "q": "What is the reward at the end?",
+    "q_hu": "Mi a jutalom a végén?",
+    "q_en": "What is the reward at the end?",
     "options": [
      "sok szép ló",
      "sok szép arany",
@@ -8261,6 +8662,8 @@
   "quiz": [
    {
     "q": "How many daughters does the woman have?",
+    "q_hu": "Hány lánya van az asszonynak?",
+    "q_en": "How many daughters does the woman have?",
     "options": [
      "két lánya van",
      "három lánya van",
@@ -8270,6 +8673,8 @@
    },
    {
     "q": "What does the goat give?",
+    "q_hu": "Mit ad a kecske?",
+    "q_en": "What does the goat give?",
     "options": [
      "arany tojást",
      "szép virágot",
@@ -8279,6 +8684,8 @@
    },
    {
     "q": "Who kills the goat?",
+    "q_hu": "Ki öl meg a kecskét?",
+    "q_en": "Who kills the goat?",
     "options": [
      "az anya",
      "a legény",
@@ -8288,6 +8695,8 @@
    },
    {
     "q": "What grows from the ground?",
+    "q_hu": "Mi nő a földből?",
+    "q_en": "What grows from the ground?",
     "options": [
      "egy fa",
      "szép virág",
@@ -8431,6 +8840,8 @@
   "quiz": [
    {
     "q": "What does the boy trade for the beanstalk?",
+    "q_hu": "Mi az, amit a fiú elcserél?",
+    "q_en": "What does the boy trade away?",
     "options": [
      "tehén",
      "tyúk",
@@ -8440,6 +8851,8 @@
    },
    {
     "q": "Who lives in the house in the sky?",
+    "q_hu": "Ki lakik a házban?",
+    "q_en": "Who lives in the house?",
     "options": [
      "tyúk",
      "sárkány",
@@ -8449,6 +8862,8 @@
    },
    {
     "q": "What does the hen lay?",
+    "q_hu": "Mit tojik a tyúk minden nap?",
+    "q_en": "What does the hen lay every day?",
     "options": [
      "ezüst tojást",
      "kicsi tojást",
@@ -8458,6 +8873,8 @@
    },
    {
     "q": "Where does the beanstalk grow?",
+    "q_hu": "Hová nő a paszuly?",
+    "q_en": "Where does the bean grow?",
     "options": [
      "a magas ég felé",
      "a ház mögé",

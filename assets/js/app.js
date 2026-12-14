@@ -654,7 +654,7 @@ async function renderTale() {
 
   const quizHtml = (t.quiz || []).map((q, qi) => `
     <div class="quiz tale-q" data-q="${qi}">
-      <p class="quiz-q">${qi + 1}. ${esc(q.q)}</p>
+      <p class="quiz-q"><span class="quiz-q-hu" lang="hu">${qi + 1}. ${esc(q.q_hu || q.q)}</span><span class="quiz-q-en">${esc(q.q_en || '')}</span></p>
       <div class="tale-opts">
         ${(q.options || []).map((o, oi) => `
           <button class="choice tale-opt" type="button" data-oi="${oi}">
