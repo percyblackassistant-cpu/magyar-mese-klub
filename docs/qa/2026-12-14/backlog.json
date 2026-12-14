@@ -1,0 +1,65 @@
+{
+ "day": "2026-12-14",
+ "changes": [
+  {
+   "rank": 1,
+   "title": "Copy pass: start line on home, 'listen then play' line on lesson, play-button hint",
+   "why": "Removes the three hesitations learners actually hit in the first two minutes: how to start, whether an account is needed, and what to do after listening. Pure wording; the home-page half is recurring and unshipped, so it ranks first.",
+   "where": "Home page: one line under the title, e.g. 'No account needed. Click any lesson to start.' Lesson page, after the word list: 'Listen to each word, then start the games.' Next to the play buttons: 'Click play to hear the word.'",
+   "evidence": [
+    "34f JP wanted exactly 'Click on any lesson to begin learning.' (annoying); 58f UK and 41m TR asked for the same start cue; 27m DE unsure about account (minor)",
+    "27m DE: 'Listen to each word, then start the games' (annoying); 72m BR: 'Listen to all the words and then start the games' and 'Click the play button to hear the word' (annoying), two independent learners, same wording gap",
+    "recurring since 2026-12-12 (home start line); after-listening gap is new tonight but corroborated by two learners"
+   ],
+   "acceptance": "Home page shows one plain sentence containing 'no account' and 'click/tap any lesson'; the lesson page states what to do after listening in one sentence; each play control has a visible one-line hint a true beginner can follow without guessing.",
+   "effort": "S",
+   "risk": "low",
+   "auto_mergeable": true
+  },
+  {
+   "rank": 2,
+   "title": "Raise the '▶ animation' elements from 3.2:1 to WCAG AA contrast",
+   "why": "The only remaining measured accessibility failure on the site, and it persists on every home-page probe across desktop, mobile, and returning visits. The 2026-12-11 contrast pass missed these elements; finishing it closes the loop on trust.",
+   "where": "Home page: the four 16px '▶ animation' elements flagged by the probes; adjust color/shade only, no layout change.",
+   "evidence": [
+    "Measured probes: desktop-first-visit/01-home, mobile-first-visit/m01-home and m02-scrolled, returning-review/r01-home and r02-home, '▶ animation (3.2:1, 16px)' flagged four times per probe",
+    "recurring measured fact; 2026-12-11 change 'raise all sub-AA text to WCAG AA' did not cover these elements",
+    "No learner named it tonight, evidence is measured, not observational, and learner impact is unproven"
+   ],
+   "acceptance": "A re-probe of the home page on desktop and mobile reports zero low-contrast elements.",
+   "effort": "S",
+   "risk": "low",
+   "auto_mergeable": true
+  }
+ ],
+ "blocking": [
+  {
+   "issue": "Home page still gives no start instruction and no no-account reassurance; four of six learners hesitated on it tonight (27m DE, 34f JP, 58f UK, 41m TR).",
+   "who": [
+    "27m DE",
+    "34f JP",
+    "58f UK",
+    "41m TR"
+   ],
+   "evidence": "recurring since 2026-12-12; ranked #1 on 2026-12-13 and not shipped"
+  },
+  {
+   "issue": "After hearing the words, learners do not know what to do next; two learners hit this independently on the lesson page.",
+   "who": [
+    "27m DE",
+    "72m BR"
+   ],
+   "evidence": "27m DE: 'not sure what to do after hearing the words' (annoying); 72m BR: 'what to do next' after hearing the first word (annoying)"
+  },
+  {
+   "issue": "The '▶ animation' elements on the home page sit at 3.2:1 contrast, below WCAG AA, on desktop, mobile, and returning-visitor probes alike.",
+   "who": [],
+   "evidence": "Measured probes: desktop-first-visit/01-home, mobile-first-visit/m01-home, m02-scrolled, returning-review/r01-home and r02-home all flag '▶ animation (3.2:1, 16px)' four times each; the 2026-12-11 contrast pass evidently did not cover these"
+  }
+ ],
+ "questions": [
+  "Both experts fail 'multiple navigation methods' and want a site search or sitemap. That is a new feature, so it is the owner's call, not a change I can make under tonight's rules.",
+  "14f UK was confused by Hungarian text on the home page and wants English explanations for it. Titles already have glosses (shipped 2026-12-12), so: is any remaining Hungarian on the home page teaching content the owner wants left untranslated, or UI text we may gloss? Owner decision.",
+  "41m TR asked for a prominent 'Start Learning Now' button. A styled CTA is a layout change; for now the copy pass should satisfy the need, but the owner may want a real button later."
+ ]
+}
