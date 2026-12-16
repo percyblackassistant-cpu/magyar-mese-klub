@@ -901,7 +901,8 @@ async function renderLesson() {
         <h2 class="step-kicker" tabindex="-1">Step 1: Prep</h2>
         <p class="step-note">All eight of these words are spoken between ${timeLabel(scene.start)} and ${timeLabel(scene.end)} of the story.</p>
         <div class="word-grid lesson-words">${cards}</div>
-        <p class="step-note">Tap ▶ Play on a card to hear the word.</p>
+        <p class="step-note">Click play to hear the word.</p>
+        <p class="step-note">Listen to each word, then start the games.</p>
         <p class="heard-count" aria-live="polite">Heard 0 of ${words.length} words, listen to each one.</p>
         ${patternHtml}
         <div class="step-actions">
