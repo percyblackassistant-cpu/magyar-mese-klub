@@ -859,15 +859,16 @@ async function renderLesson() {
     <header class="lesson-head">
       <a class="backlink" href="index.html#${esc(level.id)}">← level map</a>
       <p class="lesson-level">${esc(level.title)}</p>
+      ${level.titleGloss ? `<p class="lesson-gloss">${esc(level.titleGloss)}</p>` : ''}
       <h1 class="lesson-title">Lesson ${lesson.n} · ${esc(lesson.title)}</h1>
     </header>
     <div id="lesson-step"></div>`;
   const stepBox = $('#lesson-step', host);
 
-  function showStep(html) {
+  function showStep(html, moveFocus = true) {
     stepBox.innerHTML = html;
     const focusEl = $('.step-kicker', stepBox) || $('h2', stepBox);
-    if (focusEl) {
+    if (moveFocus && focusEl) {
       if (!focusEl.hasAttribute('tabindex')) focusEl.setAttribute('tabindex', '-1');
       focusEl.focus({ preventScroll: true });
     }
@@ -876,7 +877,7 @@ async function renderLesson() {
   }
 
   /* step 1: prep */
-  function prepStep() {
+  function prepStep(moveFocus = true) {
     const pattern = lesson.pattern;
     const patternHtml = pattern && pattern.hu ? `
         <aside class="pattern-card" aria-labelledby="pattern-title">
@@ -899,16 +900,16 @@ async function renderLesson() {
     showStep(`
       <section class="lesson-step">
         <h2 class="step-kicker" tabindex="-1">Step 1: Prep</h2>
-        <p class="step-note">All eight of these words are spoken between ${timeLabel(scene.start)} and ${timeLabel(scene.end)} of the story.</p>
+        <p class="step-note">Prep means learning the new words before the story. All eight are spoken between ${timeLabel(scene.start)} and ${timeLabel(scene.end)} of the story.</p>
         <div class="word-grid lesson-words">${cards}</div>
-        <p class="step-note">Click play to hear the word.</p>
-        <p class="step-note">Listen to each word, then start the games.</p>
-        <p class="heard-count" aria-live="polite">Heard 0 of ${words.length} words, listen to each one.</p>
+        <p class="step-note">Tap ▶ Play, then say the word out loud. Play it again if it did not sound right.</p>
+        <p class="step-note">Played all eight? Start the games below.</p>
+        <p class="heard-count" aria-live="polite">Played 0 of ${words.length} words, say each one out loud.</p>
         ${patternHtml}
         <div class="step-actions">
           <button class="btn primary" type="button" id="start-games">Start the games</button>
         </div>
-      </section>`);
+      </section>`, moveFocus);
 
     const count = $('.heard-count', stepBox);
     $$('.lesson-word .play', stepBox).forEach(btn => btn.addEventListener('click', () => {
@@ -919,8 +920,8 @@ async function renderLesson() {
         watched.add(hu);
         card.classList.add('heard');
         count.textContent = watched.size === words.length
-          ? `Heard ${watched.size} of ${words.length} words.`
-          : `Heard ${watched.size} of ${words.length} words, listen to each one.`;
+          ? `Played ${watched.size} of ${words.length} words.`
+          : `Played ${watched.size} of ${words.length} words, say each one out loud.`;
       }
     }));
 
@@ -1107,7 +1108,7 @@ async function renderLesson() {
     });
   }
 
-  function finish() {
+  function finish(moveFocus = true) {
     lessonMarkDone(lesson.id);
     showStep(`
       <section class="lesson-step lesson-final">
@@ -1121,7 +1122,7 @@ async function renderLesson() {
             <button class="btn" type="button" id="again">Do it again</button>
           </div>
         </div>
-      </section>`);
+      </section>`, moveFocus);
 
     $('#again', stepBox).addEventListener('click', () => {
       lessonClearDone(lesson.id);
@@ -1130,8 +1131,8 @@ async function renderLesson() {
     });
   }
 
-  if (lessonIsDone(lesson.id)) finish();
-  else prepStep();
+  if (lessonIsDone(lesson.id)) finish(false);
+  else prepStep(false);
 }
 
 document.addEventListener('DOMContentLoaded', () => {
