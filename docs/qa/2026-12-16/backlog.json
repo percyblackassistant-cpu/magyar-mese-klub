@@ -1,0 +1,83 @@
+{
+ "day": "2026-12-16",
+ "changes": [
+  {
+   "rank": 1,
+   "title": "Home page copy pass: one reassurance line plus an English gloss of the site name",
+   "why": "Five of six learners hesitated in their first minute on the home page: unsure whether an account was needed, unsure where to start, and unable to parse 'Magyar Mese Klub' or the small text under level titles. This is the same blocking finding from 12-13 and 12-14; the copy evidently never shipped. One plain line removes all three hesitations without touching layout.",
+   "where": "Home page, directly under the site title and above the level list.",
+   "evidence": [
+    "58f UK: 'I wasn't sure if I needed to create an account', exact words requested: 'No account needed. Click any lesson to start.'",
+    "27m DE: 'lack of a clear starting point', requested 'Click here to start your first lesson.'",
+    "34f JP: did not understand 'Magyar Mese Klub', requested the gloss 'Hungarian Story Club'.",
+    "Recurring since 2026-12-13 (blocking) and 2026-12-14 (four of six learners)."
+   ],
+   "acceptance": "A first-time visitor sees, without scrolling on a 390px phone: the English gloss 'Hungarian Story Club', and one line reading approximately 'No account needed, just tap any lesson to start.' No new elements, text only.",
+   "effort": "S",
+   "risk": "low",
+   "auto_mergeable": true
+  },
+  {
+   "rank": 2,
+   "title": "Lesson page copy pass: explain 'STEP 1: PREP' in one plain sentence and state the next step after the audio",
+   "why": "Three learners hit the lesson page unsure what the step meant or what to do after listening. The step-label subtitle proposed on 12-12 and the 'listen then play' line from 12-14 appear not to have shipped (dry runs). This is the second recurring blocking item.",
+   "where": "Lesson page: one sentence under the 'STEP 1: PREP' label, and one line after the word-audio section.",
+   "evidence": [
+    "34f JP: 'what STEP 1: PREP means', requested: 'This step prepares you for the lesson by teaching you new words.'",
+    "58f UK: 'I wasn't sure how to proceed after hearing the words', requested: 'Start the games'.",
+    "35m GH: 'the structure of the lesson page' confused him; wanted a short guide.",
+    "Recurring since 2026-12-14 (two learners hit it independently then; three tonight)."
+   ],
+   "acceptance": "Under the step label there is one plain-language sentence (e.g. 'Prep teaches you the new words before the story'), and after the audio section one line (e.g. 'You've heard the words, now start the games'). Copy only; no layout change.",
+   "effort": "S",
+   "risk": "low",
+   "auto_mergeable": true
+  },
+  {
+   "rank": 3,
+   "title": "Add a skip link to every page",
+   "why": "Both experts independently failed the site on this criterion against the DOM probes. Keyboard and screen-reader users must tab through the full navigation on every page before reaching content. It is a small, standard, backend-free fix and directly serves the trust/polish objective.",
+   "where": "Top of every page template; link becomes visible on keyboard focus and jumps to the main content landmark.",
+   "evidence": [
+    "Senior product designer: 'The DOM probes show no skip link on any page', verdict fail.",
+    "Front-end and accessibility lead: 'probe results indicate that there is no skip link present', verdict fail."
+   ],
+   "acceptance": "Pressing Tab on any page reveals a 'Skip to main content' link as the first focusable element; activating it moves focus to the main heading. Verified on home, lesson, story, and review pages.",
+   "effort": "S",
+   "risk": "low",
+   "auto_mergeable": true
+  }
+ ],
+ "blocking": [
+  {
+   "issue": "Home page gives no start instruction and no no-account reassurance; five of six learners hesitated on it tonight (14f UK, 27m DE, 58f UK, 72m BR, 35m GH). Recurring since 2026-12-13.",
+   "who": [
+    "14f UK",
+    "27m DE",
+    "58f UK",
+    "72m BR",
+    "35m GH"
+   ],
+   "evidence": "58f UK: 'I wasn't sure if I needed to create an account'; 27m DE: 'lack of a clear starting point'; 72m BR could not read the small text under the level titles. Earlier nights (12-13, 12-14) listed this as blocking and the proposed copy fixes appear not to have shipped (all prior runs marked dry)."
+  },
+  {
+   "issue": "No skip link on any page, both experts fail this against the DOM probes. New tonight.",
+   "who": [
+    "Senior product designer",
+    "Front-end and accessibility lead"
+   ],
+   "evidence": "Both experts: 'DOM probes show no skip link on any page' / 'probe results indicate that there is no skip link present'. Keyboard and screen-reader users cannot bypass navigation."
+  },
+  {
+   "issue": "Three emoji on the returning-visitor review page fail contrast at 1.97:1 (👠 🌙 🐕 at 30px).",
+   "who": [],
+   "evidence": "Measured probe returning-review/r02 lists all three at 1.97:1, well below WCAG AA. No learner flagged it, so severity is likely minor, but it is a measured AA failure."
+  }
+ ],
+ "questions": [
+  "Text-resize to 200% is untested: the harness note says the check was skipped because the CSS is px-based. The 07-font200 probe came back clean, but that may not exercise real rem-based resizing. This needs a proper test before deciding on a px-to-rem conversion (proposed back on 12-11, still unresolved).",
+  "One learner (72m BR, browser at 125% zoom) reported small play buttons and small text, but the measured probes found no small targets and both experts passed touch targets. Evidence is thin and contradicted, likely a zoom-related rendering issue; re-probe at 125% before changing anything.",
+  "For the owner: 34f JP wanted the site name 'Magyar Mese Klub' translated. I propose an English gloss alongside it, not a rename, confirm you are happy with the gloss wording, since the name itself is teaching/brand content I will not change.",
+  "For the owner: 58f UK asked for an introduction to the creators behind the site. That is new content, so I am not proposing it, but a one-line 'who made this' note may help trust if you wish to supply the text."
+ ]
+}
