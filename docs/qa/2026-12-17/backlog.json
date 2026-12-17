@@ -1,0 +1,84 @@
+{
+ "day": "2026-12-17",
+ "changes": [
+  {
+   "rank": 1,
+   "title": "Lesson page copy pass: one plain sentence explaining 'PREP', plus a line after the eighth word",
+   "why": "Three beginners could not parse 'PREP' and one did not know what to do after playing all eight words. Both lines were proposed on earlier nights (12-12, 12-14, 12-16); tonight's hesitations show the wording still is not landing, so it needs sharper, adjacent placement. Text only, no layout.",
+   "where": "Lesson page: directly beside/under 'STEP 1: PREP', and under the word list after the eighth audio button.",
+   "evidence": [
+    "14f UK, 34f JP, 58f UK each asked for 'a brief explanation of what PREP means'; 34f JP supplied the wording: 'Prep means learning the new words before the story.'",
+    "66f SE requested exactly: 'Played all eight? Start the games below.'",
+    "Recurring since 2026-12-12 (step labels) and 2026-12-14 (next step after audio)."
+   ],
+   "acceptance": "A first-time visitor on the lesson page sees, without scrolling: 'Prep: learn the eight new words before the story' under the step label, and after the last word 'Played all eight? Start the games below.' No new elements.",
+   "effort": "S",
+   "risk": "low",
+   "auto_mergeable": true
+  },
+  {
+   "rank": 2,
+   "title": "Home page copy pass: English gloss under the Hungarian story title, plainer no-account line, clearer 'Report a problem' label",
+   "why": "Four learners stalled on 'A szállást kérő róka' with no translation; one found 'No account needed' too vague to act on; two could not tell what 'Report a problem' does. All are wording fixes on existing elements. A title gloss was proposed 2026-12-12; tonight shows the hesitation persists, so the gloss must sit directly under the title.",
+   "where": "Home page: gloss under the story title, reworded reassurance line, and 'Report a problem' button text.",
+   "evidence": [
+    "14f UK, 34f JP, 58f UK, 66f SE all asked what the title means; 58f UK: 'the title means the fox asking for lodging'.",
+    "27m DE on 'No account needed': requested 'Start learning immediately without an account'.",
+    "27m DE and 72m BR both unsure what 'Report a problem' does; 72m BR suggested 'Click here to report any issues you encounter'.",
+    "Title gloss recurring since 2026-12-12."
+   ],
+   "acceptance": "Under the title: 'The fox asking for lodging'. Reassurance reads 'Start learning immediately, no account needed'. Button reads 'Report a problem (tell us what's broken)'. Text only.",
+   "effort": "S",
+   "risk": "low",
+   "auto_mergeable": true
+  },
+  {
+   "rank": 3,
+   "title": "Fix four emoji failing contrast on the returning-visitor review page",
+   "why": "Measured probes show 🌲 🪺 🤴 🧹 at 1.96-1.97:1 on a page learners revisit; the same page failed with three different emoji last night, so the emoji-on-light-background combination itself is the problem, not one character. A darker backdrop or a visible text label beside each emoji fixes it without layout change.",
+   "where": "Returning-visitor review page (r02), the four 30px emoji tiles.",
+   "evidence": [
+    "Measured probe returning-review/r02: 🌲 1.96:1, 🪺 1.97:1, 🤴 1.97:1, 🧹 1.97:1.",
+    "2026-12-16 probe: 👠 🌙 🐕 at 1.97:1 on the same page, recurring since 2026-12-16."
+   ],
+   "acceptance": "Re-running the r02 probe shows zero low-contrast entries; each emoji sits on a background (or carries a label) meeting 3:1 for large graphics.",
+   "effort": "S",
+   "risk": "low",
+   "auto_mergeable": true
+  }
+ ],
+ "blocking": [
+  {
+   "issue": "The Hungarian story title on the home page ('A szállást kérő róka') is unexplained; four learners stalled on it.",
+   "who": [
+    "14f UK",
+    "34f JP",
+    "58f UK",
+    "66f SE"
+   ],
+   "evidence": "All four asked for a translation; 58f UK rated it 'annoying'. An English gloss under each title was proposed 2026-12-12, so recurring since 2026-12-12; tonight's hesitation shows the wording still does not land, not that a fix is unshipped."
+  },
+  {
+   "issue": "'PREP' on the lesson page is meaningless to beginners, and after playing all eight words the next step is not stated.",
+   "who": [
+    "14f UK",
+    "34f JP",
+    "58f UK",
+    "66f SE"
+   ],
+   "evidence": "Three learners asked what 'PREP' means; 66f SE did not know what to do after the eighth word. Step-label subtitles were proposed 2026-12-12 and a next-step line 2026-12-14, so recurring since 2026-12-12."
+  },
+  {
+   "issue": "Four emoji on the returning-visitor review page fail contrast at ~1.97:1.",
+   "who": [
+    "measured probe returning-review/r02"
+   ],
+   "evidence": "🌲 1.96:1, 🪺 🤴 🧹 1.97:1 at 30px. Three different emoji failed at 1.97:1 on the same page on 2026-12-16, so recurring since 2026-12-16."
+  }
+ ],
+ "questions": [
+  "Experts conflict on landmark roles (one 'unclear', one 'pass'); evidence is thin either way, owner should confirm main/header/footer landmarks in the DOM once.",
+  "Expert flags that the root font-size probe did not respond to a browser-zoom test, yet the 07-font200 step shows no issues; evidence is thin, please run a manual 200% zoom check. 72m BR needed 125% zoom to read comfortably, which hints small body text.",
+  "For the owner: is an English gloss under each Hungarian story title acceptable as presentation, or does it cross into teaching content you want to control?"
+ ]
+}
