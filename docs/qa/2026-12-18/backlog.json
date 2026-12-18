@@ -1,0 +1,79 @@
+{
+ "day": "2026-12-18",
+ "changes": [
+  {
+   "rank": 1,
+   "title": "Fix emoji contrast on the returning-visitor review page at the tile level",
+   "why": "This is the only measured failure on the site and it keeps resurfacing with new emoji each time a set is patched, so fix the cause: give the emoji tiles a darker background or border so any emoji on them clears 3:1.",
+   "where": "Returning-visitor review page, the four 30px emoji tiles (🫛 🤴 🕊️ 🌲).",
+   "evidence": [
+    "Measured probe returning-review/r02-review: 1.96-1.97:1 on four emoji.",
+    "Recurring since 2026-12-16; 12-16 and 12-17 fixes each cleared one set and a new set failed."
+   ],
+   "acceptance": "Re-run the returning-review probe: zero lowContrast entries, for any emoji the review page can show.",
+   "effort": "S",
+   "risk": "low",
+   "auto_mergeable": true
+  },
+  {
+   "rank": 2,
+   "title": "Home page copy pass: settle the account question and pin the site-name gloss",
+   "why": "27m DE could not tell whether login appears later, so replace 'No account needed' with wording that closes the question outright. 34f JP still read 'Magyar Mese Klub' as bare Hungarian, so the English gloss must sit directly beside the name, not further down the page. Text only, no layout.",
+   "where": "Home page: the no-account line and the site name in the header.",
+   "evidence": [
+    "27m DE: 'It would have been helpful to know if any registration or login is required later.'",
+    "34f JP supplied the gloss: 'Hungarian Story Club'.",
+    "Recurring since 2026-12-13 (account line) and 2026-12-16 (site-name gloss)."
+   ],
+   "acceptance": "Home page reads 'No account needed - you never sign up or log in, on any page' and shows 'Magyar Mese Klub - the Hungarian Story Club' with the gloss immediately adjacent to the Hungarian name. No new elements.",
+   "effort": "S",
+   "risk": "low",
+   "auto_mergeable": true
+  },
+  {
+   "rank": 3,
+   "title": "Lesson page: rename the step in plain words and put the action in the instruction",
+   "why": "Two beginners still could not parse 'PREP' or the prep instructions tonight. Per the hesitation itself, the label should carry the meaning and the instruction should name the physical action, so no learner has to decode jargon.",
+   "where": "Lesson page: the 'STEP 1: PREP' label and the instruction line above the word list.",
+   "evidence": [
+    "34f JP: 'Prep means learning the new words before the story.'",
+    "41m TR: 'Click the play button to hear the word pronounced, then repeat it out loud.'",
+    "Recurring since 2026-12-12."
+   ],
+   "acceptance": "The step reads 'STEP 1: Learn the new words (prep)' and the instruction reads 'Click play to hear each word, then say it out loud.' Both visible without scrolling; no new elements.",
+   "effort": "S",
+   "risk": "low",
+   "auto_mergeable": true
+  }
+ ],
+ "blocking": [
+  {
+   "issue": "Four emoji on the returning-visitor review page fail contrast at ~1.97:1 (🫛 🤴 🕊️ 🌲, 30px).",
+   "who": [
+    "measured probe r02-review"
+   ],
+   "evidence": "Measured facts, returning-review/r02-review: four lowContrast entries at 1.96-1.97:1. Recurring since 2026-12-16; each fix has exposed a different set of emoji, so the tile background/contrast itself is the problem."
+  },
+  {
+   "issue": "'No account needed' does not answer whether registration appears later, and the site name 'Magyar Mese Klub' still reads as unexplained Hungarian.",
+   "who": [
+    "27m DE",
+    "34f JP"
+   ],
+   "evidence": "27m DE: 'It would have been helpful to know if any registration or login is required later.' 34f JP stalled on 'Magyar Mese Klub' and supplied 'Hungarian Story Club'. Recurring since 2026-12-13 (no-account line) and 2026-12-16 (site-name gloss)."
+  },
+  {
+   "issue": "Beginners still hesitate at 'STEP 1: PREP' and at the prep instructions on the lesson page.",
+   "who": [
+    "34f JP",
+    "41m TR"
+   ],
+   "evidence": "34f JP: 'Prep means learning the new words before the story.' 41m TR wanted: 'Click the play button to hear the word pronounced, then repeat it out loud.' Recurring since 2026-12-12; tonight's quotes describe the hesitation itself, so the wording needs to be plainer and adjacent, not a new element."
+  }
+ ],
+ "questions": [
+  "Three learners (14f UK, 27m DE, 41m TR) asked for an 'about / who made this' section for trust. That is new content, so it is yours to decide, not a change I can make.",
+  "58f UK and 72m BR found the text and play buttons small, but the measured probes (including the 200% font step) found no small targets or contrast issues, and 72m BR was already zoomed to 125%. Evidence is thin; I propose no change unless it recurs.",
+  "Should the English gloss of the site name become permanent in the header, or only on first visit?"
+ ]
+}
