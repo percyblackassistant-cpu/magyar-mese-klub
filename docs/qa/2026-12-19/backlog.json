@@ -1,0 +1,82 @@
+{
+ "day": "2026-12-19",
+ "changes": [
+  {
+   "rank": 1,
+   "title": "Fix emoji contrast on the returning-visitor review page at the tile level",
+   "why": "The only measured failure on the site, and it recurs with new emoji every time a set is patched. Give the emoji tiles a darker background or border so any emoji on them clears 3:1.",
+   "where": "Returning-visitor review page, the four 30px emoji tiles (🦊 👠 🪺 🧹).",
+   "evidence": [
+    "Probe returning-review/r02-review: 1.97:1 on four emoji.",
+    "Recurring since 2026-12-16; three per-set fixes each left a new set failing."
+   ],
+   "acceptance": "Re-run the returning-review probe: zero lowContrast entries for any emoji the page can show.",
+   "effort": "S",
+   "risk": "low",
+   "auto_mergeable": true
+  },
+  {
+   "rank": 2,
+   "title": "Remove the word 'PREP' from the lesson page step label",
+   "why": "Three learners tonight still asked what 'PREP' means after earlier plain-wording passes, so the English jargon word itself is the problem. Label the step 'New words' with the sentence 'Listen to the eight new words before the story.'",
+   "where": "Lesson page, the step-1 label and its instruction line.",
+   "evidence": [
+    "14f UK, 34f JP and 72m BR each hesitated on 'PREP'; two supplied the plain meaning unprompted.",
+    "Recurring since 2026-12-16; the hesitation is about the label word, not the explanation."
+   ],
+   "acceptance": "No instance of 'PREP' remains on the lesson page; a first-time learner can say what step 1 is for without asking.",
+   "effort": "S",
+   "risk": "low",
+   "auto_mergeable": true
+  },
+  {
+   "rank": 3,
+   "title": "Home page copy pass: gloss the story title beside it and close account plus first action in one line",
+   "why": "Learners still hesitate on the Hungarian title, the account question, and where to start. Under the title put its English meaning, and one line: 'No account needed - tap any lesson to start, or begin with Lesson 1 below.' Copy only, no layout.",
+   "where": "Home page: the story title area and the start line.",
+   "evidence": [
+    "14f UK and 34f JP supplied the gloss 'the fox asking for lodging' (title recurring since 2026-12-17).",
+    "58f UK: unsure whether account creation is needed (recurring since 2026-12-13).",
+    "27m DE and 22f IT asked for an explicit start instruction."
+   ],
+   "acceptance": "A first-time visitor can read the title's meaning and state the first action within the first minute, without asking about accounts.",
+   "effort": "S",
+   "risk": "low",
+   "auto_mergeable": true
+  }
+ ],
+ "blocking": [
+  {
+   "issue": "Four emoji on the returning-visitor review page fail contrast at 1.97:1 (🦊 👠 🪺 🧹, 30px).",
+   "who": [
+    "measured probe returning-review/r02-review"
+   ],
+   "evidence": "Recurring since 2026-12-16; the 12-16, 12-17 and 12-18 fixes each cleared one set of emoji and a new set failed. Fix the tile, not the emoji."
+  },
+  {
+   "issue": "Three learners independently did not understand the word 'PREP' on the lesson page.",
+   "who": [
+    "14f UK",
+    "34f JP",
+    "72m BR"
+   ],
+   "evidence": "All three asked what 'PREP' means; 14f supplied 'learning the new words before the story'. Recurring since 2026-12-16 despite two wording passes; the jargon word itself is still the blocker."
+  },
+  {
+   "issue": "Home page still causes first-minute hesitation: the Hungarian title is unexplained, the account question is open, and the first action is not stated.",
+   "who": [
+    "14f UK",
+    "34f JP",
+    "58f UK",
+    "27m DE",
+    "22f IT"
+   ],
+   "evidence": "14f and 34f stalled on 'A szállást kérő róka' (recurring since 2026-12-17); 58f was unsure if an account is needed (recurring since 2026-12-13); 27m and 22f wanted an explicit 'start here' instruction."
+  }
+ ],
+ "questions": [
+  "For the owner: is leaving 'A szállást kérő róka' untranslated intentional teaching method, or may the English gloss sit beside it? Teaching content is yours to decide.",
+  "The experts conflict on color-only play-button states (fail vs pass). Evidence is thin on both sides; propose a keyboard and screen-reader probe to settle it before changing anything.",
+  "72m BR found the text small, but he browsed at 125% zoom and every measured probe (including font-200) passed. Evidence is thin - one learner, likely zoom-related. Watching, not acting."
+ ]
+}
