@@ -1,0 +1,92 @@
+{
+ "day": "2026-12-21",
+ "changes": [
+  {
+   "rank": 1,
+   "title": "Fix the four failing emoji on the returning-visitor review page",
+   "why": "Emoji at 1.96:1 are unreadable for low-vision users and make a trust page look unfinished; the whack-a-mole pattern shows tile-level fixes keep missing tiles.",
+   "where": "Returning-visitor review page, the four emoji tiles 💧 👧 📅 🤴",
+   "evidence": [
+    "Measured probe returning-review/r02: four emoji at 1.96-1.97:1, 30px",
+    "Recurring since 2026-12-16 with different emoji failing each night"
+   ],
+   "acceptance": "Probe on returning-review shows zero lowContrast entries; fix at page level (e.g. darken tile background or add text label) so new emoji cannot regress.",
+   "effort": "S",
+   "risk": "low",
+   "auto_mergeable": true
+  },
+  {
+   "rank": 2,
+   "title": "Switch text sizing from px to relative units so browser text resize works",
+   "why": "Two learners tried to enlarge text and could not; one partly missed the next step because the first screen was too small. This blocks older and low-vision visitors.",
+   "where": "Global CSS: replace px font sizes with rem/percent so 200% browser text resize works on all pages",
+   "evidence": [
+    "58f UK: text did not respond to browser text-size adjustment, severity annoying",
+    "72m BR: 'the small text' on first screen, severity annoying",
+    "Front-end lead: text-resize 'unclear', px-based CSS untested"
+   ],
+   "acceptance": "A real 200% text-resize probe (not skipped) shows no overflowX and no clipped text on home, lesson and story pages.",
+   "effort": "M",
+   "risk": "medium",
+   "auto_mergeable": false
+  },
+  {
+   "rank": 3,
+   "title": "Copy pass: gloss 'Prep' and the site name inline, and state the action after play",
+   "why": "Learners hesitate on jargon and Hungarian text in the first two minutes; earlier page-level glosses did not remove the hesitation, so the plain-words explanation must sit directly beside the term.",
+   "where": "Lesson page: one plain sentence beside the prep step, e.g. 'Prep: learn the new words before the story', and after the play button, e.g. 'Listen, then say the word out loud.' Home page: 'Magyar Mese Klub - Hungarian Story Club' immediately beside the name.",
+   "evidence": [
+    "34f JP and 66f SE: did not understand 'Prep'",
+    "27m DE and 72m BR: unsure what to do after clicking play",
+    "66f SE: wanted 'Hungarian Story Club' beside the name; 14f UK and 27m DE hesitated on home-page Hungarian",
+    "Recurring since 2026-12-17 (Prep) and 2026-12-18 (site name)"
+   ],
+   "acceptance": "A true beginner can say what 'Prep' means and what to do after pressing play without prompting; the English gloss is visible beside the Hungarian name on the home page without scrolling.",
+   "effort": "S",
+   "risk": "low",
+   "auto_mergeable": true
+  }
+ ],
+ "blocking": [
+  {
+   "issue": "Four emoji on the returning-visitor review page fail contrast at ~1.96-1.97:1 (💧 👧 📅 🤴, 30px).",
+   "who": [
+    "measured probe returning-review/r02"
+   ],
+   "evidence": "Measured fact tonight; recurring since 2026-12-16 with a different set of emoji failing each night, so tile-level fixes keep missing new tiles."
+  },
+  {
+   "issue": "Text does not respond to browser text-size adjustment; page text is too small for some older learners.",
+   "who": [
+    "58f UK",
+    "72m BR",
+    "front-end and accessibility lead"
+   ],
+   "evidence": "Both learners tried to enlarge text and failed (72m partly missed the next step on the small first screen); expert marks text-resize 'unclear' because px-based CSS was never tested. Evidence is thin: the 07-font200 probe ran clean but the harness note says the check was not actually performed."
+  },
+  {
+   "issue": "Beginners still do not understand 'Prep' on the lesson page, and after playing a word they are unsure what to do next.",
+   "who": [
+    "34f JP",
+    "66f SE",
+    "27m DE",
+    "72m BR"
+   ],
+   "evidence": "Two learners independently asked what 'Prep' means; two others hesitated about what to do after pressing play. Recurring since 2026-12-17 despite earlier copy passes; the hesitation itself persists, so the wording needs to sit directly beside the term and the button."
+  },
+  {
+   "issue": "Hungarian text on the home page, including the site name 'Magyar Mese Klub', reads as unexplained to first-time visitors.",
+   "who": [
+    "14f UK",
+    "27m DE",
+    "66f SE"
+   ],
+   "evidence": "Three learners hesitated on the home page Hungarian; 66f wanted 'Hungarian Story Club' beside the name. Recurring since 2026-12-18; earlier glosses have not removed the hesitation, so the gloss must sit immediately next to the Hungarian, not elsewhere on the page."
+  }
+ ],
+ "questions": [
+  "For the owner: the home page leads with Hungarian text ('Magyar Mese Klub', story title). Is keeping Hungarian-first branding a deliberate teaching choice, or may English glosses sit beside it permanently?",
+  "The senior designer's autoplay-controls verdict is 'unclear' with no observed autoplay in the evidence - thin evidence; confirm whether any media autoplays before treating it as a gap.",
+  "The 07-font200 probe passed but the harness note says the text-resize check was skipped due to px CSS - the probe result should not be trusted until change 2 lands and it is re-run for real."
+ ]
+}
