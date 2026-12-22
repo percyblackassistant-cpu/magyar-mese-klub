@@ -1,0 +1,80 @@
+{
+ "day": "2026-12-22",
+ "changes": [
+  {
+   "rank": 1,
+   "title": "Fix the review-page emoji contrast at the page level, not per tile",
+   "why": "Emoji at 1.96:1 are unreadable for low-vision users and make the trust-building review page look unfinished. Four consecutive tile-level fixes have each missed new emoji, so the fix must stop depending on which emoji appear.",
+   "where": "Returning-visitor review page: darken the tile background or add a high-contrast text label behind every emoji tile, so any future emoji passes by construction",
+   "evidence": [
+    "Measured probe returning-review/r02: 👧 🫛 🏹 🧍 at 1.96-1.97:1, 30px",
+    "Recurring since 2026-12-16; tile-level fixes on 12-17, 12-18, 12-19 and 12-21 each left different emoji failing"
+   ],
+   "acceptance": "Probe on returning-review shows zero lowContrast entries, and the fix is structural (page/tile level) so swapping emoji cannot regress it.",
+   "effort": "S",
+   "risk": "low",
+   "auto_mergeable": true
+  },
+  {
+   "rank": 2,
+   "title": "Verify and finish the text-resize fix with a real 200% probe",
+   "why": "An older learner tried to enlarge text and could not, which blocked comfortable reading on the first screen. The px-to-relative-units change shipped yesterday but tonight's evidence suggests it is incomplete or unverified, and the automated check was skipped.",
+   "where": "Global CSS audit: confirm every font size across home, lesson, story and review pages uses relative units; then run the 200% browser text-resize probe that was previously skipped",
+   "evidence": [
+    "72m BR: 'the text did not get bigger when I zoomed in', severity annoying",
+    "Front-end lead: text-resize 'unclear: px-based CSS', browser-zoom test needed",
+    "Recurring since 2026-12-21; evidence is thin and conflicting (fix shipped 12-21 but learner still blocked and harness note still says px-based)"
+   ],
+   "acceptance": "A completed 200% text-resize probe (not skipped) on home, lesson, story and review pages shows no overflowX and no clipped or unchanged text; 72m's zoom scenario reproduced manually at 125% and 200%.",
+   "effort": "M",
+   "risk": "medium",
+   "auto_mergeable": false
+  },
+  {
+   "rank": 3,
+   "title": "Home page copy: cut the intro to one line that closes the account question and names the first action",
+   "why": "Three of six learners hesitated in the first minute on the home page: unsure about accounts, unsure what to do first, and put off by a long title-plus-description block. This is copy and spacing only, no layout change.",
+   "where": "Home page intro block: shorten the description and end with one plain line, e.g. 'No account needed. Tap any lesson to start.'",
+   "evidence": [
+    "14f UK: 'wasn't sure if I needed an account'; exact words that would have helped: 'No account needed. Tap any lesson to start.'",
+    "27m DE: 'lack of a clear call-to-action'",
+    "41m TR: 'no clear instructions on how to start'; wanted 'Tap any lesson to start learning'",
+    "Recurring since 2026-12-17; earlier copy passes shipped but the hesitation is still reported by three learners tonight"
+   ],
+   "acceptance": "A first-time visitor can quote, within 30 seconds of landing, whether an account is needed and what to tap first; the intro block is one short sentence plus the action line, verified by the next learner round.",
+   "effort": "S",
+   "risk": "low",
+   "auto_mergeable": true
+  }
+ ],
+ "blocking": [
+  {
+   "issue": "Four emoji on the returning-visitor review page fail contrast at ~1.96-1.97:1 (👧 🫛 🏹 🧍, 30px)",
+   "who": [
+    "low-vision and returning visitors"
+   ],
+   "evidence": "Measured probe returning-review/r02 shows four lowContrast entries; recurring since 2026-12-16 with different emoji failing each night despite four tile-level fix attempts (12-17, 12-18, 12-19, 12-21)."
+  },
+  {
+   "issue": "Browser text resize does not work for at least one learner, and the automated 200% check is inconclusive",
+   "who": [
+    "72m Brazil (zoomed to 125%, text did not grow)"
+   ],
+   "evidence": "72m BR: 'the text did not get bigger when I zoomed in', severity annoying; front-end lead: text-resize 'unclear, px-based CSS untested'. Evidence is thin and conflicting: a px-to-relative-units change shipped 2026-12-21, yet tonight's learner still could not enlarge text and the harness note still says px-based. Recurring since 2026-12-21."
+  },
+  {
+   "issue": "First-minute home page hesitation: learners are unsure whether an account is needed and what the first action is, and find the title/description too long",
+   "who": [
+    "14f UK",
+    "27m DE",
+    "41m TR"
+   ],
+   "evidence": "14f: 'wasn't sure if I needed an account', wanted 'No account needed. Tap any lesson to start.'; 27m: 'lack of a clear call-to-action'; 41m: 'no clear instructions on how to start'. Recurring since 2026-12-17 across three shipped copy passes, so the hesitation itself persists on the live page."
+  }
+ ],
+ "questions": [
+  "For the owner: 34f Japan asked for feedback on whether her pronunciation was correct. That is a new feature (possibly backend), so it is not proposed; does the owner want pronunciation checking on the roadmap, or should the lesson copy stay with 'Play it again if it did not sound right'?",
+  "For the owner: 58f UK still hesitated on the Hungarian title 'A szállást kérő róka' even though an English gloss shipped on 12-17/12-19. Is the gloss prominent enough, or does the owner consider the title itself teaching content that must stay unexplained on the home page?",
+  "Why did the 12-21 px-to-relative-units change not resolve 72m's zoom problem, and why does the harness still report px-based CSS? The discrepancy needs settling before trusting the text-resize acceptance test."
+ ]
+}
