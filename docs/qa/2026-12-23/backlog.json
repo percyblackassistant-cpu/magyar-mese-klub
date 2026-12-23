@@ -1,0 +1,82 @@
+{
+ "day": "2026-12-23",
+ "changes": [
+  {
+   "rank": 1,
+   "title": "Fix the review-page emoji contrast at the page level, not per tile",
+   "why": "Emoji at 1.97:1 are unreadable for low-vision users and make the trust-building review page look unfinished. Four consecutive tile-level fixes each missed new emoji, so the fix must stop depending on which emoji appear.",
+   "where": "Returning-visitor review page: darken the tile background or place every emoji on a high-contrast labelled tile so any future emoji passes by construction",
+   "evidence": [
+    "Measured probe returning-review/r02 tonight: 🌬️ 🌲 🦊 at 1.97:1, 30px",
+    "Recurring since 2026-12-16; tile-level fixes on 12-17, 12-18, 12-19 and 12-21 each left different emoji failing"
+   ],
+   "acceptance": "Probe on returning-review shows zero lowContrast entries, and the fix is structural so swapping emoji cannot regress it.",
+   "effort": "S",
+   "risk": "low",
+   "auto_mergeable": true
+  },
+  {
+   "rank": 2,
+   "title": "Add visible keyboard focus indicators and a pressed state to interactive elements",
+   "why": "A keyboard visitor currently cannot see where they are on the page, and tapping a play button gives no visible feedback, both undermine the 'finished and trustworthy' feel and are flagged blocking by both experts.",
+   "where": "Global CSS: a visible focus ring on all buttons and links; a distinct pressed/active style on play buttons (colour change or disabled-while-playing state)",
+   "evidence": [
+    "Senior product designer: keyboard-focus fail (blocking) and interactive-styling fail, play buttons show no visible change when pressed",
+    "Front-end and accessibility lead: keyboard-focus fail (blocking), citing the focusInvisible array in the measured probes"
+   ],
+   "acceptance": "Tabbing through home and lesson pages shows a visible focus ring on every stop; pressing a play button produces a visible state change. No layout shift.",
+   "effort": "S",
+   "risk": "low",
+   "auto_mergeable": true
+  },
+  {
+   "rank": 3,
+   "title": "Copy pass: make every Hungarian label self-translating in the first two minutes",
+   "why": "Beginners still stall on the site name, the story title and 'Prep' despite earlier gloss passes, and one learner did not know what the Play buttons were for. The hesitations persist, so the wording needs to be plainer and placed directly beside the Hungarian, not paraphrased elsewhere.",
+   "where": "Home page and lesson page copy only: e.g. 'Magyar Mese Klub, the Hungarian Story Club' directly beside the name; 'A szállást kérő róka, the fox asking for lodging' beside the title; replace the 'Prep' label with plain words such as 'Before the story: learn the new words'; under the play buttons: 'Tap ▶ Play, then say the word out loud. Play it again if it did not sound right.'; and one home-page line naming the first action, e.g. 'Start learning now, click any lesson below.'",
+   "evidence": [
+    "34f JP and 22f IT: did not understand 'Magyar Mese Klub', recurring since 2026-12-18",
+    "34f JP and 22f IT: did not understand 'Prep', recurring since 2026-12-18",
+    "58f UK: did not know what 'Level 1: A szállást kérő róka' means, recurring since 2026-12-19",
+    "58f UK: unsure of the purpose of the Play buttons",
+    "27m DE: home page lacks a clear call-to-action, severity annoying"
+   ],
+   "acceptance": "A true beginner can say in their own words what the site name means, what the story is about, what the first lesson step does, and what to do after tapping Play, without clicking anything first.",
+   "effort": "S",
+   "risk": "low",
+   "auto_mergeable": true
+  }
+ ],
+ "blocking": [
+  {
+   "issue": "Three emoji on the returning-visitor review page fail contrast at 1.97:1 (🌬️ 🌲 🦊, 30px).",
+   "who": [
+    "low-vision and returning learners"
+   ],
+   "evidence": "Measured probe returning-review/r02, recurring since 2026-12-16; tile-level fixes on 12-17, 12-18, 12-19 and 12-21 each left different emoji failing, and the page-level fix proposed on 12-22 has not cleared tonight's probe."
+  },
+  {
+   "issue": "Keyboard focus is not visible on any interactive element, and the senior designer additionally reports play buttons show no visible pressed state.",
+   "who": [
+    "keyboard and screen-magnifier users",
+    "all learners on the lesson play buttons"
+   ],
+   "evidence": "Both experts cite the focusInvisible array in the measured probes as a blocking fail; the designer separately fails interactive-styling because pressed buttons give no feedback. A first-time keyboard visitor cannot see where they are on the page."
+  },
+  {
+   "issue": "Beginners still hesitate at Hungarian labels in the first two minutes: 'Magyar Mese Klub' (2 learners), the story title 'A szállást kérő róka' (1), and 'Prep' (2), plus one learner unsure what the Play buttons do.",
+   "who": [
+    "34f JP A0",
+    "22f IT A2",
+    "58f UK A1",
+    "27m DE A2"
+   ],
+   "evidence": "Learner hesitations tonight; the site-name and Prep glosses are recurring since 2026-12-18 despite copy passes on 12-21 and 12-22, so the current wording is not landing, the hesitation itself persists, not a question of whether a fix shipped."
+  }
+ ],
+ "questions": [
+  "For the owner: learners asked for English translations beside the Hungarian text in lessons (14f UK). That is teaching-content policy, not site polish, so it is not a change I will make, does the owner want meaning-first support inside lessons, and in what form?",
+  "72m BR asked for a text-size button, but the 200% browser text-resize probe passes clean and he was using 125% browser zoom, which is page zoom rather than text sizing. Evidence is thin that anything is broken; is the default text size simply too small for some older eyes, and would the owner accept raising the base size instead of adding a control?",
+  "27m DE still missed a clear call-to-action on the home page after the 12-22 copy pass named the first action. Is the current first-action line specific enough, or should the copy pass replace it outright with 'Start learning now, click any lesson below.'?"
+ ]
+}
