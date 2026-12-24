@@ -1,0 +1,81 @@
+{
+ "day": "2026-12-24",
+ "changes": [
+  {
+   "rank": 1,
+   "title": "Structural contrast fix for every emoji on the review page",
+   "why": "Five consecutive fixes each missed new emoji; tonight brings four different failing emoji. The fix must make any emoji pass by construction, not per character.",
+   "where": "Returning-visitor review page: place every emoji on a fixed high-contrast labelled tile (dark background or outlined chip) so contrast cannot regress when emoji rotate.",
+   "evidence": [
+    "Probe returning-review/r02 tonight: 🌙 📅 🌲 💧 at 1.96-1.97:1, 30px",
+    "Recurring since 2026-12-16; carried over from today's earlier run, still measured failing tonight"
+   ],
+   "acceptance": "Probe on returning-review shows zero lowContrast entries, and the fix is structural so swapping emoji cannot regress it.",
+   "effort": "S",
+   "risk": "low",
+   "auto_mergeable": true
+  },
+  {
+   "rank": 2,
+   "title": "Make the English gloss the visible subtitle, not a side note",
+   "why": "Four copy passes have not stopped learners hesitating on the Hungarian title and site name, so the translations likely exist but are too subtle. The English must sit directly under the Hungarian at readable weight.",
+   "where": "Home page: render 'Szállást kérő róka' with 'The fox asking for lodging' immediately beneath it, and 'Magyar Mese Klub' with 'Hungarian Story Club' beneath it, same line height, no hover or tooltip.",
+   "evidence": [
+    "Tonight: 14f, 34f, 58f and 35m all hesitated on home-page Hungarian; 34f supplied the exact wording that would have helped",
+    "Recurring since 2026-12-19 across four prior copy passes"
+   ],
+   "acceptance": "A first-time visitor with zero Hungarian can say what the site and the story are called in English within the first screen, without scrolling or hovering.",
+   "effort": "S",
+   "risk": "low",
+   "auto_mergeable": true
+  },
+  {
+   "rank": 3,
+   "title": "Lesson-page copy: rename PREP and script the play loop",
+   "why": "Learners still stumble on the jargon word and on what to do with the play buttons; the fix is one self-explanatory heading plus one instruction line.",
+   "where": "Lesson page: change the step heading to 'Step 1: Learn the new words' and add one line under it: 'Tap ▶ Play, then say the word out loud. Play it again if it did not sound right. After all the words, start the games below.'",
+   "evidence": [
+    "Tonight: 35m did not understand 'PREP'; 34f and 58f unsure what play buttons do; 72m unsure what to do after playing",
+    "'PREP' recurring since 2026-12-19; after-play confusion recurring since 2026-12-21"
+   ],
+   "acceptance": "A true beginner can state what step 1 is for and what to do after playing, with no Hungarian knowledge and no guessing.",
+   "effort": "S",
+   "risk": "low",
+   "auto_mergeable": true
+  }
+ ],
+ "blocking": [
+  {
+   "issue": "Four emoji on the returning-visitor review page fail contrast at ~1.96-1.97:1 (🌙 📅 🌲 💧, 30px).",
+   "who": [
+    "low-vision returning visitors"
+   ],
+   "evidence": "Measured probe returning-review/r02 tonight; recurring since 2026-12-16, with tile-level fixes on 12-17, 12-18, 12-19, 12-21 and page-level fixes on 12-22 and 12-23 each leaving different emoji failing."
+  },
+  {
+   "issue": "4 of 6 learners hesitated on the home page because the Hungarian title and site name carry no visible meaning for them.",
+   "who": [
+    "14f UK",
+    "34f Japan",
+    "58f UK",
+    "35m Ghana"
+   ],
+   "evidence": "Tonight's learner hesitations on 'szállást kérő róka' and 'Magyar Mese Klub'; recurring since 2026-12-19 despite copy passes on 12-19, 12-21, 12-22 and 12-23, the glosses are not landing where learners look."
+  },
+  {
+   "issue": "On the lesson page, 'PREP' is still unexplained and learners do not know what the play buttons are for or what to do after playing.",
+   "who": [
+    "35m Ghana",
+    "34f Japan",
+    "58f UK",
+    "72m Brazil"
+   ],
+   "evidence": "Tonight's learner hesitations; 'PREP' recurring since 2026-12-19, after-play confusion recurring since 2026-12-21, the hesitation itself persists even though wording fixes were listed on prior nights."
+  }
+ ],
+ "questions": [
+  "Text-size evidence is thin: the 200% probe (07-font200) is clean, yet the senior designer calls the px-based test inconclusive and 72m found text small at 125% zoom. Verify with a real screen-reader/zoom pass before changing base font size.",
+  "Tonight's accessibility lead still lists missing focus indicators although a focus-indicator fix shipped 2026-12-23, confirm the fix covers every interactive element or treat the expert flag as stale.",
+  "For the owner: should the home page lead Hungarian-first with English subtitles (current direction), or English-first? This shapes all future copy and is a presentation choice, not teaching content."
+ ]
+}
