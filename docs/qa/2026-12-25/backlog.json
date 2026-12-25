@@ -1,0 +1,86 @@
+{
+ "day": "2026-12-25",
+ "changes": [
+  {
+   "rank": 1,
+   "title": "Structural contrast fix for every emoji on the review page",
+   "why": "Five fixes each missed different emoji; the fix must make any emoji pass by construction, not per character.",
+   "where": "Returning-visitor review page: place every emoji on a fixed high-contrast labelled tile (dark background or outlined chip) so rotation cannot regress contrast.",
+   "evidence": [
+    "Probe returning-review/r02 tonight: 🦊 🌬️ 🌙 🐕 at 1.97:1, 30px",
+    "Recurring since 2026-12-16"
+   ],
+   "acceptance": "Probe on returning-review shows zero lowContrast entries, and swapping emoji cannot regress it.",
+   "effort": "S",
+   "risk": "low",
+   "auto_mergeable": true
+  },
+  {
+   "rank": 2,
+   "title": "Copy: make the Prep heading self-explaining",
+   "why": "Three beginners tonight stopped at 'STEP 1: PREP' not knowing what the step does; the label must state its purpose in the same line.",
+   "where": "Lesson page heading: 'STEP 1: PREP, meet the new words before the story'. No layout change, text only.",
+   "evidence": [
+    "58f: 'Prep means learning the new words before the story'; 72m and 66f asked the same",
+    "Recurring since 2026-12-21"
+   ],
+   "acceptance": "A first-time A0 visitor can say what Step 1 is for before tapping anything.",
+   "effort": "S",
+   "risk": "low",
+   "auto_mergeable": true
+  },
+  {
+   "rank": 3,
+   "title": "Copy: answer the account and progress question in one line",
+   "why": "'No account needed' raises a follow-up question it should already answer: is progress saved, and what do I do first?",
+   "where": "Home page intro line: 'No account needed. Your progress is saved in this browser, tap Lesson 1 to start.' Text only.",
+   "evidence": [
+    "27m: wanted to know if progress saves without an account; 66f was unsure if an account was required and supplied working wording",
+    "Recurring since 2026-12-22"
+   ],
+   "acceptance": "A first-time visitor can say whether they need an account and whether progress persists, within the first minute.",
+   "effort": "S",
+   "risk": "low",
+   "auto_mergeable": true
+  }
+ ],
+ "blocking": [
+  {
+   "issue": "Four emoji on the returning-visitor review page fail contrast at 1.97:1 (🦊 🌬️ 🌙 🐕, 30px); per-character fixes keep missing new emoji.",
+   "who": [
+    "measured probe"
+   ],
+   "evidence": "Probe returning-review/r02 tonight; recurring since 2026-12-16, five consecutive page-level fix attempts each left different emoji failing."
+  },
+  {
+   "issue": "Beginners do not understand what 'PREP' means on the lesson page and hesitate before the first step.",
+   "who": [
+    "58f UK A1",
+    "72m Brazil A0",
+    "66f Sweden A1"
+   ],
+   "evidence": "Three of six learners tonight asked for a plain explanation next to the 'STEP 1: PREP' heading; recurring since 2026-12-21 across three copy passes."
+  },
+  {
+   "issue": "'No account needed' leaves learners unsure whether their progress is saved and what to do first.",
+   "who": [
+    "27m Germany A2",
+    "66f Sweden A1"
+   ],
+   "evidence": "27m: 'helpful to know if I could save my progress without an account'; 66f supplied the wording that would have helped; recurring since 2026-12-22."
+  },
+  {
+   "issue": "One older learner at 125% browser zoom found body text too small; evidence is thin because the 200% probe only checks overflow, not whether text actually resizes.",
+   "who": [
+    "72m Brazil A0"
+   ],
+   "evidence": "72m rated small text 'annoying'; probe 07-font200 shows no overflow tonight, but that does not prove font-size scaling; open since 2026-12-21, still unverified."
+  }
+ ],
+ "questions": [
+  "For the owner: the home-page Hungarian gloss change proposed earlier today (site name and story title subtitled in English), two learners tonight still hesitated on 'Magyar Mese Klub'; please confirm the intended wording, since teaching-content phrasing is yours.",
+  "For the owner: 27m asked for a worked example of the play-and-repeat instruction; adding a demonstration may edge into content, so this is a question, not a change.",
+  "Evidence is thin on text resizing: the 200% probe checks overflow only. Ask dev to verify computed font-size actually scales before treating 72m's complaint as fixed or unfixed.",
+  "Experts disagree on navigation consistency and keyboard operability; a neutral re-test is needed before acting on either."
+ ]
+}
