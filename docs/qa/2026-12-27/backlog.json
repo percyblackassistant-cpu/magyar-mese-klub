@@ -1,0 +1,94 @@
+{
+ "day": "2026-12-27",
+ "changes": [
+  {
+   "rank": 1,
+   "title": "Structural page-level contrast fix for every emoji on the review page",
+   "why": "The same failure has recurred five nights running with a different set of emoji each time, so patching individual characters cannot work; the fix must be applied to the container or page so any emoji placed there inherits sufficient contrast.",
+   "where": "Returning-visitor review page (returning-review/r02-review)",
+   "evidence": [
+    "Measured probe returning-review/r02-review: 🧍, 🪺, 📅 at 1.97:1, 30px",
+    "Recurring since 2026-12-22: four to five emoji failing at ~1.96, 1.97:1 every night despite per-character fixes on 12-22, 12-23, 12-24 and 12-25"
+   ],
+   "acceptance": "A re-run of the review-page probe reports zero lowContrast emoji, and adding a new emoji to the page cannot reintroduce a failure because contrast is set at the page/container level.",
+   "effort": "S",
+   "risk": "low",
+   "auto_mergeable": true
+  },
+  {
+   "rank": 2,
+   "title": "Lesson-page copy: make the Prep heading self-explaining and script the play loop",
+   "why": "Three of six learners tonight did not know what 'PREP' meant and two did not know what to do with the Play buttons; a beginner hesitating at step one of the lesson stalls the whole first session.",
+   "where": "Lesson page, 'STEP 1: PREP' heading and the word-list play controls",
+   "evidence": [
+    "34f: 'the meaning of STEP 1: PREP' confused her; wanted 'Prep means learning the new words before the story.'",
+    "72m and 22f: same 'PREP' hesitation, same requested wording",
+    "27m and 34f: did not know how to pronounce or what to do after playing; wanted 'Tap ▶ Play, then say the word out loud. Play it again if it did not sound right.'",
+    "Recurring since 2026-12-23 (2 learners on 'Prep', 1 on Play buttons) and 2026-12-24 (PREP still unexplained)"
+   ],
+   "acceptance": "The heading reads with a one-line plain-English explanation (e.g. 'STEP 1: PREP, learn the new words before the story'), and a one-line instruction under the word list says 'Tap ▶ Play, then say the word out loud. Play it again if it did not sound right.' A beginner can state what Prep is for and what to do after tapping Play without asking.",
+   "effort": "S",
+   "risk": "low",
+   "auto_mergeable": true
+  },
+  {
+   "rank": 3,
+   "title": "Home-page copy: gloss the Hungarian name and lesson title, and name the first action",
+   "why": "Four of six learners hesitated on the home page because the site name and lesson title are Hungarian with no visible meaning, and one could not see how to begin; this is the first thing a first-time visitor reads, so unexplained Hungarian here costs trust in the first minute.",
+   "where": "Home page: next to the 'Magyar Mese Klub' logo/wordmark, next to the first lesson title, and one start line above the lesson list",
+   "evidence": [
+    "27m: confused by 'Magyar Mese Klub'; wanted 'Hungarian Story Club'",
+    "58f: confused by the lesson title 'A szállást kérő róka'; wanted 'the fox asking for lodging'",
+    "14f: wanted brief translations next to Hungarian phrases on the home page",
+    "22f: 'lack of clear instructions on how to start'; wanted 'Tap any lesson to start learning'",
+    "Recurring since 2026-12-23 ('Magyar Mese Klub' 2 learners) and 2026-12-24 (4 of 6 learners hesitated on untranslated Hungarian)"
+   ],
+   "acceptance": "The site name shows a small English gloss ('Hungarian Story Club'), the first lesson title shows its English meaning, and one line above the lesson list says 'Tap any lesson to start learning, no account needed.' A true beginner can say what the site is called and what to tap first within the first minute.",
+   "effort": "S",
+   "risk": "low",
+   "auto_mergeable": true
+  }
+ ],
+ "blocking": [
+  {
+   "issue": "Three emoji on the returning-visitor review page fail contrast at 1.97:1 (🧍 🪺 📅, 30px)",
+   "who": [
+    "58f (review page hesitation)",
+    "measured probe returning-review/r02-review"
+   ],
+   "evidence": "Measured facts show 1.97:1 contrast on three 30px emoji; recurring since 2026-12-22 with different emoji failing each night (👧 🫛 🏹 🧍, then 🌬️ 🌲 🦊, then 🌙 📅 🌲 💧, then 🦊 🌬️ 🌙 🐕), so per-character fixes keep missing new emoji."
+  },
+  {
+   "issue": "Beginners do not understand what 'STEP 1: PREP' means or what to do with the Play buttons",
+   "who": [
+    "34f Japan A0",
+    "72m Brazil A0",
+    "22f Italy A2",
+    "27m Germany A2 (play loop)"
+   ],
+   "evidence": "Three learners independently asked for a plain-language explanation of 'PREP' and two asked for the play-and-repeat loop to be spelled out; recurring since 2026-12-23 (2 learners) and 2026-12-24."
+  },
+  {
+   "issue": "Hungarian labels on the home page ('Magyar Mese Klub', lesson title 'A szállást kérő róka') carry no visible meaning for beginners, and one learner could not see how to start",
+   "who": [
+    "14f UK A1",
+    "27m Germany A2",
+    "58f UK A1",
+    "22f Italy A2"
+   ],
+   "evidence": "Four of six learners hesitated on the home page over untranslated Hungarian or missing start instructions; recurring since 2026-12-23 ('Magyar Mese Klub' 2 learners) and 2026-12-24 (4 of 6 learners)."
+  },
+  {
+   "issue": "One learner on a laptop at 125% browser zoom found the text too small to read without zooming further",
+   "who": [
+    "72m Brazil A0"
+   ],
+   "evidence": "Single learner report tonight; evidence is thin, the automated 200% font probe (desktop-first-visit/07-font200) shows no overflow, no small targets and no tiny mobile text, so this may be a base-size preference rather than a defect."
+  }
+ ],
+ "questions": [
+  "For the owner: may the site name 'Magyar Mese Klub' carry a visible English gloss ('Hungarian Story Club'), and may lesson titles show English meanings? This touches how Hungarian is presented, so it needs owner approval before the copy ships.",
+  "For the owner: learner 72m found the base text too small at 125% zoom, but the automated 200% probe is clean, is the base font size a deliberate design choice, or should it be raised one step? Evidence is thin (one learner, one night).",
+  "For the owner: the 58f reviewer also wanted 'a brief explanation of what each level and lesson entails' on the home page, is a one-line-per-lesson description acceptable within the current teaching approach, or should lesson descriptions stay minimal?"
+ ]
+}
