@@ -819,6 +819,7 @@ async function renderLevels() {
         <section class="level-block" id="${esc(level.id)}" aria-labelledby="level-h-${esc(level.id)}">
           <div class="level-head">
             <h2 id="level-h-${esc(level.id)}">${esc(level.title)}</h2>
+            ${level.homeGloss ? `<p class="lesson-gloss">${esc(level.homeGloss)}</p>` : ''}
             ${level.subtitle ? `<p class="level-sub">${esc(level.subtitle)}</p>` : ''}
             <p class="level-note">Each lesson preps eight words, then unlocks the scene those words are spoken in.</p>
           </div>
