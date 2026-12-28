@@ -1,0 +1,93 @@
+{
+ "day": "2026-12-28",
+ "changes": [
+  {
+   "rank": 1,
+   "title": "Structural page-level contrast fix for every emoji on the review page",
+   "why": "The same failure has recurred six nights running with different emoji each time, so patching individual characters cannot work; contrast must be inherited from the container so any emoji placed there passes.",
+   "where": "Returning-visitor review page (returning-review/r02-review)",
+   "evidence": [
+    "Probe r02-review: 🌰 🧹 🤫 💧 at 1.97:1, 30px",
+    "Recurring since 2026-12-22 with a new emoji set every night"
+   ],
+   "acceptance": "A re-run of the review-page probe reports zero lowContrast emoji, and adding a new emoji cannot reintroduce a failure because contrast is set at page/container level.",
+   "effort": "S",
+   "risk": "low",
+   "auto_mergeable": true
+  },
+  {
+   "rank": 2,
+   "title": "Home-page copy: gloss the Hungarian name and story title, and answer the account question in one line",
+   "why": "Four of six learners hesitated at 'Magyar Mese Klub' or 'A szállást kérő róka' because neither carries visible meaning, and one could not tell whether an account would be needed later; these are first-two-minutes hesitations on the entry page.",
+   "where": "Home page: site name, featured story title, and the 'No account needed' line",
+   "evidence": [
+    "14f and 27m: wanted 'The title means the fox asking for lodging' next to the title",
+    "34f and 35m: wanted 'Hungarian Story Club' next to the site name",
+    "58f: unsure if an account is needed later or if everything is free",
+    "Recurring since 2026-12-23"
+   ],
+   "acceptance": "A first-time visitor can say what the site name and featured title mean, and whether an account or payment is ever required, without leaving the home page.",
+   "effort": "S",
+   "risk": "low",
+   "auto_mergeable": true
+  },
+  {
+   "rank": 3,
+   "title": "Lesson-page copy: make the Prep heading self-explaining and script the play loop",
+   "why": "A beginner hesitating at step one stalls the whole first session; tonight learners again did not know what PREP meant or what to do after playing the words.",
+   "where": "Lesson page: the Prep step heading and the word-list play controls",
+   "evidence": [
+    "34f: confused by 'PREP'; wanted 'Prep means learning the new words before the story'",
+    "27m: wanted 'Played all eight? Start the games below.'",
+    "58f and 72m: unsure whether to play all words first or start the games",
+    "Recurring since 2026-12-23"
+   ],
+   "acceptance": "A true beginner can state what the first step is for and what to do after playing the words, using only the text on the lesson page.",
+   "effort": "S",
+   "risk": "low",
+   "auto_mergeable": true
+  }
+ ],
+ "blocking": [
+  {
+   "issue": "Four emoji on the returning-visitor review page fail contrast at 1.97:1 (🌰 🧹 🤫 💧, 30px).",
+   "who": [
+    "measured probe returning-review/r02-review"
+   ],
+   "evidence": "Recurring since 2026-12-22: a different set of four to five emoji fails every night despite per-character fixes on 12-22, 12-23, 12-24, 12-25 and 12-27."
+  },
+  {
+   "issue": "Beginners hesitate at Hungarian labels on the home page: 'A szállást kérő róka' (2 learners) and 'Magyar Mese Klub' (2 learners) carry no visible meaning.",
+   "who": [
+    "14f UK A1",
+    "27m DE A2",
+    "34f JP A0",
+    "35m GH A1"
+   ],
+   "evidence": "Recurring since 2026-12-23; tonight 4 of 6 learners again asked for an English gloss next to the title and site name."
+  },
+  {
+   "issue": "On the lesson page learners hesitate at 'PREP' and do not know what to do after playing the words.",
+   "who": [
+    "34f JP A0",
+    "27m DE A2",
+    "58f UK A1",
+    "72m BR A0"
+   ],
+   "evidence": "Recurring since 2026-12-23; tonight one learner wanted 'Prep means learning the new words before the story' and two wanted 'Played all eight? Start the games below.'"
+  },
+  {
+   "issue": "Text-resize is unverified: the harness note says 'inconclusive: px-based CSS', and one learner at 125% zoom found body text too small.",
+   "who": [
+    "senior product designer",
+    "front-end and accessibility lead",
+    "72m BR A0"
+   ],
+   "evidence": "Both experts mark text-resize unclear and request a real browser-zoom test; the 07-font200 probe only checks overflow, not whether text actually rescales. Evidence is thin."
+  }
+ ],
+ "questions": [
+  "For the owner: should the story title 'A szállást kérő róka' be glossed in English on the home page, or is exposing learners to the untranslated title part of the teaching approach?",
+  "Run a real browser-zoom test to 200% to verify text actually rescales; the current probe is inconclusive (px-based CSS) and the 125% learner report is a single data point, so evidence is thin."
+ ]
+}
