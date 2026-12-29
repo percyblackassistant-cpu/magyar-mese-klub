@@ -1,0 +1,89 @@
+{
+ "day": "2026-12-29",
+ "changes": [
+  {
+   "rank": 1,
+   "title": "Structural page-level contrast fix for every emoji on the review page, and verify it actually lands",
+   "why": "The same failure has recurred across seven nights with different emoji each time, and a structural fix has been listed on four separate nights without tonight's probe passing. Patching characters is proven futile; the fix must be set at container/page level and confirmed by re-running the probe, not just listed.",
+   "where": "Returning-visitor review page (returning-review/r02-review)",
+   "evidence": [
+    "Probe r02-review tonight: 🤴 🌙 🐕 🏹 at 1.96-1.97:1, 30px",
+    "Recurring since 2026-12-22 with a new emoji set every night; structural fix listed 12-24, 12-25, 12-27, 12-28 yet probe still fails"
+   ],
+   "acceptance": "A re-run of the review-page probe reports zero lowContrast emoji, and a spot-check adding a new emoji to the container also passes, because contrast is inherited at page/container level.",
+   "effort": "S",
+   "risk": "low",
+   "auto_mergeable": true
+  },
+  {
+   "rank": 2,
+   "title": "Add a visible focus indicator to every interactive element",
+   "why": "Two independent experts fail this as blocking and the probe confirms it: a keyboard-only visitor tabs through Skip to main content, Report a problem, ← level map and Play buttons with no visible indication of where they are, so they cannot confidently start or recover.",
+   "where": "All interactive elements site-wide, starting with the four named elements",
+   "evidence": [
+    "Senior product designer: keyboard-focus fail, blocking, probe 'focusInvisible' on Skip to main content, Report a problem, ← level map, Play buttons",
+    "Front-end/accessibility lead: same fail, same elements, WCAG non-compliance"
+   ],
+   "acceptance": "Tabbing through the home and lesson pages shows a clearly visible focus ring on every interactive element, and a re-run of the focus probe reports no focusInvisible entries.",
+   "effort": "S",
+   "risk": "low",
+   "auto_mergeable": true
+  },
+  {
+   "rank": 3,
+   "title": "Lesson-page copy: replace 'Prep' with a self-explaining heading and script the play buttons",
+   "why": "Three of six learners hesitated at the first lesson step tonight: they did not know what 'Prep' means, what the play buttons do, or whether the words must be played in order. This is exactly the first-two-minutes hesitation the owner wants removed.",
+   "where": "Lesson page: the Prep heading and the line introducing the word list",
+   "evidence": [
+    "66f: did not know what 'Prep' means; wanted 'Prep means learning the new words before the story'",
+    "34f: unsure if words must be played in order; wanted 'Play the words in any order'",
+    "72m: wanted 'Click the play button to hear the word pronounced'",
+    "Recurring since 2026-12-24"
+   ],
+   "acceptance": "A first-time true beginner can say, unprompted, what the first step is for, what the play buttons do, and that order does not matter, without leaving the lesson page.",
+   "effort": "S",
+   "risk": "low",
+   "auto_mergeable": true
+  }
+ ],
+ "blocking": [
+  {
+   "issue": "Four emoji on the returning-visitor review page fail contrast at 1.96-1.97:1 (🤴 🌙 🐕 🏹, 30px).",
+   "who": [
+    "returning visitors on the review page"
+   ],
+   "evidence": "Probe returning-review/r02-review, tonight. A structural page-level fix has been listed as a change on 2026-12-24, 12-25, 12-27 and 12-28, yet tonight's probe still fails with a new emoji set, recurring since 2026-12-22. Either the fix is not shipping or it is not truly structural; per-character patching demonstrably cannot work."
+  },
+  {
+   "issue": "Keyboard focus indicators are invisible on Skip to main content, Report a problem, ← level map and the Play buttons.",
+   "who": [
+    "keyboard-only visitors",
+    "screen-reader users"
+   ],
+   "evidence": "Both the senior product designer and the front-end/accessibility lead fail the keyboard-focus criterion as blocking, citing probe output 'focusInvisible' on the same elements. A keyboard-only first-time visitor cannot see where they are on the page."
+  },
+  {
+   "issue": "Beginners hesitate on the lesson page: 'Prep' is unexplained and the play buttons' purpose and order are unclear.",
+   "who": [
+    "34f Japan A0",
+    "72m Brazil A0",
+    "66f Sweden A1"
+   ],
+   "evidence": "34f was not sure whether the words must be played in order; 72m wanted 'Click the play button to hear the word pronounced'; 66f did not know what 'Prep' means. Recurring since 2026-12-24. The hesitation itself is what recurs; the copy fix must make the heading and button purpose self-explaining."
+  },
+  {
+   "issue": "Hungarian text on the home page ('Magyar Mese Klub', 'A szállást kérő róka') carries no visible meaning for beginners.",
+   "who": [
+    "14f UK A1",
+    "34f Japan A0",
+    "66f Sweden A1"
+   ],
+   "evidence": "Three of six learners hesitated on the home page wanting a translation next to the Hungarian name and title; 66f suggested 'Hungarian Story Club'. Recurring since 2026-12-23 and already proposed in today's earlier run, so it is not re-ranked as new, but it remains unresolved in learner evidence."
+  }
+ ],
+ "questions": [
+  "For the owner: is showing an English gloss next to Hungarian titles on the home page ('Magyar Mese Klub, Hungarian Story Club') acceptable, or should the Hungarian-first presentation be preserved? This is a presentation/copy question, not a change to teaching content.",
+  "The 125%-zoom small-text complaint (58f, and 72m's zoomed browser) recurs since 2026-12-25 but evidence is thin: only one or two learners, and the 200% probe checks overflow only, not whether text actually resizes. Worth a probe that verifies real text scaling before spending a change on it.",
+  "The structural emoji contrast fix has been listed on four nights without the probe passing, is the change actually being deployed, and if so, why does the probe still fail?"
+ ]
+}
