@@ -53,7 +53,7 @@ main:focus{outline:none}
   transition:border-color .18s ease;
 }
 .report-link:hover{border-color:#bda98c}
-.report-link:focus-visible{outline:2px solid var(--paprika);outline-offset:3px}
+.report-link:focus{outline:2px solid var(--paprika);outline-offset:3px}
 .masthead.masthead-slim{padding:14px 0 0;background:none;border-bottom:0}
 .masthead.masthead-slim .wrap{padding-top:0;display:flex;justify-content:flex-end}
 .masthead.masthead-slim .report-link{position:static}
@@ -353,13 +353,13 @@ a.lesson-item:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(60,40
 .chip.muted{background:#f0ecdf;color:#6f6247;border-color:#e3d6bf}
 
 /* focus */
-a:focus-visible,
-button:focus-visible,
-input:focus-visible,
-select:focus-visible,
-textarea:focus-visible,
-summary:focus-visible,
-[tabindex]:not([tabindex="-1"]):focus-visible{
+a:focus,
+button:focus,
+input:focus,
+select:focus,
+textarea:focus,
+summary:focus,
+[tabindex]:not([tabindex="-1"]):focus{
   outline:2px solid var(--paprika);outline-offset:3px;
 }
 .sr-only{
