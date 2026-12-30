@@ -1,0 +1,79 @@
+{
+ "day": "2026-12-30",
+ "changes": [
+  {
+   "rank": 1,
+   "title": "Structural page-level contrast fix for every emoji on the review page, verified by a passing re-probe",
+   "why": "Patching individual emoji characters is proven futile: four nights of structural fixes have been listed and the probe still fails with a new emoji set each time. The fix must be inherited at container/page level so any future emoji passes automatically.",
+   "where": "Returning-visitor review page (returning-review/r02-review)",
+   "evidence": [
+    "Probe r02-review tonight: 🦊 📅 🌲 🐕 at 1.96-1.97:1, 30px",
+    "Recurring since 2026-12-22; structural fix listed on 12-24, 12-25, 12-27, 12-28 yet tonight's probe still fails"
+   ],
+   "acceptance": "Re-running the review-page probe reports zero lowContrast emoji, and a spot-check adding a new emoji to the container also passes because contrast is inherited, not set per character.",
+   "effort": "S",
+   "risk": "low",
+   "auto_mergeable": true
+  },
+  {
+   "rank": 2,
+   "title": "Add a visible focus indicator to every interactive element",
+   "why": "Two independent experts fail this and one calls it blocking: a keyboard-only visitor tabs through Skip to main content, Report a problem, ← level map and Play buttons with no visible cue, so they cannot confidently start or recover. This is a state/indicator fix, not a layout change.",
+   "where": "All interactive elements site-wide, starting with the four named elements",
+   "evidence": [
+    "Front-end/accessibility lead: keyboard-operable FAIL (blocking), probe shows invisible focus on Skip to main content, Report a problem, ← level map, Play buttons",
+    "Senior product designer independently lists visible focus indicators as a top change"
+   ],
+   "acceptance": "Tabbing through the four named elements shows a clearly visible focus ring on each, and a re-run of the focus probe reports no invisible-focus findings on any interactive element.",
+   "effort": "S",
+   "risk": "low",
+   "auto_mergeable": true
+  },
+  {
+   "rank": 3,
+   "title": "Copy: make the Prep heading self-explaining and name the first action on the home page",
+   "why": "These are the two hesitations standing between a first-time visitor and their first two minutes, and both have recurred across nights in learner quotes. Pure copy fixes, no layout touched.",
+   "where": "Lesson page Prep heading; home page above the lesson list",
+   "evidence": [
+    "3 of 6 learners tonight did not understand 'PREP' (14f, 58f, 72m); 58f also wanted to know how to use the play buttons. Recurring since 2026-12-25.",
+    "4 of 6 learners tonight hesitated on what to do first on the home page; 72m proposed the exact line 'Start with Lesson 1 if you are a beginner.' Recurring since 2026-12-27."
+   ],
+   "acceptance": "The Prep heading reads something like 'STEP 1: PREP, learn the new words before the story' with a one-line cue for the play buttons, and the home page carries one plain line such as 'New here? Start with Lesson 1 below.' A first-time A0/A1 learner can say in their own words what Prep is for and what to click first without asking.",
+   "effort": "S",
+   "risk": "low",
+   "auto_mergeable": true
+  }
+ ],
+ "blocking": [
+  {
+   "issue": "Emoji on the returning-visitor review page fail contrast at ~1.97:1; a structural page-level fix has been listed on four nights yet tonight's probe fails again with a fresh set of emoji (🦊 📅 🌲 🐕, 30px).",
+   "who": [
+    "returning learners on the review page"
+   ],
+   "evidence": "Probe returning-review/r02-review tonight: four emoji at 1.96-1.97:1, 30px. Recurring since 2026-12-22 with different emoji each night; structural fixes listed 12-24, 12-25, 12-27, 12-28 without a passing re-probe."
+  },
+  {
+   "issue": "No visible focus indicator on interactive elements, so a keyboard-only visitor cannot see where they are when tabbing through Skip to main content, Report a problem, ← level map, and Play buttons.",
+   "who": [
+    "keyboard and screen-magnifier users",
+    "the 72m learner already browsing at 125% zoom"
+   ],
+   "evidence": "Front-end/accessibility lead: keyboard-operable FAIL, blocking, probe shows invisible focus on the four named elements. Senior product designer flags the same gap. First appeared in today's run, so not counted as a prior night, but two independent experts agree it is blocking."
+  },
+  {
+   "issue": "First-two-minutes hesitation: beginners do not understand 'STEP 1: PREP' and several cannot see the first action on the home page.",
+   "who": [
+    "14f A1",
+    "58f A1",
+    "72m A0",
+    "27m A2",
+    "41m B1"
+   ],
+   "evidence": "Tonight 3 of 6 learners stumbled on 'PREP' (one called it annoying) and 4 of 6 hesitated on the home page about what to do first, one suggesting the exact line 'Start with Lesson 1 if you are a beginner.' Recurring since 2026-12-25 (Prep) and 2026-12-27 (first action); the hesitation persists in tonight's quotes regardless of what shipped earlier."
+  }
+ ],
+ "questions": [
+  "Two learners (34f A0, 58f A1) wanted a short explanation of what each level entails and an English gloss next to Hungarian level/lesson titles. Since titles are teaching content, this is the owner's call: may we add one-line English glosses or level descriptions, and if so, what should they say?",
+  "Text-resize remains unverified: the harness note says the 200% check is inconclusive due to px-based CSS, and one learner at 125% zoom found body text small. The evidence is thin, one learner, no passing probe, so no change is proposed tonight; can we run a real text-resize probe before touching any font sizes?"
+ ]
+}
