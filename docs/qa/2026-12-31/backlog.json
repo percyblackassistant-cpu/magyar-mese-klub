@@ -1,0 +1,91 @@
+{
+ "day": "2026-12-31",
+ "changes": [
+  {
+   "rank": 1,
+   "title": "Structural page-level contrast fix for every emoji on the review page, verified by a passing re-probe",
+   "why": "Patching emoji one by one is proven futile: six nights of fixes are on record and tonight's probe fails again with three different characters. The fix must be inherited at the container/page level so any future emoji passes automatically.",
+   "where": "Returning-visitor review page (returning-review/r02-review)",
+   "evidence": [
+    "Probe r02-review tonight: 🕊️ 🧍 🌬️ at 1.97:1, 30px",
+    "Recurring since 2026-12-22; structural fixes listed on 12-24, 12-25, 12-27, 12-28, 12-29 and in yesterday's run, yet tonight's probe still fails"
+   ],
+   "acceptance": "Re-running the review-page probe reports zero lowContrast emoji, and a spot-check adding a new emoji to the same container also passes because contrast is inherited, not set per character.",
+   "effort": "S",
+   "risk": "low",
+   "auto_mergeable": true
+  },
+  {
+   "rank": 2,
+   "title": "Lesson-page copy: replace the 'Prep' heading with self-explaining wording and script the play loop",
+   "why": "Learners still hesitate at 'Prep' tonight - the hesitation itself is the problem to fix, regardless of what earlier runs listed. A true beginner cannot tell that this step means learning the words before the story, and after playing a word they don't know whether to repeat it or move on.",
+   "where": "Lesson page, Step 1 heading and the word-card play buttons",
+   "evidence": [
+    "34f Japan (A0): did not understand what 'Prep' means; wanted 'Prep means learning the new words before the story'",
+    "58f UK (A1): wanted 'Preparation: learn these words first' next to 'STEP 1: PREP'",
+    "72m Brazil (A0): wanted 'Tap ▶ Play, then say the word out loud. Play it again if it did not sound right.'",
+    "Same hesitation in the blocking lists of 12-27, 12-28 and 12-29 - recurring since 2026-12-27"
+   ],
+   "acceptance": "The step heading reads 'Step 1: Learn the words (Prep)' or equivalent with a one-line subtitle 'Learn these words before the story'; each play button area carries the instruction 'Tap ▶ Play, then say the word out loud. Play it again if it did not sound right.' A first-time A0 learner can say aloud what Step 1 is for without guessing.",
+   "effort": "S",
+   "risk": "low",
+   "auto_mergeable": true
+  },
+  {
+   "rank": 3,
+   "title": "Home-page copy: one-line intro at the top plus an English gloss beside the Hungarian title",
+   "why": "Five of six learners hesitated on the home page tonight: the Hungarian title 'A szállást kérő róka' is opaque to beginners, and three asked for a short summary saying what the site is and what to click first. This is pure copy - no layout change - and it removes the largest first-two-minutes hesitation.",
+   "where": "Home page: one line above or beside the hero content, and a gloss directly beside the lesson title",
+   "evidence": [
+    "14f UK and 34f Japan independently supplied the gloss: the title means 'the fox asking for lodging' (title hesitation recurring since 2026-12-27)",
+    "58f UK: wanted 'Learn Hungarian with cartoons. Start with Lesson 1.' at the top",
+    "22f Italy and 27m Germany: wanted a brief introduction/summary of what the site offers at the top"
+   ],
+   "acceptance": "The home page shows one sentence such as 'Learn Hungarian with cartoons. Start with Lesson 1 below.' near the top, and the story title appears as 'A szállást kérő róka - The fox asking for lodging'. A first-time visitor can state what the site is and name the first click within seconds.",
+   "effort": "S",
+   "risk": "low",
+   "auto_mergeable": true
+  }
+ ],
+ "blocking": [
+  {
+   "issue": "Three emoji on the returning-visitor review page fail contrast at 1.97:1 (🕊️ 🧍 🌬️, 30px)",
+   "who": [
+    "returning visitors on the review page"
+   ],
+   "evidence": "Probe returning-review/r02-review tonight; recurring since 2026-12-22, with a structural fix listed on 12-24, 12-25, 12-27, 12-28 and 12-29 yet tonight's probe still fails with a fresh emoji set"
+  },
+  {
+   "issue": "Beginners hesitate at 'STEP 1: PREP' on the lesson page and don't know what to do with the Play buttons",
+   "who": [
+    "34f Japan A0",
+    "58f UK A1",
+    "72m Brazil A0"
+   ],
+   "evidence": "Two learners tonight could not say what 'Prep' means ('Prep means learning the new words before the story' is what they wanted); a third wanted 'Tap ▶ Play, then say the word out loud'. The same hesitation appears in the blocking lists of 12-27, 12-28 and 12-29, so it is recurring since 2026-12-27"
+  },
+  {
+   "issue": "The Hungarian title 'A szállást kérő róka' on the home page carries no visible meaning, and three learners wanted a one-line intro saying what the site is and where to start",
+   "who": [
+    "14f UK A1",
+    "34f Japan A0",
+    "27m Germany A2",
+    "58f UK A1",
+    "22m Italy A2"
+   ],
+   "evidence": "Two learners independently supplied the exact gloss they needed ('the fox asking for lodging'); three others asked for a top-of-page summary like 'Learn Hungarian with cartoons. Start with Lesson 1.' Title hesitation is recurring since 2026-12-27"
+  },
+  {
+   "issue": "One learner at 125% browser zoom found body text too small",
+   "who": [
+    "72m Brazil A0"
+   ],
+   "evidence": "Learner quote tonight; the 200%-font probe (07-font200) passes with no overflow or small targets, so the evidence that a real resize problem exists is thin - flagging, not fixing"
+  }
+ ],
+ "questions": [
+  "Both experts fail 'multiple navigation methods' and suggest site search or a sitemap - that is a new feature, so it is the owner's call, not a change I am proposing.",
+  "The 125%-zoom learner found body text small, but the 200% font probe passes cleanly - evidence is thin. Owner to decide whether body base size should be raised a notch; I am not changing layout on one quote.",
+  "For the owner: the fixes for 'Prep' and the Hungarian title have been listed as changes since 2026-12-27, yet learners still hesitate at both tonight - please confirm whether those copy changes actually shipped, because if they did, the wording used is not the wording learners asked for."
+ ]
+}
