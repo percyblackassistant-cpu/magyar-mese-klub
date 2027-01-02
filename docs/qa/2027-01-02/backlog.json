@@ -1,0 +1,82 @@
+{
+ "day": "2027-01-02",
+ "changes": [
+  {
+   "rank": 1,
+   "title": "Structural contrast fix for review-page emoji that survives a re-probe",
+   "why": "The same failure has been listed four nights running (12-28 to 12-30, again tonight) with a fresh emoji set each time, which means the previous per-instance approach keeps missing emoji. A single structural rule covering every emoji on the review page is the only way to stop the whack-a-mole.",
+   "where": "Returning-visitor review page (returning-review/r02-review)",
+   "evidence": [
+    "Measured probe returning-review/r02-review: 🤴 🕊️ 🫛 🏹 at 1.97:1, 30px",
+    "Identical failures on 2026-12-28 (🌰 🧹 🤫 💧), 12-29 (🤴 🌙 🐕 🏹) and 12-30 (🦊 📅 🌲 🐕)"
+   ],
+   "acceptance": "A fresh probe of the review page returns an empty lowContrast array, and the fix is defined as a page-level rule (e.g. a background chip or text-shadow behind every emoji) rather than per-emoji overrides, so any future emoji is covered.",
+   "effort": "M",
+   "risk": "medium",
+   "auto_mergeable": false
+  },
+  {
+   "rank": 2,
+   "title": "Gloss the story title on the home page in one line of English",
+   "why": "Four of six learners tonight could not understand the Hungarian title, three rating it 'annoying', and all four proposed the same remedy. This is the single biggest first-two-minutes hesitation on the site and it is pure copy.",
+   "where": "Home page, directly under or beside the story title 'A szállást kérő róka'",
+   "evidence": [
+    "14f UK: 'The title means the fox asking for lodging' (annoying)",
+    "34f Japan: same wording, annoying",
+    "58f UK: same wording, annoying",
+    "35m Ghana: asked for a gloss/tooltip of Hungarian terms on the home page, annoying",
+    "Recurring since 2026-12-28 (2 learners then, 4 tonight)"
+   ],
+   "acceptance": "A first-time visitor who reads no Hungarian can say within ten seconds what the story is about. Proposed wording: a small line under the title reading 'The fox asking for a place to stay'. The Hungarian title itself is untouched.",
+   "effort": "S",
+   "risk": "low",
+   "auto_mergeable": true
+  },
+  {
+   "rank": 3,
+   "title": "Make the Prep heading self-explaining on the lesson page",
+   "why": "The A0 learner could not interpret 'STEP 1: PREP' and a second learner was unsure whether playing the words was required before the games. The heading should state what the step is for, removing the guesswork.",
+   "where": "Lesson page, the 'STEP 1: PREP' heading",
+   "evidence": [
+    "34f Japan A0: did not know what 'PREP' means; proposed 'Prep means learning the new words before the story' (annoying)",
+    "72m Brazil A0: unsure whether to play all words first or start with the games (minor)",
+    "Recurring since 2026-12-28"
+   ],
+   "acceptance": "A true beginner reading the heading knows the step means learning the new words before the story, without reading anything twice. Proposed wording: 'STEP 1: PREP, learn the new words before you watch'.",
+   "effort": "S",
+   "risk": "low",
+   "auto_mergeable": true
+  }
+ ],
+ "blocking": [
+  {
+   "issue": "Emoji on the returning-visitor review page fail contrast at 1.97:1 (🤴 🕊️ 🫛 🏹, 30px).",
+   "who": [
+    "returning visitors on the review page (measured probe), recurring since 2026-12-28"
+   ],
+   "evidence": "Tonight's probe 'returning-review/r02-review' lists four emoji at 1.97:1; the same failure appeared on 12-28, 12-29 and 12-30 with a different emoji set each time, so the page-level fix listed on four nights has never survived a re-probe. A returning learner revising vocabulary sees these emoji as barely visible against the background."
+  },
+  {
+   "issue": "Beginners cannot understand the Hungarian story title on the home page ('Szállást kérő róka' / 'A szállást kérő róka').",
+   "who": [
+    "14f UK A1",
+    "34f Japan A0",
+    "58f UK A1",
+    "35m Ghana A1"
+   ],
+   "evidence": "Four of six learners hesitated on the home-page Hungarian title tonight, three calling it 'annoying'; each independently offered the same fix: 'The title means the fox asking for lodging'. This hesitation is recurring since 2026-12-28. A first-time visitor cannot tell within the first two minutes what story they are about to open, which is exactly the hesitation the home page must remove. Note: the learner quotes show the hesitation itself; whether an earlier gloss shipped or was worded insufficiently is unknown from tonight's evidence."
+  },
+  {
+   "issue": "The lesson-page heading 'STEP 1: PREP' is not self-explaining for beginners.",
+   "who": [
+    "34f Japan A0"
+   ],
+   "evidence": "The A0 learner did not know what 'PREP' meant and proposed the exact wording 'Prep means learning the new words before the story'; the 72m learner separately hesitated over whether to play all words before starting the games. Recurring since 2026-12-28. A first-time visitor on the lesson page cannot tell what the first step does or whether playing the words is required before the games."
+  }
+ ],
+ "questions": [
+  "For the owner: the home-page story title is Hungarian teaching content. Adding an English gloss under it is UI copy, but confirm you are comfortable glossing it rather than leaving it as an intentional puzzle for learners.",
+  "Text-resize at 200% is unverified, not proven broken: the harness note says 'inconclusive: px-based CSS', one expert asks for a real browser-zoom test, yet tonight's 07-font200 probe passed cleanly and the 72m learner's complaint was at 125% zoom about body text size, which he himself called 'not a big problem'. The evidence is thin; a real browser-zoom pass should settle it before any CSS change.",
+  "Focus indicators: one expert cites a 'focusInvisible' array suggesting some elements may lack visible focus, but no such data appears in tonight's measured facts and visible focus indicators were already listed as shipped on 12-29 and 12-30. The evidence is thin; ask for the actual focusInvisible probe output before treating this as a defect."
+ ]
+}
