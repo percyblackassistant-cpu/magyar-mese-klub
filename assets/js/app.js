@@ -899,11 +899,11 @@ async function renderLesson() {
 
     showStep(`
       <section class="lesson-step">
-        <h2 class="step-kicker" tabindex="-1">Step 1: Prep</h2>
-        <p class="step-note">Prep means learning the new words before the story. All eight are spoken between ${timeLabel(scene.start)} and ${timeLabel(scene.end)} of the story.</p>
+        <h2 class="step-kicker" tabindex="-1">Step 1: Learn the new words</h2>
+        <p class="step-note">Learn the new words before the story. All eight are spoken between ${timeLabel(scene.start)} and ${timeLabel(scene.end)} of the story.</p>
         <div class="word-grid lesson-words">${cards}</div>
         <p class="step-note">Tap ▶ Play, then say the word out loud. Play it again if it did not sound right.</p>
-        <p class="step-note">Played all eight? Start the games below.</p>
+        <p class="step-note">Play all eight words first, then start the games below.</p>
         <p class="heard-count" aria-live="polite">Played 0 of ${words.length} words, say each one out loud.</p>
         ${patternHtml}
         <div class="step-actions">
